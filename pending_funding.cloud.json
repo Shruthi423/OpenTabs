@@ -1,17 +1,47 @@
 [
   {
     "item": {
-      "company": "NeuralSat",
-      "amount": "$3.2M",
-      "stage": "Pre-Seed",
+      "company": "Effective Altruists",
+      "amount": null,
+      "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "NeuralSat raises $3.2m pre-seed on 72-satellite 50Gbps data relay & processing constellation - BeBeez International. NeuralSat raises $3.2m pre-seed on 72-satellite 50Gbps data relay & processing constellation&nbsp;&nbsp;BeBeez International",
+      "blurb": "Inside Anthropic\u2019s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it. Anthropic built itself around the fear that AI could end humanity. Now a $1 trillion public company, it's struggling to hold on to its safety-first culture\u2014and losing allies in the movement that helped create it.",
       "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTE5NQ1JUbFdoRF9Da3MxOGtHcHBuaFhmUkQtQmxSOTBfZ1V5Zmh6X1dQZzBhNEVCOU5kdXM0a25qXzFLdVBVd21kVGdKdjh2blRBdFB0U1o2Y0dwMmQ0ekR0WVB3b0JRZ09UN0Q2NjE2NVl4SXdTeE93dlQ4STA2RzVWY0xRUXVjM25ibVRxR2pCakFEa01ibG5Rck9uT3ZuZURFbm0waU9udHJHNjd3emEtYmd0MTFkV1dF?oc=5",
-      "priority": 10
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
+      "priority": 3
     },
-    "remind_at": "2026-11-28T03:44:39.657562-08:00"
+    "remind_at": "2026-11-28T11:33:25.728439-08:00"
+  },
+  {
+    "item": {
+      "company": "Amazon\u2019s Werner Vogels",
+      "amount": null,
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Predictions 2027 and beyond: Amazon\u2019s Werner Vogels on the human advantage in AI. The next phase of artificial intelligence will be judged by how much useful capability it puts in the hands of people, and whether organizations can afford, secure and control that capability over time. Model intelligence is one part of that equation. The architecture surrounding it will determine how much of the promise becomes productive work. [&#8230;]\nThe post Predictions 2027 and beyond: Amazon&#8217;s Werner ",
+      "founders": [],
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/",
+      "priority": 3
+    },
+    "remind_at": "2026-11-28T11:33:31.169367-08:00"
+  },
+  {
+    "item": {
+      "company": "People.ai",
+      "amount": null,
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "People.ai - 2026 Funding Rounds & List of Investors - Tracxn. People.ai - 2026 Funding Rounds & List of Investors&nbsp;&nbsp;Tracxn",
+      "founders": [],
+      "source": "a16z (news)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaWx5NEpXaTdTbmhiQ0x3X3p5ZjdMaWoxT3hyYlBIS0FwNUxsV2V4cmZnZ1pfbGJDd0hMeEhfdjMwUWpHcVdfSFR4Qk5PcDc5VXVYdWJod1h6VzhMTVVzMlp0NDRlWnNaZVg5V2dfbXVMQmlyaFJ1VTk5VWdpMldxc3J4aHZlcExrLUJUOWt3LXVPbkVmaUhsTXJ3N3owOVlTWjk0TGtnOW1yQjA?oc=5",
+      "priority": 3
+    },
+    "remind_at": "2026-11-28T11:33:34.262816-08:00"
   }
 ]
