@@ -16549,5 +16549,37 @@
     "roles": [],
     "first_seen": "2026-11-30T07:59:15.339447-08:00",
     "status": "active"
+  },
+  "6e3a940d9fe219784615fef60a0513c6": {
+    "id": "6e3a940d9fe219784615fef60a0513c6",
+    "company": "Nuvacore",
+    "amount": "$200.0M",
+    "stage": "Series A",
+    "investors": "Coatue",
+    "source": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/11/30/ai-optimized-processor-startup-nuvacore-to-raise-200m-in-funding/",
+    "priority": 11,
+    "blurb": "AI-optimized processor startup Nuvacore to raise $200M+ in funding. Nuvacore Inc., a startup that develops central processing units for data centers, is finalizing a funding round set to be worth more than $200 million. Coatue is leading the Series A investment. Nuvacore stated today that Arm Holdings plc is expected to participate as well. According to the company, the round is expected to value [&#8230;]\nThe post AI-optimized processor startup Nuvacore to raise $200M+ in funding appeared first",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-11-30T22:24:37.477849-08:00",
+    "status": "active"
+  },
+  "26a4b17308cca9dfb466ffe7d1e61c39": {
+    "id": "26a4b17308cca9dfb466ffe7d1e61c39",
+    "company": "Multipolitan",
+    "amount": "$2.0M",
+    "stage": "Pre-Seed",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTDlHNFk2ZkJsekVlQjBDSGVyYkNUWDVPY01qd3h1SEVxbGxLU1c2ekc3cy1UUzlzTjI2eE5yZHVzci1CTWZBdHQyNHNGYWdGMExXU2kwajBWZG5nRnc2bmdZclYwTVA3X1NGMFB0bU5qSHl5bmVoUXp4R3pHdXQzZUhvTkhJN0pnWlRfUkkyZWJVTVE?oc=5",
+    "priority": 10,
+    "blurb": "Multipolitan Raises $2m Pre-Seed to Launch Local Mobility App - The Fintech Times. Multipolitan Raises $2m Pre-Seed to Launch Local Mobility App&nbsp;&nbsp;The Fintech Times",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-11-30T22:24:40.687406-08:00",
+    "status": "active"
   }
 }
