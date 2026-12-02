@@ -1,5 +1,22 @@
 [
   {
+    "id": "9026f9f639470bac1edadef7ed6227e0",
+    "title": "Product Designer",
+    "company": "Analytic Partners",
+    "location": "New York, NY",
+    "salary": "Not listed",
+    "url": "https://www.linkedin.com/jobs/view/4495408200",
+    "source": "Linkedin",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "nan",
+    "priority": 3,
+    "first_seen": "2026-12-02T12:46:15.870825-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
     "id": "21038c25169cde212be12d8b54a31791",
     "title": "Visual Designer",
     "company": "Asha Leopard INC.",
@@ -14429,23 +14446,6 @@
     "posted_at": "2026-11-01",
     "priority": 3,
     "first_seen": "2026-11-01T14:58:21.723651-08:00",
-    "status": "active",
-    "jd": "yes"
-  },
-  {
-    "id": "d15eae4f3273a2b1b622be1192d20d93",
-    "title": "Product Designer, Engineering Acceleration",
-    "company": "OpenAI",
-    "location": "Seattle, WA",
-    "salary": "Not listed",
-    "url": "https://www.linkedin.com/jobs/view/4449789871",
-    "source": "Linkedin",
-    "is_new_grad": false,
-    "is_big_tech": true,
-    "founders": [],
-    "posted_at": "nan",
-    "priority": 3,
-    "first_seen": "2026-11-01T12:34:36.199038-08:00",
     "status": "active",
     "jd": "yes"
   }
