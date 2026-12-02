@@ -3061,8 +3061,8 @@
     "first_seen": "2026-10-05T15:22:53.407311-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
+    "dead_strikes": 1
   },
   "8852b5f9e7e9d860b0d6b1d5cac8ba4b": {
     "id": "8852b5f9e7e9d860b0d6b1d5cac8ba4b",
@@ -3165,8 +3165,8 @@
     "first_seen": "2026-10-06T17:18:57.895729-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
+    "dead_strikes": 1
   },
   "ca1ff4d2300ef02f81ebb17d4f2a1192": {
     "id": "ca1ff4d2300ef02f81ebb17d4f2a1192",
@@ -3879,7 +3879,7 @@
     "first_seen": "2026-10-12T09:08:02.850048-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "d41099e81ee258d8830d700370a5f0d4": {
@@ -3900,7 +3900,7 @@
     "first_seen": "2026-10-12T09:08:04.457421-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "591a4e353b2d00257c0410deca87d94d": {
@@ -3921,7 +3921,7 @@
     "first_seen": "2026-10-12T09:08:06.006188-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "268dfb37b047f41982882e35a7b37f9c": {
@@ -3942,7 +3942,7 @@
     "first_seen": "2026-10-12T09:08:07.709664-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "1402ec01f80c06c4d30796de37a84ede": {
@@ -3963,7 +3963,7 @@
     "first_seen": "2026-10-12T09:08:09.403082-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "e2b2121e7ca4ae4cff1fcdb8122330d1": {
@@ -3984,7 +3984,7 @@
     "first_seen": "2026-10-12T09:08:11.109303-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "e7a32b1786110a501e36a6015dfd361d": {
@@ -4005,7 +4005,7 @@
     "first_seen": "2026-10-12T09:08:12.854628-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "8ed137ebc2df0259cb409c9c7040790f": {
@@ -4026,7 +4026,7 @@
     "first_seen": "2026-10-12T09:08:14.787651-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "eea596a3b1dc91cdadc4b585b2c97f37": {
@@ -4047,7 +4047,7 @@
     "first_seen": "2026-10-12T09:08:16.476444-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "88393be835cfd64e0aaadb41173a4394": {
@@ -4068,7 +4068,7 @@
     "first_seen": "2026-10-12T09:08:18.672561-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "bdb02bc2e94297c38251a74c299dd3f6": {
@@ -4089,7 +4089,7 @@
     "first_seen": "2026-10-12T09:08:20.296477-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "773340c1f3d4724bb713cf1405110102": {
@@ -4110,7 +4110,7 @@
     "first_seen": "2026-10-12T09:08:22.327753-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "01c4af6e05711d71cbe0d4a69288eeed": {
@@ -4423,7 +4423,7 @@
     "first_seen": "2026-10-13T15:11:39.117000-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "b4383b7ed1a43495c62eae6afba5eaf4": {
@@ -4591,7 +4591,7 @@
     "first_seen": "2026-10-14T16:21:17.590923-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "283babf767e5dae0217ad28c561581bb": {
@@ -4717,7 +4717,7 @@
     "first_seen": "2026-10-19T01:24:24.386877-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "2b7b11180d97d1984ef9c0c6d04d6ba4": {
@@ -5495,7 +5495,7 @@
     "first_seen": "2026-10-22T03:39:24.099517-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "d88d9a58ac00541859e7767763296cc9": {
@@ -6546,7 +6546,7 @@
     "first_seen": "2026-10-28T18:07:46.421375-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "2741544970fdc881dd63e5c13e10ccd8": {
@@ -6567,8 +6567,8 @@
     "first_seen": "2026-10-28T18:07:48.074988-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
+    "dead_strikes": 1
   },
   "75db837f7c9edd21ce52781e5d6ab5ba": {
     "id": "75db837f7c9edd21ce52781e5d6ab5ba",
@@ -8528,7 +8528,7 @@
     "first_seen": "2026-11-03T19:06:42.191999-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "dec535dcff2a27bc7487bf8df091c80a": {
@@ -8550,7 +8550,7 @@
     "first_seen": "2026-11-03T19:06:43.671826-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "03812e7b71acd0000fadc20eb673003e": {
@@ -8572,7 +8572,7 @@
     "first_seen": "2026-11-03T19:06:45.383011-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "5fd56047f3b34aa47af52de4b04c3d3f": {
@@ -8593,7 +8593,7 @@
     "first_seen": "2026-11-04T02:52:09.659924-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T15:42:44.264475-08:00",
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
     "dead_strikes": 0
   },
   "fd603ddf2c07c7eed1c3560b9487383e": {
@@ -13453,7 +13453,9 @@
     "priority": 5,
     "first_seen": "2026-11-28T03:14:19.226787-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-01T19:16:28.356460-08:00",
+    "dead_strikes": 0
   },
   "e99a15aba5c04de9c0e09e8cb6b5d942": {
     "id": "e99a15aba5c04de9c0e09e8cb6b5d942",
@@ -13833,6 +13835,158 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-11-30T22:24:15.684758-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "0f769237b715510791780470a28e7c27": {
+    "id": "0f769237b715510791780470a28e7c27",
+    "title": "CX Product Designer at Red Ventures",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://remotefirstjobs.com/companies/red-ventures/jobs/cx-product-designer-891533",
+    "source": "JobsCollider",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": "yes",
+    "founders": [],
+    "description": "This role is not open to visa sponsorship or transfer of visa sponsorship including those on H1-B, F-1, OPT, STEM-OPT, or TN visa, nor is it available to work corp-to-corp.\n\nRed Ventures Growth &amp; Transformation empowers partners through a unique blend of high-scale proprietary distribution, data",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-01T19:17:25.503857-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "2e3c956b191c867af096cb71b8811cd1": {
+    "id": "2e3c956b191c867af096cb71b8811cd1",
+    "title": "Product Designer (Contract)",
+    "company": "Hazel (W24)",
+    "location": "US / Remote (US)",
+    "salary": "$10K - $20K / monthly",
+    "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D125018&defaults%5BsignUpActive%5D=true&defaults%5Bwaas_company%5D=29385",
+    "source": "Y Combinator",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "AI-enabled procurement for government",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-01T19:17:27.416003-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "753a69b1c01eb5c29eff8e9fc1d8570e": {
+    "id": "753a69b1c01eb5c29eff8e9fc1d8570e",
+    "title": "Brand Designer III",
+    "company": "Agility Robotics",
+    "location": "Remote",
+    "salary": "$91,000 - $143,000",
+    "url": "https://uiuxjobsboard.com/job/1713526-remote-united-states-brand-designer-iii",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Agility\u2019s commercially deployed humanoids operate alongside teams in warehouses, manufacturing facilities, and distribution centers\u2014tackling physically demanding and repetitive tasks while enabling workers to focus on higher-value work. With industry-leading safety standards and years of proven deployment data, we're pioneering a new era of automation that enhances human potential.\nAbout the Role\n\nWe're looking for a versatile, detail-oriented Brand Designer to join our small, collaborative creative team. As an industry leader in robotics, our brand shows up everywhere \u2014 from trade show floors and factory environments to pitch decks, product launches, and social feeds. You'll play a key role in shaping how the world sees us.\n\nThis role is best suited for someone who thrives on variety and takes ownership of their work. Our team is lean, and that means every designer works across a wide range of projects: one week you're designing signage and wayfinding for facilities, the next you're working on a trade show booth, building assets for a product launch, or updating key pages on the website. We\u2019re looking for an experienced individual contributor who solves complex design challenges and knows how to turn brand strategy into high-impact creative execution.\n\nWhat You'll Do\n\nDesign and produce brand assets across a wide range of formats: event environments and booth graphics, internal/external facilities experiences, video graphics, sales and marketing collateral, presentations, social media content, email and web assets, and more\n\nPartner cross-functionally with marketing, product, events, and facilities leadership to translate strategic goals into on-brand, high-quality design solutions\n\nIndependently manage multiple complex projects simultaneously, prioritizing effectively in a fast-paced environment with shifting deadlines\n\nFacilitate the production and print/fabrication process for physical assets (event environments, signage, environmental graphics), managing vendor relationships and quality control\n\nContribute fresh ideas to elevate the brand's visual language while staying true to established systems\n\nTranslate complex robotics and AI concepts into clear, engaging visual stories for enterprise, investor and general audiences\n\nServe as a brand guardian \u2014 adhering to quality standards, and providing design QA and direction for partner teams\n\nGuide motion, illustration, or photography direction as projects require\n\nHelp build and refine brand asset libraries and design systems\n\nWhat You Bring\n\n4-6 years of professional design experience across multiple disciplines, with exposure to both digital and physical/environmental design\n\nA strong portfolio demonstrating range \u2014 show us collateral, social, web, and larger-format or event work if you have it\n\nProficiency in Adobe Creative Suite (Illustrator, Photoshop, InDesign) and Figma\n\nSolid understanding of typography, layout, color, and systems-based design thinking\n\nProven ability to operate within, adapt, and evolve complex brand systems and visual identities\n\nExperience designing for large-format print, signage, or event environments is a strong plus\n\nStrong project management skills with a track record of driving cross-functional initiatives independently from concept to execution\n\nA collaborative, low-ego attitude \u2014 this is a small team where everyone pitches in, and flexibility matters more than title\n\nInterest in or experience with robotics, hardware, or technical/industrial brands is a bonus\n\nWhy This Role\n\nHigh-impact, high-visibility work at a company shaping the future of robotics\n\nBroad creative ownership \u2014 you won't just execute, you\u2019ll bring your own ideas and see projects through from concept to final delivery\n\nA tight-knit, collaborative team where your contributions are immediately visible\n\nHands-on work across the full spectrum of brand design, from digital and social to print and environmental\n\nThis is a fully remote role with the option to work hybrid if a commut",
+    "posted_at": "18h",
+    "priority": 5,
+    "first_seen": "2026-12-01T19:17:29.153149-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "3061e9ad3bb0d29ee6dc0f10a1b0a32f": {
+    "id": "3061e9ad3bb0d29ee6dc0f10a1b0a32f",
+    "title": "Product Designer",
+    "company": "Octopus Electric Vehicles",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1715226-product-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "What we do. Electric Car Leasing\n\nWhy we do it. Greener. Fairer. Future.\n\nWe are looking for a talented Product Designer with a versatile skillset to join our team.\n\nIn this role, you\u2019ll play a key part in crafting exceptional customer experiences, balancing user needs with business goals without sacrificing quality. We\u2019re looking for a team player with a curious, self-driven mindset, who thrives in a fast-paced iterative environment with a high level of autonomy.\n\nThis role will be highly collaborative. You\u2019ll work closely with fellow designers, developers, product managers and stakeholders to identify opportunities for improvement, and proactively deliver solutions.\n\nYou will care about the whole customer experience, not only the UI.\n\nWhat you'll do...\n\nOwn improvements to our online buying experience for drivers.\n\nMap out and optimise customer journeys to enhance user experience.\n\nDesign the full experience around each feature, not just the UI.\n\nRun customer interviews and usability tests, ensuring what we build meets real customer needs.\n\nChampion a customer-centric approach to design.\n\nCollaborate with teams and business areas across the company.\n\nContribute to our design system and its maintenance.\n\nWhat you'll need...\n\nA minimum of 5 years professional design experience across responsive web design.\n\nA strong portfolio showcasing your abilities: how you framed the problem, what research shaped your decisions, and what changed as a result.\n\nStrong critical thinking. You question the brief and solve the right problem before you polish the solution.\n\nHands-on experience running customer interviews and usability tests.\n\nHigh proficiency in Figma for design and prototyping.\n\nKnowledge of design systems.\n\nExperience working closely with developers and iterating together.\n\nExperience using modern tooling, including AI, to accelerate time to value.\n\nA self-starter who thrives in an autonomous environment.\n\nA curious personality, with high standards and attention to detail.\n\nConfidence talking about your work with designers and non-designers alike.\n\nAny of the following would be a bonus\n\nKnowledge of prototyping in code with AI tools.\n\nDigital illustration skills to help bring our expressive brand to life.\n\nAnimation skills.\n\nExperience designing purchase or sign-up flows.\n\nExperience designing for internal users or internal tools.\n\nWhy you'll love it here\n\nDon't feel like you meet all of our hiring criteria? thats OK, apply anyway! we'd love to hear from you and have a conversation.\n\nOctopus Electric Vehicles , part of the Octopus Energy Group, won the Sunday Times best company to work for in 2024. We were named\u00a0 6th out of the top 100 start-ups\u00a0 to work for by Tempo in 2025 and on Glassdoor we were voted\u00a0 50 best places to work in 2022 . Our Group CEO, Greg has recorded \u00a0a podcast about our culture \u00a0and how we empower our people\n\nWondering what the salary for this role is? Just ask us! On a call with one of our recruiters it's something we always cover as we genuinely want to match your experience with the correct salary. The reason why we don't advertise is because we honestly have a degree of flexibility and would never want salary to be a reason why someone doesn't apply to Octopus - what's more important to us is finding the right octofit!\n\nOctopus Energy Group is a\u00a0 unique culture . An organisation where people learn, decide, and build quicker. Where people work with autonomy, alongside a wide range of amazing co-owners, on projects that break new ground. We want your hard work to be rewarded with perks you actually care about! Visit our perks hub -\u00a0 Octopus Employee Benefits\n\nJust to let you know, we are dog friendly company so you may see our 4 legged friends in the offices - feel free to bring yours! Rest assured though, we've taken lots of precautions for those who have allergies!\n\nAbout us\n\nThe electric revolution has arrived - and from 2035 you\u2019ll no longer be able to buy a new petrol or diesel car in the UK.\n\nWe\u2019re",
+    "posted_at": "20h",
+    "priority": 4,
+    "first_seen": "2026-12-01T19:17:30.696153-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "944b908c3e24fa6e18b91167181f65d2": {
+    "id": "944b908c3e24fa6e18b91167181f65d2",
+    "title": "Brand Designer",
+    "company": "Fuse",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1714426-brand-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Fuse is an AI-first energy company on a mission to make energy abundant and affordable, fast. We combine first-principles thinking with cutting-edge technology to build a radically better energy system.\nWe've raised over $200M from top-tier investors including Balderton, Lakestar, Accel, Creandum, Lowercarbon, Ribbit, 20VC, Hummingbird and Collaborative Fund, alongside strategic angels including Nico Rosberg and GPs behind Meta, Revolut, Spotify and Uber.\nWe're building a fully integrated energy company: developing our own solar, batteries and other generation projects, building our own hardware, improving and developing grid infrastructure, trading power in real time, and installing distributed energy in homes. By selling directly to consumers, we cut out the middleman, lower costs and pass the savings on to our customers.\nAs a Brand designer, you own how Fuse looks. You take our new identity, Fuse Brand 2.0, and turn it into a system the whole company can use, then carry it into everything we put into the world: national campaigns, billboards and TV ads, the website and app, merch, engineer uniforms and vans, and the hardware we build. With a new identity landing and launches every month, few brands will give you this much to define.\n\nResponsibilities\nBuild and own the Fuse visual identity system: type, colour, photography, illustration, layout, and how they flex from a sticker to a billboard\nWrite the guidelines and templates that let creators, producers and agencies stay on brand without you in the room\nDesign the big brand moments yourself: campaign identities, out of home, launches, packaging, merch, uniforms and van livery\nArt direct the look of shoots and work with motion, graphic design and our agency partners so everything feels like one brand\nHold the bar on every piece of work that carries the Fuse name, and evolve the brand as we expand into new countries and products\nRequirements\nTwo things matter most:\nTaste. You have a distinct eye and a strong point of view, and you can build a visual world that looks like nobody else's. Everything you make feels considered, right down to the type.\nThinking. You start from the idea. You can take a strategy and a belief and turn them into a system with a reason behind every choice, and you can explain those reasons in plain words to anyone in the company.\nBeyond that, we want someone with deep craft in typography, colour and composition, who has built or evolved an identity system that went live in the real world, and who moves fast without letting quality slip. We expect you to have 5+ years experience, ideally at a top studio or on an in-house team at a brand people admire. Motion, 3D or packaging experience is a bonus.\nBenefits\nCompetitive salary and eligibility for equity\nBiannual bonus scheme\nFully expensed tech to match your needs\nPrivate health insurance\nBreakfast and dinner allowance for office-based employees\nAs we hire globally, benefits vary by location.",
+    "posted_at": "20h",
+    "priority": 4,
+    "first_seen": "2026-12-01T19:17:32.416890-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "9cf1ba762ce91ae6685bd391baed4508": {
+    "id": "9cf1ba762ce91ae6685bd391baed4508",
+    "title": "Product Designer",
+    "company": "TeamSnap",
+    "location": "Remote",
+    "salary": "$120,000",
+    "url": "https://uiuxjobsboard.com/job/1713926-remote-united-states-product-designer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "\ud83c\udf0e About Us\n\nTeamSnap is made up of innovators, technologists, builders, and problem-solvers shaping the future of youth sports. We\u2019ve been setting the standard in youth sports technology since we were founded in 2009.\n\nWe hire for big ideas and tiny egos \u2014 which is part of how we landed on Outside Magazine's Best Places to Work , Built In's 100 Best Remote-First Places to Work and, for several years running, Sports Business Journal\u2019s Best Places to Work in Sports .\n\nEvery season in youth sports starts with a schedule. TeamSnap is looking for a Product Designer to shape the scheduling experience across the entire platform: the product that coaches and parents use every day, and the product where clubs and organizations manage schedules for hundreds of teams at once.\n\nYou will own the scheduling design experience end to end, from how a volunteer coach adds a practice, to how a league administrator builds a season across divisions and venues, to how every family hears about a change. You will work with the PM, engineering, support and customer success to decide what we build, how it should work and feel, and how we know it worked.\n\nWhat You'll Do:\n\nDesign the scheduling experience end to end. Shape how teams, leagues and organizations create, edit and share schedules.\n\nMake scheduling seamless across every experience. Work with the PM to decide how scheduling shows up in TeamSnap ONE, and keep it coherent across web, iOS and Android.\n\nGo deep on the domain. Design for the full scheduling lifecycle: creating and importing schedules, RSVP and availability, conflict detection, venue and facility constraints, recurring events, calendar sync, and change notifications.\n\nDesign for the people who actually run sports. Create flows for volunteer coaches, parents and league administrators who are busy, often on a phone, and managing schedules in the margins of their day.\n\nLearn directly from customers. Build prototypes to test ideas early, run interviews and usability tests in partnership with the PM, iterate based on feedback and data.\n\nApply AI. Design how people interact with AI-assisted scheduling, such as schedule generation, conflict resolution and faster edits. Use AI in your own research, ideation and prototyping.\n\nBring clarity to complex flows. Turn messy customer problems into flows, wireframes and high-fidelity designs with edge cases covered.\n\nShip with engineering. Partner with engineers from early concepts through QA, and make sure what ships matches what was designed.\n\nStrengthen the system. Contribute components and patterns to the TeamSnap design system so scheduling work stays consistent and quick to build.\n\nMeasure what matters. Help define success metrics for what you design, review adoption and outcomes with the PM, and iterate on what you learn.\n\nWhat Will Set You Up for Success:\n\n3+ years of product design experience in software or SaaS, with a portfolio showing B2B or B2B2C products you launched and iterated on.\n\nStrong craft across interaction design, information architecture and UI design, with a portfolio that shows your process from problem framing to shipped work.\n\nProficiency with Figma and comfort working with a design system.\n\nFluency with AI in design work: using AI to speed up ideation and prototyping.\n\nExperience running user research, from interviews to usability tests, and turning findings into clear design decisions.\n\nExcellent written and verbal communication, including the ability to present your thinking and explain trade-offs.\n\nA customer-centric mindset, comfort with ambiguity, and attention to detail on workflows where small mistakes have real consequences.\n\nA collaborative working style with product managers and engineers, and experience using tools like Jira to stay in sync.\n\nBonus points:\n\nHands-on experience designing scheduling, calendar or comparable time-and-resource-allocation products.\n\nExperience designing B2B tools.\n\nExperience with mobile-first products.\n\nExperience designing accessi",
+    "posted_at": "20h",
+    "priority": 5,
+    "first_seen": "2026-12-01T19:17:34.124252-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "38de22ead821d428ee0c8d4abe20269f": {
+    "id": "38de22ead821d428ee0c8d4abe20269f",
+    "title": "Brand Designer",
+    "company": "Tin Can",
+    "location": "Seattle",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/tin-can/8680ae8f-ef71-46d7-b520-c1bc215cd854",
+    "source": "Startups.Gallery",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "ABOUT TIN CAN\n\nTin Can is building a safer, simpler way for kids to connect\u2014without smartphones. We're creating delightful devices and services that let families call the people who matter most, free from the noise of today's digital world. It\u2019s about unblocking connection and building confidence an",
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-01T19:17:35.875281-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "bedd2a913735bc609410351390c71523": {
+    "id": "bedd2a913735bc609410351390c71523",
+    "title": "Product Design Intern (Summer 2027)",
+    "company": "Robinhood",
+    "location": "New York, NY",
+    "salary": "Not listed",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
+    "source": "Robinhood",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.\nWhat you\u2019ll do\nOwn a design project from start to finish, working with product, engineering, data, content design, and research partners to ship a finished solution\nExplore a range of concepts and prototypes, from quick low-fidelity sketches to polished, pixel-perfect designs, and learn when each one fits\nUse data and user research to guide your design decisions and see how your work affects onboarding, referrals, and engagement\nTest your designs with real customers and refine them based on what you learn\nWork within real-world limits such as data, legal, and technical requirements while keeping the customer experience simple and clear\nYou're currently enrolled in a full-time, degree-seeking program in Product Design, Interaction Design, Human-Computer Interaction, Digital Media Arts, or a related field, with an expected graduation date in Winter 2027 or Spring 2028\nYou have a portfolio that shows care for your craft and walks through your design process\nYou're proficient in Figma and comfortable using AI tools like Claude to prototype and build ideas\nYou're curious, eager to learn, and willing to take initiative, even when the path forward isn't fully defined. An interest in investing is a plus, but not required\nYou enjoy working closely with designers, product managers, and engineers, and you welcome feedback on your work\nQuarterly lifestyle wallet for personal wellness, learning and development, and more\nAccess to the best AI tools on the market and continuous AI skill-building for every employee, technical or not\nTime away including company holidays, paid time off, and sick time\nLively office environment with catered meals, fully stocked kitchens, and geo-specific commuter benefits\nBase pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected hourly range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process.\nZone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)\nClick here to learn more about our Total Rewards, which vary by region and entity.\nIf our mission energizes you and you\u2019re ready to build the future of finance, we look forward to seeing your application.\nAI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.\nApplication Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.\nRobinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work\u2014welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the\u00a0 Privacy Policy for your country of application.\nInterested in building your career at Robinhood? Get future opportunities sent straight to your email.\n*",
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-01T19:17:37.614806-08:00",
     "status": "active",
     "applied_at": null
   }
