@@ -416,7 +416,7 @@
     "first_seen": "2026-09-22T08:06:23.035073-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-23T07:43:04.785096-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "59befdba3968c7ac0efae46fa3fc4e74": {
@@ -3059,10 +3059,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-10-05T15:22:53.407311-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-01T19:16:28.356460-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
+    "dead_strikes": 2
   },
   "8852b5f9e7e9d860b0d6b1d5cac8ba4b": {
     "id": "8852b5f9e7e9d860b0d6b1d5cac8ba4b",
@@ -3163,10 +3163,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-10-06T17:18:57.895729-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-01T19:16:28.356460-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
+    "dead_strikes": 2
   },
   "ca1ff4d2300ef02f81ebb17d4f2a1192": {
     "id": "ca1ff4d2300ef02f81ebb17d4f2a1192",
@@ -4739,7 +4739,7 @@
     "first_seen": "2026-10-19T01:24:54.903518-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "2869c468032fd1ed5a6aa51f496c9618": {
@@ -4781,7 +4781,7 @@
     "first_seen": "2026-10-19T08:47:50.543289-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "4c6a7ee51238c7c9ed0a32b79a2c0b45": {
@@ -4802,7 +4802,7 @@
     "first_seen": "2026-10-19T08:47:52.070992-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "1da04b9b290bf3fd1b57c8c7d9315cd3": {
@@ -4823,7 +4823,7 @@
     "first_seen": "2026-10-19T08:47:53.774633-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "d88b15ac1869b5e76ec88ae1e3344a55": {
@@ -4844,7 +4844,7 @@
     "first_seen": "2026-10-19T08:47:55.503720-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "fa8fbc7bc218f7713c58ae70489f8c8a": {
@@ -4865,7 +4865,7 @@
     "first_seen": "2026-10-19T08:47:57.044141-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "b10fd403ff94e7ff2402a4e93fb698a6": {
@@ -4886,7 +4886,7 @@
     "first_seen": "2026-10-19T08:47:58.753014-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "26f8cb721520b99fa48cc6c4d71703ad": {
@@ -5285,7 +5285,7 @@
     "first_seen": "2026-10-20T17:20:12.443372-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "6d8753d0f8b47342b2e1e9b8d0ce9c09": {
@@ -5306,7 +5306,7 @@
     "first_seen": "2026-10-20T17:20:14.255649-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "29b6cb31a810bcbd89ea1f8fb5c9adc8": {
@@ -5516,7 +5516,7 @@
     "first_seen": "2026-10-22T03:39:26.285108-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "96c7088298584a1044f5dc161ae79ff1": {
@@ -6334,7 +6334,7 @@
     "first_seen": "2026-10-26T08:11:56.584224-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "08311c6523c97fa434964d9e17ea7beb": {
@@ -6565,10 +6565,10 @@
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-10-28T18:07:48.074988-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-01T19:16:28.356460-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
+    "dead_strikes": 2
   },
   "75db837f7c9edd21ce52781e5d6ab5ba": {
     "id": "75db837f7c9edd21ce52781e5d6ab5ba",
@@ -8614,7 +8614,7 @@
     "first_seen": "2026-11-04T02:52:11.292696-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "50f665b76bc1d952465b49ecdb855553": {
@@ -8826,7 +8826,7 @@
     "first_seen": "2026-11-08T10:37:35.998992-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "1c417689bfc91bd51b53e02baf81cdd3": {
@@ -10147,7 +10147,7 @@
     "first_seen": "2026-11-13T03:27:46.287315-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "3006c32e80e1ac622bea08c843ee8c41": {
@@ -10169,7 +10169,7 @@
     "first_seen": "2026-11-13T03:28:48.374008-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "fdeac020e7cacdaa04b1291c757906c4": {
@@ -11982,7 +11982,7 @@
     "first_seen": "2026-11-19T15:45:15.139635-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "7a428549efccab60e2761efd25de12f1": {
@@ -12003,7 +12003,7 @@
     "first_seen": "2026-11-19T15:45:16.994538-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "269cb51d0fd9f26348e65b770b243d9f": {
@@ -12024,7 +12024,7 @@
     "first_seen": "2026-11-19T15:45:18.620800-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-22T20:58:14.151447-08:00",
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
     "dead_strikes": 0
   },
   "7cbf85030a93243448f9ac480c8356d4": {
@@ -13474,7 +13474,9 @@
     "priority": 5,
     "first_seen": "2026-11-29T09:04:25.414029-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
+    "dead_strikes": 0
   },
   "61c9479534ed8f07b7f041ea88365a1b": {
     "id": "61c9479534ed8f07b7f041ea88365a1b",
@@ -13493,7 +13495,9 @@
     "priority": 1,
     "first_seen": "2026-11-29T09:04:27.272665-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
+    "dead_strikes": 0
   },
   "c487c6628b26ac94b491b2c48b094d5e": {
     "id": "c487c6628b26ac94b491b2c48b094d5e",
@@ -13512,7 +13516,9 @@
     "priority": 1,
     "first_seen": "2026-11-29T09:04:29.124121-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-02T18:50:47.242667-08:00",
+    "dead_strikes": 0
   },
   "d71e7e95841fc9c6f510506f16bcbe54": {
     "id": "d71e7e95841fc9c6f510506f16bcbe54",
@@ -13987,6 +13993,63 @@
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-12-01T19:17:37.614806-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "2c6ad562171a30c126a206d628445fe4": {
+    "id": "2c6ad562171a30c126a206d628445fe4",
+    "title": "Product Designer",
+    "company": "Fin",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1716726-remote-united-kingdom-product-designer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Good Maven is supporting Fin in hiring Senior, Staff & Principal Product Designer\n\nDublin, London, Berlin - Remote\n\nDesigner to push the boundaries of product craft.\n\nWe are one of the most design-driven and AI first technology companies. Fin, our AI Agent is\nthe best performing, most widely adopted, and highest grossing AI service agent on the\nmarket. We are shaping the future of how businesses communicate with their customers\nthrough AI and humans. Our product is used by millions, and our design team plays a critical\nrole in making it world-class.\n\nWhy you should join Fin today\nAI is transforming everything\u2014fast. We\u2019re at the forefront, shaping the AI Agent category\nand redefining customer service with Fin. Soon, Fin will handle the vast majority of customer\ninteractions, setting a new standard for support.\nThis shift isn\u2019t just changing what we build\u2014it\u2019s changing how we work. Our team is\nconstantly evolving, integrating AI into design, development, and go-to-market strategies.\nAt Fin, design is in our DNA. With 60+ designers across R&D and Brand\u2014and two\nco-founders from design\u2014you\u2019ll never have to fight for your place at the table. Here,\ndesigners lead from the start, shaping products that millions of people interact with daily. If\nyou want to work on cutting-edge AI experiences that push the boundaries of product\ndesign, there\u2019s no better place to be.\n\nWhy this role exists\n\nIn a world where it\u2019s easier and easier to get software off the ground and to 75% built, it\u2019s the\nlast 25% that really matters. We need deep craft specialists\u2014people who will raise the\nquality bar, bring a spark of creativity, drive best-in-class interaction and visual design, and\npush execution excellence across our most strategic product areas. This is not a\nstrategy-only or people-management role. We need a maker, a doer, a leader in craft.\nIf you have a deep passion for interaction design, product thinking, and pixel-perfect\nexecution\u2014and the leadership and autonomy to drive impact without waiting for\ndirection\u2014this is the role for you.\n\nMust Have Experience\nWe\u2019re looking for a world-class IC designer who:\nHas shipped complex, high-quality software products.\n\nDesigns for multiple surfaces\u2014desktop, mobile, chat interfaces, AI first and\nemerging experiences.\n\nBalances speed and detail\u2014knows when to move fast and when to obsess over\nthe last 1%.\n\nThinks end-to-end\u2014from big-picture systems thinking to the smallest interaction\ndetail.\n\nUnderstands engineering and can build prototypes to communicate ideas (Framer,\nLoveable, Windsurf, Vercel, Figma, code etc\u2026).\n\nHas taste. You know what great design looks and feels like, and you push to get\nthere.\n\nCan tell a compelling story\u2014articulating your decisions with clarity and conviction.\n\nOperates with agency, ownership, and autonomy\u2014doesn\u2019t wait to be told what to\ndo.\n\nWho This Role Is Not For\nThis role is not for you if:\nYou prefer strategy, research or system design over execution\u2014this is a\ncraft-heavy role.\n\nYou need a lot of direction or structured processes\u2014you should thrive in\nopen-endedness and ambiguity.\n\nYou don\u2019t obsess over details\u2014we\u2019re looking for someone who sweats the pixels.\n\nYou primarily work on marketing sites\u2014this role is about designing deep,\nfunctional software experiences.\n\nDay-to-Day Responsibilities\nWhat you\u2019ll be doing:\nOwning end-to-end design for high-impact product areas from concept to\nexecution.\n\nDefining new interaction patterns and design paradigms for Fin, our automation,\nand AI-powered tools.\n\nSketching, prototyping, and testing ideas at different fidelities to validate\ndecisions.\n\nWorking closely with engineers and PMs to define problems, move quickly, and\ndeliver high-quality solutions.\n\nMaintaining high standards of craft while balancing speed and execution.\n\nContributing to design culture\u2014mentoring others, pushing for greatness in a team,\nrefining processes, and sharing knowledge inside and outside Fin.\n\nWhat Success Looks Like\nYou\u2019ll know you\u2019re successful if:\n\nYou\u2019ve ra",
+    "posted_at": "20h",
+    "priority": 5,
+    "first_seen": "2026-12-02T18:51:45.362342-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "ca48eab9ccaef47bfdf16b53f4b3cb0e": {
+    "id": "ca48eab9ccaef47bfdf16b53f4b3cb0e",
+    "title": "Product Design Engineer",
+    "company": "Chiri",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1716926-remote-anywhere-product-design-engineer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Chiri\nChiri collapses fragmented software into one governed operating layer for mid-sized businesses: companies with valuable workflows and real urgency, but no internal AI organization to take a use case to production.\nWe combine our platform with forward-deployed expertise to connect customers' existing systems, build what they need, and operate it in production.\nIncreasingly, buyers are asking ChatGPT, Perplexity, Gemini, Claude, and other AI systems what they should use. Chiri must be one of their top answers.\n\nRole Overview\nWe\u2019re looking for an exceptional Product Design Engineer who combines strong front-end engineering skills with outstanding visual taste, creativity, and product design judgment.\nChiri Brain provides the powerful back-end foundation for AI-driven business applications. Your role is to help transform that technology into beautiful, intuitive, highly customizable experiences that people genuinely enjoy using. This is more than a front-end development role. We need someone who can help shape the design vision, challenge conventional approaches, guide creative decisions, and turn complex functionality into simple, compelling products.\nYou\u2019ll both design and build, working directly with customers and our engineering team to create experiences that are distinctive, functional, and rapidly deployable. Key Responsibilities\nLead through design judgment. Help establish the visual and experiential direction of Chiri Brain, bringing strong creative instincts and a clear point of view about excellent product design.\nDesign and build beautiful interfaces. Own the journey from understanding user needs through design, prototyping, and production-ready front-end development.\nCreate intuitive user experiences. Simplify complex AI capabilities into elegant, accessible workflows that require minimal learning.\nBuild customizable products. Develop reusable components, templates, and design systems that allow different Chiri Brain customers to personalize their experiences.\nWork directly with customers. Translate business needs into compelling designs, explain creative choices, incorporate feedback, and rapidly iterate.\nConnect design with engineering. Integrate interfaces with APIs, business data, AI agents, and Chiri Brain\u2019s underlying platform.\nLeverage AI-native development. Use modern AI-assisted design and coding tools to accelerate delivery without sacrificing quality or originality.\n\nRequired Skills and Experience\nExceptional visual taste and design judgment , demonstrated through a portfolio of products or experiences you\u2019ve personally helped create.\nA thoughtful, deliberate creative process and the ability to articulate why a design works, how you developed it, and what makes it exceptional.\nStrong expertise in UX/UI design, interaction design, typography, visual hierarchy, layout, and usability.\nHands-on front-end engineering experience with React, TypeScript/JavaScript, and modern frameworks such as Next.js .\nProficiency with Figma or comparable design tools, modern CSS, responsive interfaces, and component-based development.\n2 + years of experience creating reusable design systems and intuitive, production-quality applications.\nAbility to work independently from concept through implementation, without requiring a separate designer or engineer to complete the work.\nStrong communication, collaboration, and customer-facing skills.\nCuriosity, creativity, and an ability to challenge assumptions and introduce better ways of designing software.\nStrong Plus\nExperience with AI-powered applications, generative UI, or tools such as Cursor, Lovable, and v0.\nExperience with customizable, multi-tenant, or white-label SaaS applications.\nUnderstanding of back-end technologies including Python, C#/.NET, Azure, SQL, APIs, and cloud architecture.\nExperience establishing product design standards or guiding the creative direction of other engineers.\nExperience working in fast-moving startups or delivering custom software soluti",
+    "posted_at": "20h",
+    "priority": 5,
+    "first_seen": "2026-12-02T18:51:47.033959-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "eecf88446d39059ba44c98cba4371078": {
+    "id": "eecf88446d39059ba44c98cba4371078",
+    "title": "Digital & Motion Designer",
+    "company": "UpGate",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1716326-remote-anywhere-digital-motion-designer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Our team is developing a payment gateway for accepting funds from users on behalf of merchants, as well as sending funds from merchants to users. The system involves storing user payment data and is subject to PCI DSS compliance. It contains multiple integrations with payment systems, providers, and other gateways and processors, including 3DS.\n\nWe\u2019re looking for a Digital & Motion Designer to join our team. You will combine marketing and visual design, motion graphics and video production. You will work closely with Marketing, Sales, Product Managers, Business Analysts and developers, taking projects from the first concept to final delivery.\n\nJob Responsibilities:\nMotion Graphics & Video Production\nCreate motion graphics, animated illustrations, and video content for marketing campaigns and product communications, adding animations, transitions, typography, and visual effects.\n\nProduce and edit short-form videos for social media, product launches, website content, and business events.\n\nDevelop animated product demonstrations and explainer videos that communicate complex payment concepts in a simple and engaging way.\n\nAdapt video and motion assets for different platforms, formats, and communication channels.\n\nManage the video production workflow, from concept and storyboard to editing and final delivery.\n\nMarketing & Visual Design\nDesign landing pages and website updates, managing the process from initial concepts to final UI and developer handoff.\n\nCreate high-quality marketing assets and visuals for product launches, campaigns, Customer Success activities, and business events, including digital advertising, social media, email campaigns, website illustrations, and offline materials.\n\nCreate and format professional presentations, including pitch decks, sales kits, webinar materials, and conference presentations.\n\nMaintain and evolve the product's visual identity, ensuring consistency across all digital and offline communication channels.\n\nCollaborate with Marketing and Sales teams to deliver creative assets aligned with campaign objectives and deadlines.\n\nProduct UX/UI Design\nCollaborate with Product Managers and Business Analysts to create wireframes, prototypes, and UI designs for new product features.\n\nDesign and improve interfaces for dashboards, reports, payment settings, and configuration tools, enhancing navigation, usability, and visual consistency across the merchant Backoffice.\n\nApply and maintain existing UI components and design patterns.\n\nWork with developers to ensure accurate implementation of designs.\n\nYou\u2019ll thrive here if you have\n3+ years of professional experience in digital, visual, or motion design.\n\nStrong portfolio demonstrating marketing design, motion graphics, and video projects.\n\nAdvanced proficiency in Figma and Adobe Creative Suite, particularly Photoshop, Illustrator, After Effects, and Premiere Pro (or equivalent tools).\n\nStrong motion design skills, including animation, transitions, typography animation, and visual storytelling.\n\nHands-on experience with video editing, post-production, and adapting video content for different channels.\n\nExperience designing websites, landing pages, digital campaigns, and marketing materials.\n\nSolid understanding of typography, composition, color theory, branding, and visual communication.\n\nUnderstanding of UX/UI design principles and experience creating web interfaces and interactive prototypes.\n\nAbility to independently manage multiple design projects from concept to final delivery, prioritizing tasks and meeting deadlines.\n\nStrong communication skills and experience collaborating with cross-functional teams.\n\nNice to Have\nExperience working in FinTech, B2B SaaS, or technology companies.\n\nExperience creating product explainer videos and animated UI demonstrations.\n\nFamiliarity with 3D design tools such as Blender or Cinema 4D.\n\nExperience with Rive, Lottie, or other web animation technologies.\n\nFamiliarity with AI-powered image and video generation tools.\n\nBa",
+    "posted_at": "20h",
+    "priority": 5,
+    "first_seen": "2026-12-02T18:51:48.917840-08:00",
     "status": "active",
     "applied_at": null
   }

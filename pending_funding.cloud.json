@@ -1,272 +1,227 @@
 [
   {
     "item": {
-      "company": "Chatflow",
-      "amount": null,
-      "stage": "Pre-Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "Chatflow Raises Pre-seed Round. Chatflow has closed a pre-seed funding round to accelerate the development of its AI-powered customer support and conversational automation platform.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/chatflow-closes-first-pre-seed-round-to-build-ai-customer-support-ticketing-and-mobile-apps/",
-      "priority": 10
-    },
-    "remind_at": "2026-12-01T19:48:00.087480-08:00"
-  },
-  {
-    "item": {
-      "company": "Danish KineDB",
-      "amount": null,
-      "stage": "Pre-Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "Danish KineDB raises pre-seed funding to develop database infrastructure for offline and cloud applications - ArcticStartup. Danish KineDB raises pre-seed funding to develop database infrastructure for offline and cloud applications&nbsp;&nbsp;ArcticStartup",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zTDFaYU9yN0hxYUx5TzU4NV96eTNtQUhLSHAtV2JJbi1WbjdKbVlSTDYtZWh5VU9XMi1QUlloOGV3RUd2cUl1eU84YmZEWDdOUmsxYzhIWmVOaVdBNHB5ZXRWNVEzUdIBZkFVX3lxTE4zTDFaYU9yN0hxYUx5TzU4NV96eTNtQUhLSHAtV2JJbi1WbjdKbVlSTDYtZWh5VU9XMi1QUlloOGV3RUd2cUl1eU84YmZEWDdOUmsxYzhIWmVOaVdBNHB5ZXRWNVEzUQ?oc=5",
-      "priority": 10
-    },
-    "remind_at": "2026-12-01T19:48:05.831623-08:00"
-  },
-  {
-    "item": {
-      "company": "Verra Space",
+      "company": "Caelus Space",
       "amount": "$3.0M",
       "stage": "Pre-Seed",
       "investors": null,
       "location": null,
-      "blurb": "Verra Space Raises $3M Pre-Seed for Physics AI - Payload Space. Verra Space Raises $3M Pre-Seed for Physics AI&nbsp;&nbsp;Payload Space",
+      "blurb": "Caelus Space Raises $3M Pre-seed. Caelus Space raises $3 million in pre-seed funding to expand its AI-driven infrastructure risk monitoring and predictive analytics platform.",
       "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40MjNZT2dLcE9mT2JMbUNzLVI5QXBwWlAtODBmOGhNQ0dFQWdKQ1J3NnJVRkZxNVpVeEItSl9QczZtXzF4LVVjQUk2Ql9jNEk1LTU1WXJKWS05eVp6RDA1dm1USW5OaEJiRHpFQ29WbF9Xd2VMbUl5NUZsWQ?oc=5",
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/caelus-space-raises-3m-pre-seed/",
       "priority": 10
     },
-    "remind_at": "2026-12-01T19:48:11.886646-08:00"
+    "remind_at": "2026-12-02T19:22:12.767626-08:00"
+  },
+  {
+    "item": {
+      "company": "Veridox",
+      "amount": "$6.5M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Veridox Raises $6.5M Seed. Veridox raises $6.5M seed round led by NPIF II to scale its AI-powered fraud prevention platform and expand its global market presence.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/veridox-raises-6-5m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-02T19:22:15.568774-08:00"
+  },
+  {
+    "item": {
+      "company": "Khal",
+      "amount": "$1.8M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Khal Raises $1.8M Seed. Khal raises $1.8M seed round led by Big Bets to expand its enterprise AI agent platform for automated customer service and sales.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/khal-raises-1-8m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-02T19:22:18.363826-08:00"
   },
   {
     "item": {
       "company": "OOAK",
+      "amount": "$3.7M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "OOAK Raises $3.7M Seed. OOAK raises $3.7M in seed funding to expand its data platform that helps AI labs train agents on real-world enterprise workflows.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/ooak-lab-raises-3-7m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-02T19:22:21.159494-08:00"
+  },
+  {
+    "item": {
+      "company": "Augment",
       "amount": "$100.0M",
-      "stage": "Seed",
-      "investors": null,
-      "location": "San Francisco",
-      "blurb": "AI data startup OOAK hits $100 million annual revenue run rate on just $3.7 million in seed funding. AI startups are raising billions of dollars to build models that can perform everyday office tasks. One startup is building a business by selling the data those models need to be useful. OOAK, a Paris- and San Francisco-based AI data [&#8230;]\nThe post AI data startup OOAK hits $100 million annual revenue run rate on just $3.7 million in seed funding first appeared on Tech Startups.",
-      "founders": [],
-      "source": "TechStartups",
-      "url": "https://techstartups.com/2026/12/01/ai-data-startup-ooak-hits-100-million-annual-revenue-run-rate-on-just-3-7-million-in-seed-funding/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-01T19:48:15.186772-08:00"
-  },
-  {
-    "item": {
-      "company": "Vuon",
-      "amount": "$10.0M",
-      "stage": "Seed",
+      "stage": "Series B",
       "investors": null,
       "location": null,
-      "blurb": "Vuon Raises $10M Seed. Vuon raises $10M in a seed round led by Nat Friedman and Daniel Gross to build accuracy verification software for enterprise AI agents.",
+      "blurb": "Augment Raises $100M Series B. Augment raises $100M Series B led by Generation Investment Management to scale its agentic AI platform for supply chain management workflows.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/vuon-raises-10m-seed/",
-      "priority": 9
+      "url": "https://www.thesaasnews.com/news/augment-raises-100m-series-b/",
+      "priority": 7
     },
-    "remind_at": "2026-12-01T19:48:18.021588-08:00"
+    "remind_at": "2026-12-02T19:22:24.140399-08:00"
   },
   {
     "item": {
-      "company": "Dots",
-      "amount": "$7.0M",
-      "stage": "Seed",
-      "investors": null,
+      "company": "gaiia Expands Series B",
+      "amount": "$62.5M",
+      "stage": "Series B",
+      "investors": "JMI Equity, Inovia Capital",
       "location": null,
-      "blurb": "Dots Raises $7M Seed. Dots raises $7M in a seed round led by Tzalir Momentum to scale its IT logistics and asset management platform for global startups.",
+      "blurb": "gaiia Expands Series B to US$62.5 Million. gaiia raises $62.5M in an expanded Series B round led by JMI Equity and Inovia Capital to scale its AI-native operating system for telecom operators.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/dots-raises-7m-seed/",
-      "priority": 9
+      "url": "https://www.thesaasnews.com/news/gaiia-expands-series-b-to-us-62-5-million/",
+      "priority": 7
     },
-    "remind_at": "2026-12-01T19:48:21.028968-08:00"
+    "remind_at": "2026-12-02T19:22:29.514043-08:00"
   },
   {
     "item": {
-      "company": "Artaud AI",
-      "amount": null,
-      "stage": "Seed",
-      "investors": "Mashup Ventures",
-      "location": null,
-      "blurb": "Artaud AI Secures Seed Investment. Artaud AI raises a seed round led by Mashup Ventures to scale its on-device voice AI software for industrial maintenance in high-noise environments.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/arto-ai-a-developer-of-on-device-voice-artificial-intelligence-has-secured-early-stage-investment/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-01T19:48:23.889794-08:00"
-  },
-  {
-    "item": {
-      "company": "Soket AI",
-      "amount": "$27.0M",
-      "stage": "Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "Soket AI raises $27 million in seed round - Deccan Herald. Soket AI raises $27 million in seed round&nbsp;&nbsp;Deccan Herald",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcTdXZElfLV8xeDdtU2VOdlZwSVYzRnZ1SU51aE5RNThYVVJxOVgxS0lpWmc5N0JqUTlpd1dJb1huZHJxTDlVUk1TMUhONlNnTlM2S2FtLVh0MkFUdTY5M0hBMEVQY205R293TmFhSDI2MzVyUC1QZXZHbF9ObUZ6NHd2MnhBY3pfeEtvbng2RjZFWGtzdnlCRHRoLUM?oc=5",
-      "priority": 9
-    },
-    "remind_at": "2026-12-01T19:48:26.873650-08:00"
-  },
-  {
-    "item": {
-      "company": "Petual",
-      "amount": "$25.0M",
-      "stage": "Series A",
-      "investors": null,
-      "location": "San Francisco",
-      "blurb": "Petual raises $25M Series A led to automate internal audits and SOX compliance with AI agents. Enterprise auditors spend countless hours collecting evidence, testing financial controls, and preparing documentation. San Francisco-based AI startup Petual wants to give them that time back without removing human judgment from the process. Petual announced Tuesday that it has raised $25 [&#8230;]\nThe post Petual raises $25M Series A led to automate internal audits and SOX compliance with AI agents fi",
-      "founders": [],
-      "source": "TechStartups",
-      "url": "https://techstartups.com/2026/12/01/petual-raises-25m-series-a-led-to-automate-internal-audits-and-sox-compliance-with-ai-agents/",
-      "priority": 8
-    },
-    "remind_at": "2026-12-01T19:48:29.824939-08:00"
-  },
-  {
-    "item": {
-      "company": "Slovenia's Sunrise Robotics",
-      "amount": null,
-      "stage": "Series A",
-      "investors": null,
-      "location": null,
-      "blurb": "Slovenia's Sunrise Robotics raises $40 mln in Series A funding - SeeNews. Slovenia's Sunrise Robotics raises $40 mln in Series A funding&nbsp;&nbsp;SeeNews",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdzdXT3FOVGkzYk1OeVQyVWwzLXRDeXlVZjUtdUJRaElRaHF1ZHIzZERnQndZRXVQbWRRaXpOUzZFUkZramRCcnFjOEVSYmt1SG1vMjFMNU1kMDgxMXNvMWlsb29EYW9vdW9qS2xiREdrT3VteHRkS0FfcEdiblhORjNKYXcyazZGUDVLbTFMQmhoN1dKbjBnNA?oc=5",
-      "priority": 8
-    },
-    "remind_at": "2026-12-01T19:48:35.343883-08:00"
-  },
-  {
-    "item": {
-      "company": "Aries Global",
-      "amount": "$500.0M",
+      "company": "Ora",
+      "amount": "$75.0M",
       "stage": null,
-      "investors": "General Catalyst",
+      "investors": "Sequoia, Bessemer",
       "location": null,
-      "blurb": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst. Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "blurb": "Ora raises $75M with backing from Sequoia, Index and Bessemer to prepare websites for AI agents - Mezha.net. Ora raises $75M with backing from Sequoia, Index and Bessemer to prepare websites for AI agents&nbsp;&nbsp;Mezha.net",
       "founders": [],
-      "source": "TechCrunch Venture",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "Sequoia (news)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwazlfVUpOR05KakdyclBfV0RBNXBGZ1JiTUlDdXBCbHVyRmF5U2xwSFJlMFBSY2dJSnFfQklxdklEdUhyZUl3Qk15ZkNaTzI3VEtYS0NXbm9WLVVlVHNmSW9XWXc4bXhPakowcEs0bXBaWV84N2FZWkdVeFNpTTA?oc=5",
       "priority": 6
     },
-    "remind_at": "2026-12-01T19:48:54.921261-08:00"
+    "remind_at": "2026-12-02T19:22:33.139943-08:00"
   },
   {
     "item": {
-      "company": "Eon",
-      "amount": "$250.0M",
+      "company": "aiming",
+      "amount": "$2.0M",
+      "stage": null,
+      "investors": null,
+      "location": "Seattle",
+      "blurb": "Ex-AWS leaders raise $2M for Blunom, a Seattle-area startup aiming to rein in corporate AI. Two former AWS leaders launched Blunom to help big companies keep track of the AI tools and automated agents their employees use, including what they do and what they cost. The startup just raised $2 million.  Read More",
+      "founders": [],
+      "source": "GeekWire Funding",
+      "url": "https://www.geekwire.com/2026/ex-aws-leaders-raise-2m-for-blunom-a-seattle-area-startup-aiming-to-rein-in-corporate-ai/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-02T19:22:36.117903-08:00"
+  },
+  {
+    "item": {
+      "company": "Narrative",
+      "amount": "$30.0M",
+      "stage": null,
+      "investors": null,
+      "location": "New York",
+      "blurb": "AI startup Narrative emerges from stealth with $30 million to modernize risk and compliance for banks and fintechs. AI is helping banks and fintechs build products faster than their compliance teams can review them. That growing disconnect has created an opening for Narrative, a New York-based AI startup that emerged from stealth on Wednesday with $30 million in [&#8230;]\nThe post AI startup Narrative emerges from stealth with $30 million to modernize risk and compliance for banks and fintechs f",
+      "founders": [],
+      "source": "TechStartups",
+      "url": "https://techstartups.com/2026/12/02/ai-startup-narrative-emerges-from-stealth-with-30-million-to-modernize-risk-and-compliance-for-banks-and-fintechs/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-02T19:22:39.022990-08:00"
+  },
+  {
+    "item": {
+      "company": "Google",
+      "amount": "$17.0B",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "AI data startup Eon raises $250M at $7B valuation. Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+      "blurb": "Google to invest $17 billion in Georgia data center as AI infrastructure race intensifies. Google announced Wednesday that it will invest $17 billion to develop a new data center campus in Columbia County, Georgia, creating thousands of construction jobs and 450 long-term operational roles as technology giants commit unprecedented sums to AI infrastructure. The [&#8230;]\nThe post Google to invest $17 billion in Georgia data center as AI infrastructure race intensifies first appeared on Tech Star",
       "founders": [],
-      "source": "TechCrunch Startups",
-      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "source": "TechStartups",
+      "url": "https://techstartups.com/2026/12/02/google-to-invest-17-billion-in-georgia-data-center-as-ai-infrastructure-race-intensifies/",
       "priority": 3
     },
-    "remind_at": "2026-12-01T19:48:57.707405-08:00"
+    "remind_at": "2026-12-02T19:22:41.819173-08:00"
   },
   {
     "item": {
-      "company": "Pure",
-      "amount": "$12.5M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Pure raises $12.5 million to build a modern market for precious metals. Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
-      "founders": [],
-      "source": "TechCrunch Startups",
-      "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-01T19:49:00.998729-08:00"
-  },
-  {
-    "item": {
-      "company": "TerraFirma",
+      "company": "Funding News Today",
       "amount": "$290.0M",
       "stage": null,
       "investors": null,
       "location": "Austin",
-      "blurb": "TerraFirma raises $290M at a $2.9B valuation to expand its robotic construction fleet. Robotic construction startup TerraFirma Inc. today announced that it has raised $290 million in new funding on a $2.9 billion valuation, less than five months after its last raise. The funding is intended to help the Austin-based company expand its robotic fleet, add new equipment types and take on larger public and private projects. TerraFirma [&#8230;]\nThe post TerraFirma raises $290M at a $2.9B valuation to",
+      "blurb": "Startup Funding News Today, December 2, 2026: Augment, Eon, Captura, TerraFirma, Refeyn, Kernel & More. Investors are pouring hundreds of millions of dollars into companies that make AI useful after it leaves the model. Austin-based TerraFirma raised $290 million to expand its robotic construction business, Eon secured $250 million to protect and deliver enterprise data, [&#8230;]\nThe post Startup Funding News Today, December 2, 2026: Augment, Eon, Captura, TerraFirma, Refeyn, Kernel & More firs",
       "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/01/terrafirma-raises-290m-at-a-2-9b-valuation-to-expand-its-robotic-construction-fleet/",
+      "source": "TechStartups",
+      "url": "https://techstartups.com/2026/12/02/startup-funding-news-today-december-2-2026-augment-captura-terrafirma-eon-refeyn-kernel-more/",
       "priority": 3
     },
-    "remind_at": "2026-12-01T19:49:03.860197-08:00"
+    "remind_at": "2026-12-02T19:22:48.022766-08:00"
   },
   {
     "item": {
-      "company": "Ex-investor",
-      "amount": "$48.0M",
+      "company": "Agent.Shop",
+      "amount": "$2.0M",
+      "stage": null,
+      "investors": "Caravela Capital",
+      "location": null,
+      "blurb": "Agent.Shop Raises $2M in Funding. Agent.Shop raises $2M in a funding round led by Caravela Capital to advance its AI-powered agentic commerce platform and drive international expansion.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/agent-shop-raises-2m-other/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-02T19:22:50.774714-08:00"
+  },
+  {
+    "item": {
+      "company": "Mint Security",
+      "amount": "$35.0M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "Ex-investor raises $48M from Plural to build a lender for factory robots. Engineering firms that win factory automation contracts typically have to pay for the equipment and engineers many months&#8230;",
+      "blurb": "Mint Security Raises $35M in Funding. Mint Security launches with $35M in funding to secure enterprise AI agents using a proprietary platform for real-time threat detection and monitoring.",
       "founders": [],
-      "source": "Tech Funding News",
-      "url": "https://techfundingnews.com/plural-leads-48m-pre-seed-cenotian-factory-robots/",
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/mint-security-raises-35m-other/",
       "priority": 3
     },
-    "remind_at": "2026-12-01T19:49:07.036499-08:00"
+    "remind_at": "2026-12-02T19:22:56.151972-08:00"
   },
   {
     "item": {
-      "company": "Superhuman Acquires Hoop",
-      "amount": null,
+      "company": "Re-Leased",
+      "amount": "$120.0M",
+      "stage": null,
+      "investors": "FTV Capital",
+      "location": null,
+      "blurb": "Re-Leased Raises $120M Growth Capital. Re-Leased raises $120M in growth capital led by FTV Capital to accelerate its agentic AI development and expand its commercial property platform globally.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/re-leased-raises-120m-growth-capital/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-02T19:23:07.916849-08:00"
+  },
+  {
+    "item": {
+      "company": "Dyna Robotics Talks",
+      "amount": "$300.0M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "Superhuman Acquires Hoop, the AI Task Manager Built by Trello\u2019s Early Executives. A to-do list that writes itself. Millions of tasks captured. Happy customers. Now Hoop, built by Trello's early execs, is joining Superhuman to bring that idea to a suite with 40M users.",
+      "blurb": "Dyna Robotics Talks to Raise $300 Million - Wisevoter. Dyna Robotics Talks to Raise $300 Million&nbsp;&nbsp;Wisevoter",
       "founders": [],
-      "source": "AlleyWatch",
-      "url": "https://www.alleywatch.com/2026/12/superhuman-acquires-hoop-ai-task-manager-trello-executives/",
+      "source": "First Round (news)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY01uT3BDV042TnBpWnR1M2JGQlpIZk4tZFZQNzVFeEZYMkdpZEtsc0JPMk10d0NPMWpMc2psaXBSY3NBeEJFbFdzc2ZZWDZ1d0RyVkFoWHVEaVdfOEpyamdRVGpYZGJGbl9tWDNXN0w4dFAtdFFsdTJCRXNPeW1iV2RpaTRncWp3YXBuMmhFN08xRkoxWHZVb0F1alA?oc=5",
       "priority": 3
     },
-    "remind_at": "2026-12-01T19:49:12.920928-08:00"
-  },
-  {
-    "item": {
-      "company": "San Francisco Startup",
-      "amount": "$25.0M",
-      "stage": null,
-      "investors": null,
-      "location": "San Francisco",
-      "blurb": "San Francisco Startup Raises $25M for Audit Software - Wisevoter. San Francisco Startup Raises $25M for Audit Software&nbsp;&nbsp;Wisevoter",
-      "founders": [],
-      "source": "a16z (news)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSGR4S1ZpSDlXRFpjdnBWck1lSVhPODQ5MDZVVHdFRlg4WUp1RHltY2laZ2t6NkE1eEhYdElHSk5jNFN2WG1CRk1NSGt0eXp1RThNRjRmWjNXNmw0VllTcnhFWVpYODE5c0cxT004OXY1b25xR2FzeHhvS0E1Zl9iWUNoWTcxZVZSQzR2VkR2T080azBCc1ZKSGdIWkgwM0E1RnVaU0w1OFVkQQ?oc=5",
-      "priority": 3
-    },
-    "remind_at": "2026-12-01T19:49:19.326215-08:00"
-  },
-  {
-    "item": {
-      "company": "Kernel",
-      "amount": "$60.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Exclusive / AI browser startup Kernel raises $60M - Semafor. Exclusive / AI browser startup Kernel raises $60M&nbsp;&nbsp;Semafor",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWR4UmluN29GTFU1ZHVneEZJQzgycFZQVnBFZHI0Qms1ZUlVcEZ5Q2szRnY4TnQwdkFNdktMVTQ0R2FMM2YyMWZYc1NTOGI2eklvSnMxMEVmVFZHQVpTMUFyRHZXUEk3RnI5WUl1blFtSlFBM0VHSWpxWlBBcy1HaDBYZVEzQQ?oc=5",
-      "priority": 3
-    },
-    "remind_at": "2026-12-01T19:49:22.176622-08:00"
+    "remind_at": "2026-12-02T19:23:13.089435-08:00"
   }
 ]
