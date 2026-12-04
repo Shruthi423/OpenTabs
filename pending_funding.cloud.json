@@ -1,257 +1,182 @@
 [
   {
     "item": {
-      "company": "Twilight",
-      "amount": "$5.3M",
-      "stage": "Pre-Seed",
-      "investors": "Sequoia: CoinDesk - CryptoRank Crypto infrastructure startup Twilight raises",
-      "location": null,
-      "blurb": "Crypto infrastructure startup Twilight raises $5.3M pre-seed backed by Sequoia: CoinDesk - CryptoRank. Crypto infrastructure startup Twilight raises $5.3M pre-seed backed by Sequoia: CoinDesk&nbsp;&nbsp;CryptoRank",
-      "founders": [],
-      "source": "Sequoia (news)",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KSWxDSDJBYmNYMHhFQnBZT0tjODQxWWJDT3dMMlZqYnc4YjFpa1NCZXJrdm5zbVZ5djlpSDE2M00wOGRLeExGeG5oVHQ1dFpkLUJQWWZQTEl2Wi11T3ZmbXNfeHJzRlFidE8xRFpWRTRJeUk?oc=5",
-      "priority": 13
-    },
-    "remind_at": "2026-12-03T20:18:37.399133-08:00"
-  },
-  {
-    "item": {
-      "company": "Pangram",
-      "amount": "$50.0M",
-      "stage": "Series A",
-      "investors": "Andreessen Horowitz",
-      "location": null,
-      "blurb": "Andreessen Horowitz leads $50M Series A for AI detection startup Pangram - Bloomberg - Investing.com. Andreessen Horowitz leads $50M Series A for AI detection startup Pangram - Bloomberg&nbsp;&nbsp;Investing.com",
-      "founders": [],
-      "source": "a16z (news)",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ1RPZ0JVUFlfb0p3cG9fTlF2QzlQQzU4NGYxbjhoQlpNam5HSlI1eGgxWHY1V1FqSXBjSzJiQ2ZwU2Nhb2UtSzh1R1pha1FrT2ZIcXFjQVBGVUdPRndteDByN3JuUTJEWHJkcEo2OG9lLVR1SFV6YzkzX1kxN1V1SUhXcXlUSzZiMkphOXRYc0NiWGVpR2FWdkdpY25ZVHBPUWlPWC1leHBxU2dEY3Z1UmZxcXdoa1RUWXk1N0JWWFB0UW50VkRSRGJKWll6d1NJUHN5ME4zOEc5WFBM?oc=5",
-      "priority": 11
-    },
-    "remind_at": "2026-12-03T20:18:40.322580-08:00"
-  },
-  {
-    "item": {
-      "company": "Blunom",
-      "amount": "$2.0M",
+      "company": "AIEngineer",
+      "amount": null,
       "stage": "Pre-Seed",
       "investors": null,
-      "location": "Seattle",
-      "blurb": "Blunom Raises $2M Pre-seed. Blunom raises $2M pre-seed round led by Seattle's AI House to expand its sovereign AI operating system for enterprise governance and security.",
+      "location": null,
+      "blurb": "AIEngineer Raises $210,000 Pre-seed. AIEngineer raises $210,000 in pre-seed funding from MC2+ to scale its AI-powered digester optimization solutions for the biogas industry.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/blunom-raises-2m-pre-seed/",
+      "url": "https://www.thesaasnews.com/news/aiengineer-raises-210000-pre-seed/",
       "priority": 10
     },
-    "remind_at": "2026-12-03T20:18:43.202423-08:00"
+    "remind_at": "2026-12-04T06:22:49.717036-08:00"
   },
   {
     "item": {
-      "company": "Notbet",
-      "amount": "$1.3M",
-      "stage": "Pre-Seed",
-      "investors": null,
+      "company": "Method Security",
+      "amount": "$140.0M",
+      "stage": "Series B",
+      "investors": "Elad Gil and Thrive Capital",
       "location": null,
-      "blurb": "This week: Notbet raises $1.3M pre-seed to build a social trading platform for sports - Betting Startups. This week: Notbet raises $1.3M pre-seed to build a social trading platform for sports&nbsp;&nbsp;Betting Startups",
+      "blurb": "Method Security Raises $140M Series B. Method Security raises $140M in Series B funding at a $1.4B valuation led by Elad Gil and Thrive Capital to expand its AI cybersecurity platform.",
       "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQTNJaGwxclJrYU5POXItbVdzbi11cmtHbTFFWWNmTFRDZnhkVVFPbXFCTVowTGhyampsem9FajJjOG0zbWFEbDhKUWkxUVpGZHVwdkV0LVJrTEwycGxMMTdZX0djUWhkV0Jpdk02Z3hEZDJtdEpOTnk2N0tOMkhacDZ3WHV5amtrdHRGUm9qTmhTVlpxWU9ZWQ?oc=5",
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/method-security-raises-140m-series-b/",
       "priority": 10
     },
-    "remind_at": "2026-12-03T20:18:46.243589-08:00"
+    "remind_at": "2026-12-04T06:22:55.544643-08:00"
   },
   {
     "item": {
-      "company": "Derive",
-      "amount": "$2.7M",
-      "stage": "Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "Derive Raises $2.7M Seed. Derive raises $2.7M seed round led by Black Nova to scale its AI-native financial platform for multi-entity spend management and accounts payable automation.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/derive-raises-2-7m-seed/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-03T20:18:49.058250-08:00"
-  },
-  {
-    "item": {
-      "company": "OS Benefits",
-      "amount": "$3.3M",
-      "stage": "Seed",
-      "investors": "The Artemis Fund",
-      "location": null,
-      "blurb": "OS Benefits Raises $3.3M Seed. OS Benefits raises $3.3M in seed funding led by The Artemis Fund to scale its hospitality-focused benefits platform and expand into new industries.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/os-benefits-raises-3-3m-seed/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-03T20:18:54.798046-08:00"
-  },
-  {
-    "item": {
-      "company": "Away AI",
-      "amount": "$1.1M",
-      "stage": "Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "Away AI Raises $1.1M Seed. Away AI raises $1.1 million in seed funding led by IndiaQuotient to expand its agentic AI travel booking platform and partner network.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/away-ai-raises-1-1m-seed/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-03T20:18:57.797451-08:00"
-  },
-  {
-    "item": {
-      "company": "WarpWare",
-      "amount": "$3.5M",
-      "stage": "Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "WarpWare Raises $3.5M Seed. WarpWare raises $3.5M in a seed round led by FUSE to scale its space mission software platform and accelerate spacecraft development for engineers.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/warpware-raises-3-5m-seed/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-03T20:19:00.650125-08:00"
-  },
-  {
-    "item": {
-      "company": "Discovery Loop",
+      "company": "Funding News Today",
       "amount": "$1.2B",
       "stage": "Seed",
       "investors": null,
       "location": null,
-      "blurb": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round - Reuters. Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round&nbsp;&nbsp;Reuters",
+      "blurb": "Startup Funding News Today, December 3, 2026: BostonGene, Discovery Loop, CatalYm, Outset, Rangeview & More. Today&#8217;s funding news is led by Discovery Loop, the AI research startup co-founded by former Google chief scientist Jeff Dean, which announced the close of a massive $1.2 billion seed round. But the more revealing story may be what investors [&#8230;]\nThe post Startup Funding News Today, December 3, 2026: BostonGene, Discovery Loop, CatalYm, Outset, Rangeview & More first appeared on",
       "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
+      "source": "TechStartups",
+      "url": "https://techstartups.com/2026/12/03/startup-funding-news-today-december-3-2026-bostongene-discovery-loop-catalym-outset-rangeview-more/",
       "priority": 9
     },
-    "remind_at": "2026-12-03T20:19:06.438072-08:00"
+    "remind_at": "2026-12-04T06:23:01.248894-08:00"
   },
   {
     "item": {
-      "company": "Legion Health",
-      "amount": "$17.0M",
-      "stage": "Series A",
-      "investors": "Nava Ventures",
+      "company": "Isomorph",
+      "amount": "$3.5M",
+      "stage": "Seed",
+      "investors": null,
       "location": null,
-      "blurb": "Legion Health Raises $17M Series A. Legion Health raises $17M Series A led by Nava Ventures to scale its AI-native virtual psychiatric clinic platform and expand operations.",
+      "blurb": "Isomorph Raises $3.5M Seed. Isomorph raises $3.5 million in seed funding led by RTP Global to expand its AI governance platform for enterprise employee-built applications.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/legion-health-raises-17m-series-a/",
-      "priority": 8
+      "url": "https://www.thesaasnews.com/news/isomorph-raises-3-5m-seed/",
+      "priority": 9
     },
-    "remind_at": "2026-12-03T20:19:12.817269-08:00"
+    "remind_at": "2026-12-04T06:23:04.001647-08:00"
   },
   {
     "item": {
-      "company": "Chowdeck",
-      "amount": "$21.0M",
+      "company": "ScopedLayer AI",
+      "amount": "$1.1M",
+      "stage": "Seed",
+      "investors": "York IE",
+      "location": null,
+      "blurb": "ScopedLayer AI Raises $1.1M Seed. ScopedLayer AI raises $1.1 million in a seed round led by York IE to develop its enterprise AI context and governance platform.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/scopedlayer-ai-raises-1-1m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-04T06:23:07.570227-08:00"
+  },
+  {
+    "item": {
+      "company": "Trii",
+      "amount": "$8.95M",
+      "stage": "Series A",
+      "investors": null,
+      "location": null,
+      "blurb": "Trii Raises $8.95M Series A. Colombian fintech Trii raises $8.95 million in a Series A round led by L4 Venture Builder to expand its investment platform across Latin America.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/trii-raises-8-95m-series-a/",
+      "priority": 8
+    },
+    "remind_at": "2026-12-04T06:23:10.655226-08:00"
+  },
+  {
+    "item": {
+      "company": "JusToken",
+      "amount": "$10.0M",
+      "stage": "Series A",
+      "investors": "Bunge Ventures, Borderless Capital, Visa",
+      "location": null,
+      "blurb": "JusToken Raises $10M Series A. JusToken raises $10M in a Series A round led by Bunge Ventures, Borderless Capital, Visa, and Tuesday Capital to expand its blockchain asset platform.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/justoken-raises-10m-series-a/",
+      "priority": 8
+    },
+    "remind_at": "2026-12-04T06:23:13.662546-08:00"
+  },
+  {
+    "item": {
+      "company": "Pangram",
+      "amount": null,
+      "stage": "Series A",
+      "investors": null,
+      "location": null,
+      "blurb": "Pangram raises Series A to catch AI writing - StartupHub.ai. Pangram raises Series A to catch AI writing&nbsp;&nbsp;StartupHub.ai",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYlV0NmJEU0poNGoyVWdoWEctcUdBY0RhMGR5d1U2RHBzTnpteVIzV191aDFhYmNSUU1ldjFMNjF5a1lLbWp0Wlc0d1p0MWhGSjF4YVdCemdhM3ZwNG13VVRPNlJRTWZvSHloS253bEMyejVSTG8xOGhyRUFzbTY0UGRVdUtDOWtkVlhkTnc2aXdfcXFkbHhCRHBMUHM?oc=5",
+      "priority": 8
+    },
+    "remind_at": "2026-12-04T06:23:19.251819-08:00"
+  },
+  {
+    "item": {
+      "company": "Zenysis",
+      "amount": null,
       "stage": "Series B",
       "investors": null,
       "location": null,
-      "blurb": "Chowdeck Raises $21M Series B. Chowdeck raises $21 million in Series B funding to scale its on-demand delivery platform and quick commerce operations across African markets.",
+      "blurb": "Zenysis secures Series B. Zenysis raises Series B funding led by the Steele Foundation for Hope to expand its data software operations and presence across Africa.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/chowdeck-raises-21m-series-b/",
+      "url": "https://www.thesaasnews.com/news/zenysis-secures-series-b/",
       "priority": 7
     },
-    "remind_at": "2026-12-03T20:19:22.864638-08:00"
+    "remind_at": "2026-12-04T06:23:22.115147-08:00"
   },
   {
     "item": {
-      "company": "Cognition",
-      "amount": "$3.0B",
+      "company": "Fly Media",
+      "amount": "$10.0M",
       "stage": null,
-      "investors": "Founders Fund, General Catalyst, Lightspeed",
-      "location": null,
-      "blurb": "Cognition raises $3B+ in funding for its Devin vibe coding platform. Cognition Inc. today announced that it has raised more than $3 billion in funding at a $78 billion valuation.\u00a0 Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir led the investment. The deal comes just three months after Cognition\u2019s previous multibillion-dollar round. The startup says that its annualized recurring revenue jumped by $500 million to [&#8230;]\nThe post Cognition raises $3B+ in funding for its ",
-      "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
-      "priority": 6
-    },
-    "remind_at": "2026-12-03T20:19:26.043377-08:00"
-  },
-  {
-    "item": {
-      "company": "Aikido Security",
-      "amount": "$370.0M",
-      "stage": "Series C",
-      "investors": "PSG Equity",
-      "location": null,
-      "blurb": "Aikido Security Raises $370M Series C. Aikido Security raises $370M in Series C funding at a $4B valuation led by PSG Equity to expand its AI-native cybersecurity platform and workforce.",
+      "investors": null,
+      "location": "Miami",
+      "blurb": "Fly Media Raises $10M in Funding. Fly Media raises $10 million led by LiveMode to expand its AI-native animation studio operations and move headquarters to Miami.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/aikido-security-raises-370m-series-c/",
-      "priority": 6
+      "url": "https://www.thesaasnews.com/news/fly-media-raises-10m-other/",
+      "priority": 3
     },
-    "remind_at": "2026-12-03T20:19:31.727938-08:00"
+    "remind_at": "2026-12-04T06:23:42.885383-08:00"
   },
   {
     "item": {
-      "company": "Outset",
-      "amount": "$80.0M",
-      "stage": "Series C",
-      "investors": "Scale Venture Partners",
+      "company": "FinalForms",
+      "amount": null,
+      "stage": null,
+      "investors": "FinalForms Secures Growth, Blue Ladder Capital",
       "location": null,
-      "blurb": "Outset Raises $80M Series C. Outset raises $80M in Series C funding led by Scale Venture Partners to scale its AI-native customer research and simulation platform.",
+      "blurb": "FinalForms Secures Growth Investment. FinalForms secures a growth investment from Blue Ladder Capital to accelerate product development and expand its K-12 school registration software platform.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/outset-raises-80m-series-c/",
-      "priority": 6
-    },
-    "remind_at": "2026-12-03T20:19:36.288629-08:00"
-  },
-  {
-    "item": {
-      "company": "look",
-      "amount": null,
-      "stage": null,
-      "investors": null,
-      "location": "Silicon Valley",
-      "blurb": "Vibe-coding startups look to advertising for growth, but spam risks loom. Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "founders": [],
-      "source": "TechCrunch Startups",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "url": "https://www.thesaasnews.com/news/finalforms-secures-growth-investment/",
       "priority": 3
     },
-    "remind_at": "2026-12-03T20:19:39.118354-08:00"
+    "remind_at": "2026-12-04T06:23:45.788898-08:00"
   },
   {
     "item": {
-      "company": "Roger Healthcare",
-      "amount": "$30.0M",
+      "company": "Hiverge",
+      "amount": "$40.0M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "Roger Healthcare raises $30M to give home health workers breathing room. Roger Labs Inc., the company behind Roger Healthcare, an artificial intelligence platform for home health, today announced it has raised $30 million, led by M13, to reduce the burden on healthcare workers\u2019 time. Many Americans receive care at home, but many healthcare workers find themselves buried under mountains of documentation. This stresses workers and leads [&#8230;]\nThe post Roger Healthcare raises $30M to give home ",
+      "blurb": "Hiverge Raises $40M in Funding. Hiverge raises $40 million led by Plural and NVIDIA to scale its AI platform that orchestrates research agents for autonomous algorithm discovery.",
       "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/03/roger-healthcare-raises-30m-to-give-home-health-workers-breathing-room/",
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/hiverge-raises-40m-other/",
       "priority": 3
     },
-    "remind_at": "2026-12-03T20:19:44.662796-08:00"
-  },
-  {
-    "item": {
-      "company": "Leopold\u2019s 167-Page Comeback",
-      "amount": null,
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "20VC x SaaStr: Leopold\u2019s 167-Page Comeback, OpenAI\u2019s $1.25 Trillion Problem, ElevenLabs vs. Stripe, and Why Refounding in 2027 Is Late. Harry Stebbings, Jason Lemkin, and Rory O&#8217;Driscoll on the hedge fund letter everyone read, the end of infinite private capital, why agents don&#8217;t churn, and the platform funds that are winning Rory is back this week, and he arrived having read all 167 pages of Leopold Aschenbrenner&#8217;s investor letter. The episode moved from that letter... Continu",
-      "founders": [],
-      "source": "SaaStr",
-      "url": "https://www.saastr.com/20vc-x-saastr-leopolds-167-page-comeback-openais-1-25-trillion-problem-elevenlabs-vs-stripe-and-why-refounding-in-2027-is-late/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-03T20:19:51.149281-08:00"
+    "remind_at": "2026-12-04T06:23:48.786737-08:00"
   }
 ]
