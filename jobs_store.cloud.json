@@ -1064,10 +1064,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-09-27T04:11:58.830874-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-06T02:02:19.954162-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
+    "dead_strikes": 2
   },
   "6525d9fbcb976e34664293e55985f5fb": {
     "id": "6525d9fbcb976e34664293e55985f5fb",
@@ -9622,7 +9622,7 @@
     "first_seen": "2026-11-10T03:30:47.044545-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-25T16:47:48.179189-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "5f64be12fe270cca041389a083fde238": {
@@ -12129,7 +12129,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "2198806dcaccb530fa917c71af9ab96e": {
@@ -12151,7 +12151,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "21003793f6e35e6fa64aa9c31bb6a558": {
@@ -12173,7 +12173,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "37d89a2021dad5d9870ca90f8341ec4b": {
@@ -12194,7 +12194,7 @@
     "first_seen": "2026-11-22T20:59:12.171270-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "dc22221c98d9daee21c3d0c086621708": {
@@ -12216,7 +12216,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "18fcd1a54c37953182da8ed5ced5be6a": {
@@ -12237,7 +12237,7 @@
     "first_seen": "2026-11-22T20:59:15.922726-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "64d75d26631a2a6653d0974e94755aef": {
@@ -12259,7 +12259,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00"
+    "checked_at": "2026-12-06T10:48:48.389507-08:00"
   },
   "5d7e5b5ab91ec6e9a37cdf02f9044065": {
     "id": "5d7e5b5ab91ec6e9a37cdf02f9044065",
@@ -12279,7 +12279,7 @@
     "first_seen": "2026-11-22T20:59:19.397743-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "832dde424ae3f7aad79dfa4bd8925cc2": {
@@ -12300,7 +12300,7 @@
     "first_seen": "2026-11-22T20:59:21.252039-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "095557c98b4dbd428fb3871bb7f81ef7": {
@@ -12322,7 +12322,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 2,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00"
+    "checked_at": "2026-12-06T10:48:48.389507-08:00"
   },
   "437529ff1ca8f7531f461dccde057f07": {
     "id": "437529ff1ca8f7531f461dccde057f07",
@@ -12342,7 +12342,7 @@
     "first_seen": "2026-11-22T20:59:24.970530-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "210884848ddb56ae45ed397bca75abd9": {
@@ -12363,7 +12363,7 @@
     "first_seen": "2026-11-22T20:59:26.829229-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "f3688e701e6e7fc3de6f169fd42f47a4": {
@@ -12385,7 +12385,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "4250d95f836c7b6d1d868c2adede4c48": {
@@ -12406,7 +12406,7 @@
     "first_seen": "2026-11-22T20:59:30.433240-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "4427aae198cc5f5d7cc15fd2bdaffe35": {
@@ -12428,7 +12428,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 2,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00"
+    "checked_at": "2026-12-06T10:48:48.389507-08:00"
   },
   "392af05cc0931386c46b9f6c8b375fd1": {
     "id": "392af05cc0931386c46b9f6c8b375fd1",
@@ -12470,7 +12470,8 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 2,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00"
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
+    "dead_strikes": 0
   },
   "f19b7344f21c791353f6a209257b8652": {
     "id": "f19b7344f21c791353f6a209257b8652",
@@ -12490,7 +12491,7 @@
     "first_seen": "2026-11-22T20:59:37.711776-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "9faf62c89edf48db4ffb0a5a42aa6547": {
@@ -12511,7 +12512,7 @@
     "first_seen": "2026-11-22T20:59:39.571746-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
     "dead_strikes": 0
   },
   "d09be8fde7b1e7e37ac1eda3d509ad87": {
@@ -12532,8 +12533,8 @@
     "first_seen": "2026-11-22T20:59:41.444428-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
+    "dead_strikes": 1
   },
   "780940b42f1c44ea60f41887301ce186": {
     "id": "780940b42f1c44ea60f41887301ce186",
@@ -12554,7 +12555,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00"
+    "checked_at": "2026-12-06T10:48:48.389507-08:00"
   },
   "a69ce09a9c305dfef10d2b8abfff26f0": {
     "id": "a69ce09a9c305dfef10d2b8abfff26f0",
@@ -12575,7 +12576,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00"
+    "checked_at": "2026-12-06T10:48:48.389507-08:00"
   },
   "16be09fa15b11e1a8ee848191d6435ad": {
     "id": "16be09fa15b11e1a8ee848191d6435ad",
@@ -12596,7 +12597,8 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 2,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00"
+    "checked_at": "2026-12-06T10:48:48.389507-08:00",
+    "dead_strikes": 0
   },
   "d720f4464068fa2a0acbc9e239060b77": {
     "id": "d720f4464068fa2a0acbc9e239060b77",
@@ -12617,7 +12619,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 2,
-    "checked_at": "2026-11-26T01:04:14.156830-08:00"
+    "checked_at": "2026-12-06T10:48:48.389507-08:00"
   },
   "a50a12c822ea526c487fb5cc9a5a167d": {
     "id": "a50a12c822ea526c487fb5cc9a5a167d",
@@ -14316,6 +14318,63 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-05T12:46:39.135181-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "3dacc5a02d607b4f5f5ffb092bd7616b": {
+    "id": "3dacc5a02d607b4f5f5ffb092bd7616b",
+    "title": "Brand Designer",
+    "company": "PointOne (W24)",
+    "location": "New York City",
+    "salary": "$85K - $120K",
+    "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D127529&defaults%5BsignUpActive%5D=true&defaults%5Bwaas_company%5D=29286",
+    "source": "Y Combinator",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "AI Time Platform for Law Firms",
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-06T10:49:46.666772-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "90683c6401188f5bf948ba80ab5ab895": {
+    "id": "90683c6401188f5bf948ba80ab5ab895",
+    "title": "Agent UX Designer",
+    "company": "See posting",
+    "location": "San Francisco Bay Area, CA",
+    "salary": "Not listed",
+    "url": "https://www.builtinsf.com/job/agent-ux-designer/12926993",
+    "source": "BuiltIn SF",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Designs and optimizes enterprise AI conversation experiences across chat, voice, SMS, and email. Advises customers and internal teams on conversation design, evaluates voice quality, builds evaluation frameworks and playbooks, enables customer teams, and partners with Engineering and Product to impr",
+    "posted_at": "Recently",
+    "priority": 1,
+    "first_seen": "2026-12-06T10:49:48.346820-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "58fcd9b1908584e15cfb7c89df36db79": {
+    "id": "58fcd9b1908584e15cfb7c89df36db79",
+    "title": "Product Designer",
+    "company": "Friends From The City",
+    "location": "Remote",
+    "salary": "$118,000 - $118,000",
+    "url": "https://uiuxjobsboard.com/job/1721726-remote-united-states-product-designer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Job Title: Product Designer - W2 Temp\nLocation: 100% Remote - anywhere in the Continental U.S.\nSalary: $94.13/hr and $118,000/year after conversion\nNote: W2-Temp Position with potential conversion to Full Time, March 2027.\nAbout Us\nFriends From The City is a design, research, and engineering company focused on public impact. Our mission is to make digital interactions with government simple, intuitive, and accessible. That means removing barriers like confusing user flows, inaccessible content, and language limitations that prevent people from getting what they need.\nWe build digital products using accessible design, rigorous research, and reliable code.\n\nAbout the Role\nMillions of people rely on government websites and applications to access critical services like healthcare, housing, and financial support. But when those tools are slow, confusing, or difficult to use, it can make essential tasks feel impossible.\nAs a Product Designer at Friends, you will help lead that work. You will bring clarity, direction, and structure to teams building digital tools that serve real people with real needs. Your role is to ensure we are solving the right problems, delivering usable solutions, and creating lasting impact through thoughtful strategy.\nAbout this position: This is a project-term, hourly W-2 position supporting a federal contract. The current period of performance runs through March 2027. If the government exercises the contract option, the engagement may extend for up to two additional years. Continued employment and any change in employment classification depend on the option being exercised and are not guaranteed.\nRequirements\nWhat you'll achieve:\nIn this role, you will be a product designer on the Centers for Medicare & Medicaid Services (CMS) Support for Enterprise Architecture Services IT (SEAS-IT) program. SEAS-IT modernizes the internal tools CMS staff use to find information, evaluate contracts, and manage the agency's IT systems, and AI is at the center of much of that work. Some of the things you may do include:\nOwn design for full features or a workstream, such as an AI-assisted labor analysis tool that helps CMS contract specialists and contracting officers evaluate vendor proposals and compare labor rates\nDesign features for CMS Chat, the agency's secure internal AI assistant, and explore how it can connect to other CMS products\nHelp modernize the System Census, CMS's yearly data collection on every system in its IT portfolio, so it's faster to complete and easier to review\nWork with a UX researcher on usability studies and concept tests, and turn the findings into design changes\nHelp facilitate workshops with CMS stakeholders to map current workflows and find where automation and AI can help\nCreate user flows, information architecture, wireframes, prototypes, and high-fidelity designs using the CMS Design System and USWDS\nPlan your own design work each sprint with product owners and engineers, and raise risks or blockers early\n\nSkills You\u2019ll Need to Bring:\nThe ideal candidate will bring a mix of the following:\nProduct design experience: you have designed and shipped features from start to finish, ideally in government or another regulated setting\nStrong interaction and visual design: you can go from rough flows to polished, consistent screens in Figma\nDesign for complex tools: you are comfortable designing data-heavy workflows for expert users\nIndependence: you can plan your work, manage your own priorities, and know when to ask for help on hard problems\nCollaboration: you work well with researchers, product owners, and engineers, and you give and take feedback well\nAccessibility: you design to Section 508 and WCAG from the start\nClear communication: you can explain your design decisions to teammates and government stakeholders in plain language\n\nNice To Haves:\nThese are not required, but we would love to know if you have:\nExperience at CMS, HHS, or another federal agency\nExperience designing AI or LLM-powered p",
+    "posted_at": "9h",
+    "priority": 5,
+    "first_seen": "2026-12-06T10:49:50.040458-08:00",
     "status": "active",
     "applied_at": null
   }
