@@ -1,5 +1,22 @@
 [
   {
+    "id": "04f47685d4e0626c193221b5c0cbe6f4",
+    "title": "Founding Product Designer",
+    "company": "TruTec",
+    "location": "San Francisco, CA",
+    "salary": "Not listed",
+    "url": "https://www.linkedin.com/jobs/view/4498949621",
+    "source": "Linkedin",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "None",
+    "priority": 1,
+    "first_seen": "2026-12-06T03:27:53.534988-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
     "id": "2c222f4517092277d092d0d09db86f15",
     "title": "Product Designer",
     "company": "TruTec",
@@ -12372,23 +12389,6 @@
     "posted_at": "nan",
     "priority": 4,
     "first_seen": "2026-11-09T11:20:51.114487-08:00",
-    "status": "active",
-    "jd": "yes"
-  },
-  {
-    "id": "8a6f8540831da8f101dc9aa5353938f9",
-    "title": "Product Design Engineer",
-    "company": "arcadia",
-    "location": "San Francisco, CA",
-    "salary": "Not listed",
-    "url": "https://www.linkedin.com/jobs/view/4489128353",
-    "source": "Linkedin",
-    "is_new_grad": false,
-    "is_big_tech": false,
-    "founders": [],
-    "posted_at": "nan",
-    "priority": 1,
-    "first_seen": "2026-11-09T11:20:49.246531-08:00",
     "status": "active",
     "jd": "yes"
   },
