@@ -1,5 +1,20 @@
 [
   {
+    "id": "8a46b37030c4954edfc314ead43feb80",
+    "company": "TOONIQ",
+    "amount": "Undisclosed",
+    "stage": "Pre-Seed",
+    "investors": "East Ventures",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGRQSXNnakR1UTMxcnMwWVFhX2c2ZDZmZEdOWnQtTWp4cDJEZ25GNFdFVjJGTmtFajVydDJBNVVtZlVlQmFsWHRNWDBJbDJ2SHQ0YzJHODdsVEl5SVBUcmJoTVN4OHduS0d6VW4tQXE1LWt2c2g4ZzNWX1B4Q1U0R1R1SjBrUVRMaGxzNXFQRVhQZkFMcUJITVYxeFZfd2M?oc=5",
+    "priority": 10,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-05T18:00:42.055744-08:00",
+    "status": "active"
+  },
+  {
     "id": "2f8d2566fed264594746e03799e25bc6",
     "company": "AI Finance Start-Up",
     "amount": "$2.7M",
@@ -5823,21 +5838,6 @@
     "location": null,
     "roles": [],
     "first_seen": "2026-11-04T20:42:31.821748-08:00",
-    "status": "active"
-  },
-  {
-    "id": "cf19380aaa7f6528aebfd6f6da411206",
-    "company": "Building",
-    "amount": "Undisclosed",
-    "stage": "?",
-    "investors": "Undisclosed",
-    "source": "TechCrunch Startups",
-    "url": "https://techcrunch.com/podcast/building-on-open-source-ai-hugging-faces-policy-chief-on-the-costs-risks-and-trade-offs/",
-    "priority": 3,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-04T15:51:51.536402-08:00",
     "status": "active"
   }
 ]
