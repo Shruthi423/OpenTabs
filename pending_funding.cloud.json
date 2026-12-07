@@ -1,32 +1,167 @@
 [
   {
     "item": {
-      "company": "AIM Intelligence",
-      "amount": "$8.73M",
-      "stage": "Series A",
-      "investors": null,
+      "company": "Aside",
+      "amount": "$6.0M",
+      "stage": "Seed",
+      "investors": "Y Combinator&nbsp",
       "location": null,
-      "blurb": "AIM Intelligence raises $8.73M Series A to secure enterprise AI - Dealroom. AIM Intelligence raises $8.73M Series A to secure enterprise AI&nbsp;&nbsp;Dealroom",
+      "blurb": "AI Browser Startup Aside Raises $6M Seed Round Led by Y Combinator - Wowtale. AI Browser Startup Aside Raises $6M Seed Round Led by Y Combinator&nbsp;&nbsp;Wowtale",
       "founders": [],
       "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVDROTGxkTXMxWWdPaGQ4VDllR18zSXJqTktrNDJ1eTF4WUUzYXg3cWNocUlXVkxNZVhyb3dMT29pWFR4SHJXSjRxQUg3cFV3UFpNTDJKQVJJN3pSQ1FRZmNqUGt1YnVxTEh0REQtZGR6MUo1N1JLMjc3UUUxNGdIZk5BRlREbUozWW40MzlQMnBkVjZxWE9wZWVhc3A?oc=5",
-      "priority": 8
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mY3A0aENvbXdYN0NjV2wtTHBzQ1BrMzN1S3J5bEd5ZXBfRGxoQXVibVZMTjdHZG9ZVEhtRzZOQ2JBR2M1MTJCNF9fcUM4U1UxelVF?oc=5",
+      "priority": 12
     },
-    "remind_at": "2026-12-06T17:20:55.590885-08:00"
+    "remind_at": "2026-12-07T01:48:31.862084-08:00"
   },
   {
     "item": {
-      "company": "Aikido",
-      "amount": "$370.0M",
+      "company": "Onefind",
+      "amount": null,
+      "stage": "Pre-Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Onefind Raises $650k Pre-seed. Onefind raises $650k in a pre-seed round to accelerate its AI-powered generative engine optimisation platform for businesses.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/onefind-raises-650k-pre-seed/",
+      "priority": 10
+    },
+    "remind_at": "2026-12-07T01:48:34.633123-08:00"
+  },
+  {
+    "item": {
+      "company": "Octen",
+      "amount": "$10.0M",
+      "stage": "Seed",
+      "investors": "Square Peg",
+      "location": null,
+      "blurb": "Octen Raises $10M Seed. Octen raises $10 million in a seed round led by Square Peg to scale its high-speed AI search infrastructure API.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/octen-raises-10m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-07T01:48:39.924581-08:00"
+  },
+  {
+    "item": {
+      "company": "Onde",
+      "amount": "$7.0M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Onde Raises Seed Round. Onde raises a seed round from 500 Global and angel investors at a $7M valuation to develop its AI platform for corporate event management.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/onde-raises-seed-round/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-07T01:48:42.897303-08:00"
+  },
+  {
+    "item": {
+      "company": "Sky Spy",
+      "amount": "$6.7M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Estonian SIGINT startup Sky Spy raises $6.7M seed for drone sensors - Dealroom. Estonian SIGINT startup Sky Spy raises $6.7M seed for drone sensors&nbsp;&nbsp;Dealroom",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDB0cjAzUDI4alN5UGRqM2tXVjFFUHNLMFhzWU1iUkc1SXhER1pXNlhvOVdjNjhvUzVJSTNINnBlLWE4TVdKVEpMLUpvRTRabWZtTXFSM1c3cVhvdjBXNjRGSUpyd196OXcwY0tOOERrYjFfbTFBcFVKV1VZLVpNZVhkMWNDZWh3b3dNTHpqaWZ4YS1faXZMQVc0b3RqWXpuMHc?oc=5",
+      "priority": 9
+    },
+    "remind_at": "2026-12-07T01:48:48.730265-08:00"
+  },
+  {
+    "item": {
+      "company": "Relsym",
+      "amount": null,
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "IIT Bombay professor's chip-aging startup Relsym raises seed round - Dealroom. IIT Bombay professor's chip-aging startup Relsym raises seed round&nbsp;&nbsp;Dealroom",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWQ0VUNWenFIcE93bnJPeW9uTmZJblI2by1KUHNPSGM1Njd2aTgwMG1qSkVRbGQ1dnBHNkVQYU5jN0dVQ1NyRXR3YlZJcHpUTFBtUWl2ZnpTYjI1OUFQME9CblZnVXRZT3dDVmZrNzJ5V3o0eDZhSVE3cmxpdGRSRzBQdlR1UVBsemlZUFRyZ2JZTm43QWhhbXlGR3FabkdBV2c?oc=5",
+      "priority": 9
+    },
+    "remind_at": "2026-12-07T01:48:51.501715-08:00"
+  },
+  {
+    "item": {
+      "company": "Trackk",
+      "amount": "$8.0M",
+      "stage": "Series A",
+      "investors": null,
+      "location": null,
+      "blurb": "Trackk Raises $8M Series A. Trackk raises $8M in a Series A round led by Z47 to expand its Gen Z-focused investing platform across new asset classes and accelerate user growth.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/trackk-raises-8m-series-a/",
+      "priority": 8
+    },
+    "remind_at": "2026-12-07T01:48:54.291135-08:00"
+  },
+  {
+    "item": {
+      "company": "Antidote Health",
+      "amount": "$200.0M",
+      "stage": "Series B",
+      "investors": null,
+      "location": null,
+      "blurb": "Antidote Health Raises $200M Series B. Antidote Health raises $200M in Series B funding at a $1.2B valuation to scale its AI-native health insurance and virtual primary care platform.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/antidote-health-raises-200m-series-b/",
+      "priority": 7
+    },
+    "remind_at": "2026-12-07T01:49:05.557408-08:00"
+  },
+  {
+    "item": {
+      "company": "Sarwa",
+      "amount": "$40.0M",
+      "stage": "Series C",
+      "investors": null,
+      "location": null,
+      "blurb": "Sarwa Raises $40M Series C. Sarwa raises $40M in a Series C funding round led by Portage to support the expansion of its digital financial trading platform in the Middle East.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/sarwa-raises-40m-series-c/",
+      "priority": 6
+    },
+    "remind_at": "2026-12-07T01:49:08.451733-08:00"
+  },
+  {
+    "item": {
+      "company": "InDocs",
+      "amount": null,
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "Autonomous Security Startup Aikido Raises $370 Million at a $4 Billion Valuation - Wowtale. Autonomous Security Startup Aikido Raises $370 Million at a $4 Billion Valuation&nbsp;&nbsp;Wowtale",
+      "blurb": "InDocs Raises R$620,000 in Funding. InDocs raises R$620,000 in an equity crowdfunding round on EqSeed to expand its corporate legal AI platform for contract analysis and data structuring.",
       "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DZ1NqdlhwcHlZS253MzhDNGJ4V3dOZlo1RFFUQVA2eXd5N2Nkb1M4c2tpVlFnNzRpZkcyc1RSRHk3cHN5WnBrclhDUHJ5b1o5eTk0?oc=5",
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/indocs-raises-r620000-other/",
       "priority": 3
     },
-    "remind_at": "2026-12-06T17:20:58.338308-08:00"
+    "remind_at": "2026-12-07T01:49:11.531295-08:00"
+  },
+  {
+    "item": {
+      "company": "AI Hay",
+      "amount": null,
+      "stage": null,
+      "investors": "Gentree Fund",
+      "location": null,
+      "blurb": "AI Hay Secures Funding Round. AI Hay raises in a funding round led by Gentree Fund to expand its consumer AI platform and develop new Agent AI capabilities.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/ai-hay-secures-funding-round/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-07T01:49:14.428296-08:00"
   }
 ]
