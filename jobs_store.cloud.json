@@ -9748,7 +9748,7 @@
     "first_seen": "2026-11-10T19:58:21.845406-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T18:20:17.382749-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "9f730ad86fa2697bc8efc34a235a7959": {
@@ -9769,7 +9769,7 @@
     "first_seen": "2026-11-10T19:58:23.543488-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T18:20:17.382749-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "c72e238e062e418b0bc3b6f33f93219c": {
@@ -9790,7 +9790,7 @@
     "first_seen": "2026-11-11T03:41:59.445468-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T18:20:17.382749-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "94b2333f8dc437cc9cb10bb91fbfca45": {
@@ -9811,7 +9811,7 @@
     "first_seen": "2026-11-11T03:42:01.143039-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T18:20:17.382749-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "5307cfe835fb0ef5f7ccc3b2f865d637": {
@@ -10337,7 +10337,7 @@
     "first_seen": "2026-11-16T10:46:04.638491-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T18:20:17.382749-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "e7186e2ec7ac46a792a041cf99222236": {
@@ -10358,7 +10358,7 @@
     "first_seen": "2026-11-16T10:46:06.374818-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T18:20:17.382749-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "f58ee9aec27358d964d02830707006b7": {
@@ -10379,7 +10379,7 @@
     "first_seen": "2026-11-16T10:46:08.243045-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-26T18:20:17.382749-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "42a17d85b84c3aeba1a16bb3b5621775": {
@@ -10400,7 +10400,7 @@
     "first_seen": "2026-11-16T10:46:09.994237-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "02b711abca6a00e265aa626cdd4e67ef": {
@@ -10442,8 +10442,8 @@
     "first_seen": "2026-11-16T10:46:13.543822-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
+    "dead_strikes": 1
   },
   "bf3172835c7242525f3ade8492ff5f82": {
     "id": "bf3172835c7242525f3ade8492ff5f82",
@@ -10463,7 +10463,7 @@
     "first_seen": "2026-11-16T10:46:15.445199-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "672ab6cc1b0de856f1a794f3400deb28": {
@@ -10484,7 +10484,7 @@
     "first_seen": "2026-11-16T10:46:17.315777-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "e704641d02cfa77d7ccb0ca4c15c9736": {
@@ -10505,7 +10505,7 @@
     "first_seen": "2026-11-16T10:46:21.121659-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "eb9129ea74d5f57d0fb4f6d93e97caf9": {
@@ -10526,7 +10526,7 @@
     "first_seen": "2026-11-16T10:46:23.026301-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "de8e29afef67b3b44760f6c46485fa76": {
@@ -10547,7 +10547,7 @@
     "first_seen": "2026-11-16T10:46:24.900002-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "c3ac1b0bc5fe6028337cf4accb436604": {
@@ -10568,7 +10568,7 @@
     "first_seen": "2026-11-16T10:46:26.897780-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00"
+    "checked_at": "2026-12-07T15:07:03.934943-08:00"
   },
   "a004408cb4ba93f1f387300026877aa5": {
     "id": "a004408cb4ba93f1f387300026877aa5",
@@ -10588,7 +10588,7 @@
     "first_seen": "2026-11-16T10:46:28.794703-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "1bbf3487feebad11e835d7d3dd0603c6": {
@@ -10609,7 +10609,7 @@
     "first_seen": "2026-11-16T10:46:30.539551-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "812d7c0b9009f1ce5c89276a25fb843f": {
@@ -10630,7 +10630,7 @@
     "first_seen": "2026-11-16T10:46:32.415546-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "e3ff5a0814bea77ca739d791510edb85": {
@@ -10651,7 +10651,7 @@
     "first_seen": "2026-11-16T10:46:34.168640-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "658d96f01f41f5d738f48211972f2b53": {
@@ -10672,7 +10672,7 @@
     "first_seen": "2026-11-16T10:46:36.064143-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "c99162580db717b310cd13761909a041": {
@@ -10693,7 +10693,7 @@
     "first_seen": "2026-11-16T10:46:37.945866-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "07a8f59e51c7243d5c4ed0d4b80e06c5": {
@@ -10714,7 +10714,7 @@
     "first_seen": "2026-11-16T10:46:39.815794-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
     "dead_strikes": 0
   },
   "ab8394ff568ac5198f1ce5d09aba112c": {
@@ -14255,7 +14255,9 @@
     "priority": 5,
     "first_seen": "2026-12-04T05:52:24.794330-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
+    "dead_strikes": 0
   },
   "42877eb5210c02ea7839e27cc5487a7a": {
     "id": "42877eb5210c02ea7839e27cc5487a7a",
@@ -14274,7 +14276,9 @@
     "priority": 1,
     "first_seen": "2026-12-04T05:52:26.532714-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
+    "dead_strikes": 0
   },
   "580289d97e0b5c53ef579e43042834db": {
     "id": "580289d97e0b5c53ef579e43042834db",
@@ -14293,7 +14297,9 @@
     "priority": 3,
     "first_seen": "2026-12-04T05:52:28.388976-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-07T15:07:03.934943-08:00",
+    "dead_strikes": 0
   },
   "9bed94d92cd87424a027fdccd6ab5061": {
     "id": "9bed94d92cd87424a027fdccd6ab5061",
@@ -14387,6 +14393,310 @@
     "posted_at": "9h",
     "priority": 5,
     "first_seen": "2026-12-06T10:49:50.040458-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "be98b2e8b8e0c9ba90f5e38aff8dce0a": {
+    "id": "be98b2e8b8e0c9ba90f5e38aff8dce0a",
+    "title": "User Experience Designer",
+    "company": "AppFolio",
+    "location": "Multiple, United States",
+    "salary": "Not listed",
+    "url": "https://www.appfolio.com/open-roles?ashby_jid=7b025695-ca2a-476c-9558-cfd1714b7d4b",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "AppFolio is more than a company. We\u2019re a community of dreamers, big thinkers, problem solvers, active listeners, and multipliers. At every opportunity, we set the pace while delivering innovation built to carry real estate into the future. One in which every experience feels effortless, yet meaningf",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-07T15:07:59.780330-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "3defcd7a5ee61efccd7df2e920e4c058": {
+    "id": "3defcd7a5ee61efccd7df2e920e4c058",
+    "title": "Summer 2027 Intern, UX Design",
+    "company": "Ryan, LLC",
+    "location": "Plano, United States",
+    "salary": "Not listed",
+    "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Summer-2027-Intern--UX-Design_R0020873-1",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Why Ryan? Competitive Pay and Paid Holidays: Earn while you learn and take time to recharge during firm-wide holidays Career Pathing: Set the foundation for a future full-time career with Ryan Hands-On Work: Work on high-impact projects for some of the world\u2019s largest companies Mentorship and Indust",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-07T15:08:01.257271-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "61427fe3157e8e3875fb6746177b5846": {
+    "id": "61427fe3157e8e3875fb6746177b5846",
+    "title": "Product Designer",
+    "company": "Hadean",
+    "location": "London, United Kingdom",
+    "salary": "Not listed",
+    "url": "https://hadean.teamtailor.com/jobs/8776924-product-designer",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "The Role:The Product Designer is responsible for driving the usability and visual impact of Hadean\u2019s products. They will collaborate closely with product managers, engineering, and marketing, to ensure the design of products meets customer requirements and has impact in the market.The Product Design",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-07T15:08:02.782540-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "63ee7dd2dfd49d0b82e4230b164c7436": {
+    "id": "63ee7dd2dfd49d0b82e4230b164c7436",
+    "title": "Visual Designer",
+    "company": "Royal Bank of Canada",
+    "location": "Raleigh, United States",
+    "salary": "Not listed",
+    "url": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000193960EXTERNALENCA/Visual-Designer",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Visual Design at RBCOur goal is to become our industry\u2019s leader in exceptional digital experiences. To get there, we\u2019re putting strategy, research, design principles, and technical innovation at the centre of everything we do. But we need exceptional digital professionals, like you, to bring o",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-07T15:08:04.483276-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "babe1d64f9d8e9e14a2ababa0248adbf": {
+    "id": "babe1d64f9d8e9e14a2ababa0248adbf",
+    "title": "2027 Intern \u2013 Product Design",
+    "company": "Adobe",
+    "location": "San Francisco, United States",
+    "salary": "Not listed",
+    "url": "https://careers.adobe.com/us/en/job/R173804/2027-Intern-Product-Design",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "The OpportunityAre you a curious, creative designer who thrives on exploring possibilities and bringing ideas to life? Do you enjoy exploring multiple design directions, tackling complex workflows, and using interactive prototypes to envision what an experience could become?Join a growing team at Ad",
+    "posted_at": "Recently",
+    "priority": 1,
+    "first_seen": "2026-12-07T15:08:06.135597-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "c494871caea86999559a628c393db8f4": {
+    "id": "c494871caea86999559a628c393db8f4",
+    "title": "Product Designer - New Grad (Summer 2027)",
+    "company": "Nominal",
+    "location": "New York / Los Angeles / Austin, United States",
+    "salary": "Not listed",
+    "url": "https://jobs.gem.com/nominal/am9icG9zdDry9kV7vE_-FGiPtGinvtOT",
+    "source": "OpenDoors",
+    "is_new_grad": true,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "The roleWe\u2019re looking for designers graduating in 2027 or sooner with solid visual and product design fundamentals to join Nominal full time.You\u2019ll own design work for defined features and product improvements, with support from experienced designers and close collaboration with engineering and prod",
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-07T15:08:07.799726-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "d026e058187dc833a53d15190b9ce614": {
+    "id": "d026e058187dc833a53d15190b9ce614",
+    "title": "UX Design Intern - Summer 2027",
+    "company": "Pattern",
+    "location": "Lehi, United States",
+    "salary": "Not listed",
+    "url": "https://jobs.lever.co/pattern/c125d285-71d1-4af5-9ed2-b1f8884f2a2d",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About the roleAre you obsessed with data, partner success, taking action, and changing the game? If you have a whole lot of hustle and a touch of nerd, come work with Pattern! We want you to use your skills to push one of the fastest-growing companies in the US to the top of the list.Pattern acceler",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-07T15:08:09.334257-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "adef64e0873ebac9ad6740c32ae6ff08": {
+    "id": "adef64e0873ebac9ad6740c32ae6ff08",
+    "title": "Customer Experience and Digital Design - UX Degree Apprenticeship 2027",
+    "company": "Capgemini",
+    "location": "Hove, United Kingdom",
+    "salary": "Not listed",
+    "url": "https://www.capgemini.com/jobs/555853-en_GB_SAPBTP/Customer-Experience-and-Digital-Design---UX-Degree-Apprenticeship-2027",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Why choose a Degree Apprenticeship with Capgemini?Kick-start your career as a User Experience degree apprentice with Capgemini. &nbsp;This is a great way to start your career in Customer experience and Digital design while earning a salary and working towards a fully funded degree with Manchester Me",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-07T15:08:10.979684-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "19cd4fef7fb58b26edf28e4f2fc065a5": {
+    "id": "19cd4fef7fb58b26edf28e4f2fc065a5",
+    "title": "UX Designer, Payments and Commerce",
+    "company": "Sony Interactive Entertainment",
+    "location": "San Diego, United States",
+    "salary": "Not listed",
+    "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237585004",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Why Sony Interactive Entertainment?Sony Interactive Entertainment isn\u2019t just the Best Place to Play \u2014 it\u2019s also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand. As a subsidiary of Sony Group Corporation, we\u2019re part of a proud legacy of innovat",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-07T15:08:12.630508-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "ef958f6cb2dcc52bf90d43cf608fa3a9": {
+    "id": "ef958f6cb2dcc52bf90d43cf608fa3a9",
+    "title": "UX Designer",
+    "company": "Alliantgroup",
+    "location": "Houston, United States",
+    "salary": "Not listed",
+    "url": "https://alliantgroup.wd1.myworkdayjobs.com/alliantgroup/job/Houston-TX/UX-Designer_JR102022",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "As a UX Designer, you will turn complex business processes into clear, intuitive digital experiences. Working closely with product managers, engineers and business stakeholders, you will help shape software products and applications from initial discovery through to delivery and ongoing improvement.",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-07T15:08:14.173382-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "7a18aa6712cbd5aa3c08e0bf80289e7b": {
+    "id": "7a18aa6712cbd5aa3c08e0bf80289e7b",
+    "title": "UI/UX Design Summer Intern 2027",
+    "company": "Gentex",
+    "location": "Zeeland, United States",
+    "salary": "Not listed",
+    "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "At Gentex, you\u2019ll help create innovative technologies that improve how people live, travel, and stay connected. Join a company driven by quality products across an evolving range of industries.As a UI/UX Design Intern, you will gain hands-on experience applying human-centered design principles to re",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-07T15:08:15.825822-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "42627266e382ab6567435ddb416a5203": {
+    "id": "42627266e382ab6567435ddb416a5203",
+    "title": "UX Design Intern",
+    "company": "iHeartMedia",
+    "location": "New York, United States",
+    "salary": "Not listed",
+    "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/UX-Design-Intern_Req39730-2",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "iHeartMedia&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Current employees",
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-07T15:08:17.361635-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "45f370dbc613816cd679f5852aca7213": {
+    "id": "45f370dbc613816cd679f5852aca7213",
+    "title": "Internship, UX Design, Design Studio (Summer 2027)",
+    "company": "Tesla",
+    "location": "Fremont, United States",
+    "salary": "Not listed",
+    "url": "https://www.tesla.com/careers/search/job/291626",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "What to ExpectConsider before submitting an application:&nbsp;&nbsp;&nbsp;&nbsp;This position is expected to start around May 2027 and continue through the entire Summer term (ending approximately August 2027 or later, if available). We ask for a minimum of 12 weeks, full-time (40 hours/week) and on",
+    "posted_at": "Recently",
+    "priority": 2,
+    "first_seen": "2026-12-07T15:08:18.890374-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "6cd877a834b0bc1f25d6bdee2ed6a680": {
+    "id": "6cd877a834b0bc1f25d6bdee2ed6a680",
+    "title": "UX Researcher",
+    "company": "Diversified Services Network",
+    "location": "Cary, NC",
+    "salary": "$115,000 - $125,000",
+    "url": "https://uiuxjobsboard.com/job/1725226-ux-researcher-cary-nc-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "UX Researcher\nDiversified Services Network, Inc. (DSN) is seeking a full-time UX Researcher to join our team in your choice of Chicago, IL, Peoria, IL, Raleigh, NC or Cary, NC. We offer a hybrid work model, full benefits, PTO, 401k, and more! If you're looking to grow your career within an extremely reputable, stable Fortune 100 company - let's talk!\nPosition Overview\nIn this role, you will support the online machine sales experience for customers and dealers, applying your knowledge of human-computer interaction and user research best practices to shape how the user interface is conceived, prototyped, tested, and delivered. You will recognize where research and testing can inform or improve concepts, ensuring every design decision is grounded in a clear understanding of user needs.\nKey Responsibilities\nClarify user, customer, and business needs and translate them into concepts for compelling interactions and user experiences\nPrioritize the research backlog based on the product roadmap\nPlan and facilitate user research, integrating findings into product designs and design practices\nCommunicate prototype requirements to designers to support testing and iteration\nTranslate research and test findings into actionable, prioritized recommendations for UI designs\nCreate shareable UX artifacts such as reports, journey maps, storyboards, and user flows\nDocument the key goals, themes, elements, and behaviors that downstream UI teams must implement, and manage handoff\nDefine and document the overall UX strategy, including UI, physical attributes, and guiding principles, to be leveraged across all downstream partners\nWork closely with designers, product owners, engineers, strategists, and management to communicate the vision and path forward; strong stakeholder management is key\nRequired Qualifications\nBachelor's degree or higher in Human-Computer Interaction, Human Factors, Psychology, or another UX-related field and 5+ years of UX Research experience, preferably within a corporate or B2B environment OR\nMinimum 7 years of experience with no degree\nStrong command of research methodologies\nThorough understanding of user experience and UI best practices, UI design, and essential graphic design theory\nProficiency with UI layout, spec, and prototyping tools\nProven ability to manage multiple projects and deadlines\nPortfolio demonstrating your research expertise and ability to articulate your process\nCore Competencies\nEmpathy: Captures, organizes, and synthesizes both stakeholder and user sentiment, listens with openness to learn, and puts those insights to work\nAdaptive Thinking: Pivots quickly as requirements and product understanding evolve, sees challenges as learning opportunities, and balances openness to others' input with the confidence to make decisions independently\nCommunication: Outstanding communication, organization, time management, and interpersonal skills, with exceptional data storytelling capability\n401(k)\nDental insurance\nVision Insurance\nDisability insurance\nEmployee assistance program\nHealth insurance\nHealth savings account\nLife insurance\nPaid time off\nPaid Holidays\nPlease follow the link to our website for a list of job openings in Engineering, IT, Project Management, and more! https://www.dsnworldwide.com\nSalary expectations: 115,000-125,000 per annual",
+    "posted_at": "13h",
+    "priority": 4,
+    "first_seen": "2026-12-07T15:08:20.557379-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "7a849110ace1825d73628f9f61f40a8a": {
+    "id": "7a849110ace1825d73628f9f61f40a8a",
+    "title": "Product Designer",
+    "company": "PetScreening",
+    "location": "Mooresville, NC",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1723326-product-designer-mooresville-nc-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Our Vision:\nPetScreening strives to be the global leader for pet screening and animal validation. We want to make the world more pet inclusive no matter where you live, work, play, or stay.\nOur Mission:\nPetScreening advocates responsible pet ownership and helps validate legitimate assistance animal accommodation requests.\nWhat We Do:\nPetScreening\u2122 is the fastest growing pet-property tech SaaS company. We help property managers and housing providers manage residents' pets and assistance animals (service animals/emotional support animals/companion animals/etc.). Our proprietary screening platform adds an additional layer of liability protection by having a standardized process when dealing with household pets and assistance animals.\nOur Culture:\nPetScreening has a\u00a0pet-friendly office located in the heart of the Merino Mill in Mooresville, NC. \u00a0Our large office provides space for independent, team, and large group collaboration within several different types of work spaces. \u00a0Our casual office environment encourages our employees to bring their pets to work. \u00a0We offer a hybrid schedule, which includes select optional remote work days allowing our employees to work hard while having fun.\nBenefits Offered:\nMedical/Dental/Vision/HSA benefits offered after 30 days of employment.\nCompany sponsored Life Insurance and Short Term Disability.\nOptional Life Insurance and Long Term Disability Plans.\n401(k) with 3% match regardless of employee contribution. Quarterly open enrollment.\nPaid time off accrual beginning first day of employment\nPaid holidays\nOptional remote work days\nPaid Family/Military/Bereavement leave\nPet friendly office\n\nJoin PetScreening as a Product Designer\nAre you an experienced Product Designer and critical thinker? PetScreening is expanding its Product Design Team and is on the lookout for an individual who will play a key role in shaping consumer-facing products for a diverse audience.\nYour impact\nAs a Product Designer at PetScreening, you'll contribute to the creation of user-centered digital experiences. Our goal is to empower pet owners, providing access to pet-friendly venues, and ensuring the safety of their furry companions through a nationwide Amber Alert-style pet recovery network.\nWho we're looking for\nWe seek a passionate individual comfortable navigating through ambiguity, adept at creative problem-solving, user-centered design processes, and UI design. The ideal candidate is highly organized, collaborative, and enthusiastic about solving problems cross-functionally. In our multi-functional Product team, you'll wear many hats, incorporating UX research into your design solutions. You won\u2019t be working alone - a collaborative team of designers, engineers, and product strategists will be there to support you.\nLocation\nThis hybrid role will be based in our Mooresville, NC office, offering a flexible in-office policy.\n\nAs a valuable member of our team, you will\nProduct Designer. Pet Screening, Inc., Mooresville, NC.\nDesign and refine user-friendly web, mobile, and SaaS product features;\ncollaborate with design, product, and engineering teams;\ncreate and maintain design systems and components;\nbuild Figma prototypes;\nconduct user research and usability testing;\nsynthesize findings into design solutions;\nand apply UX/UI best practices.\nIn an ideal candidate we seek\nRequires Master's degree in Human-Computer Interaction, Product Design, User Experience Design, Interaction Design, Visual Communication Design, Industrial Design, Digital Media Design, or closely related design field. Send cover letter, resume, and salary requirements to shea@petscreening.com .",
+    "posted_at": "15h",
+    "priority": 4,
+    "first_seen": "2026-12-07T15:08:22.211306-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "97d2f2dd06ae4f677933d66d835c7105": {
+    "id": "97d2f2dd06ae4f677933d66d835c7105",
+    "title": "Product Designer",
+    "company": "Stats Perform",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1725926-product-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Overview\nStats Perform is the market leader in sports tech. \u202fWe provide the most trusted sports data to some of the world's biggest organizations, across sports, media, and broadcasting.\nThrough the latest AI technologies and machine learning, we combine decades' worth of data with the latest in-game happenings. We then offer coaches, teams, professional bodies, and media channels around the world, access to the very best data, content, and insights. \u202fIn turn, improving how sports fans interact with their favorite sports teams and competitions.\nHow do we add value?\nMedia outlets add a little magic to their coverage with our stats and graphics packages.\n\nSportsbooks can offer better predictions and more accurate odds.\n\nThe world's top coaches are known to use our data to make critical team decisions.\n\nSports commentators can engage with fans on a deeper level, using our stories and insights.\n\nAnywhere you find sport, Stats Perform is there. \u202fHowever, data and tech are only half of the package. We need great people to fuel the engine.\nWe succeeded thanks to a team of amazing people. They spend their days collecting, analyzing, and interpreting data from a wide range of live sporting events.\u202fIf you combine this real-time data with our 40-year-old archives, elite journalists, camera operators, copywriters, the latest in AI wizardry, and a host of 'behind the scenes' support staff, you've got all the ingredients to make it a magical experience!\nResponsibilities:\nConduct user research and customer interviews to uncover problems, validate assumptions, and identify opportunities.\n\nCreate user flows, wireframes, prototypes, and high-fidelity designs that solve real customer needs.\n\nUse qualitative feedback, behavioral data, and product analytics to inform and validate design decisions.\n\nPartner closely with Product Managers and Engineers to shape product solutions from discovery through delivery.\n\nPresent design concepts, research findings, and recommendations clearly to stakeholders and customers.\n\nDesign intuitive experiences for complex workflows, large datasets, and information-dense interfaces.\n\nSimplify complex systems and user journeys into efficient, easy-to-use experiences.\n\nContribute to the evolution of our design system, team processes, and design standards.\n\nExplore and apply AI-powered tools to improve research, ideation, design execution, analysis, and documentation.\n\nShare learnings and contribute to the development of modern, AI-enabled design practices across the team.\n\nTake ownership of problems and proactively identify opportunities to improve both product experiences and ways of working.\n\nRequired Qualifications:\n2-3 years of experience in Product Design, UX Design, Interaction Design, or a related field.\n\nDegree in Interaction Design, Human-Computer Interaction, Graphic Design, or equivalent practical experience.\n\nStrong understanding of user-centered design principles and methodologies.\n\nExperience conducting, synthesizing, and applying user research.\n\nAbility to take a problem from discovery through to validated design solutions.\n\nProficiency with Figma and modern digital design workflows.\n\nStrong UX, interaction design, and visual design skills.\n\nExperience using data and analytics to support design decisions. Familiarity with tools such as Pendo is a plus.\n\nFamiliarity with AI-powered tools such as ChatGPT, Claude, Microsoft Copilot, Figma AI, or similar.\n\nExcellent communication, presentation, and stakeholder management skills.\n\nConfidence engaging directly with customers and incorporating feedback into design decisions.\n\nAbility to work independently, learn new tools and domains quickly, and navigate ambiguity effectively.\n\nStrong portfolio demonstrating user-centered design thinking and problem-solving.\n\nDesired Qualifications:\nExperience designing enterprise software, SaaS products, analytics platforms, or other workflow-driven B2B products.\n\nExperience working with data-heavy interfaces, dashboards, searc",
+    "posted_at": "15h",
+    "priority": 4,
+    "first_seen": "2026-12-07T15:08:23.856756-08:00",
     "status": "active",
     "applied_at": null
   }

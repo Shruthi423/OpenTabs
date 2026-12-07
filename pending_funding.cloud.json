@@ -1,167 +1,197 @@
 [
   {
     "item": {
-      "company": "Aside",
-      "amount": "$6.0M",
-      "stage": "Seed",
-      "investors": "Y Combinator&nbsp",
-      "location": null,
-      "blurb": "AI Browser Startup Aside Raises $6M Seed Round Led by Y Combinator - Wowtale. AI Browser Startup Aside Raises $6M Seed Round Led by Y Combinator&nbsp;&nbsp;Wowtale",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mY3A0aENvbXdYN0NjV2wtTHBzQ1BrMzN1S3J5bEd5ZXBfRGxoQXVibVZMTjdHZG9ZVEhtRzZOQ2JBR2M1MTJCNF9fcUM4U1UxelVF?oc=5",
-      "priority": 12
-    },
-    "remind_at": "2026-12-07T01:48:31.862084-08:00"
-  },
-  {
-    "item": {
-      "company": "Onefind",
-      "amount": null,
+      "company": "Hesper AI",
+      "amount": "$1.5M",
       "stage": "Pre-Seed",
-      "investors": null,
+      "investors": "Afore Capital",
       "location": null,
-      "blurb": "Onefind Raises $650k Pre-seed. Onefind raises $650k in a pre-seed round to accelerate its AI-powered generative engine optimisation platform for businesses.",
+      "blurb": "Hesper AI Raises $1.5M Pre-seed. Hesper AI raises $1.5M pre-seed round led by Afore Capital to expand its AI-powered insurance claims platform and accelerate claim resolution times.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/onefind-raises-650k-pre-seed/",
+      "url": "https://www.thesaasnews.com/news/hesper-ai-raises-1-5m-pre-seed/",
       "priority": 10
     },
-    "remind_at": "2026-12-07T01:48:34.633123-08:00"
+    "remind_at": "2026-12-07T15:38:43.708630-08:00"
   },
   {
     "item": {
-      "company": "Octen",
-      "amount": "$10.0M",
+      "company": "Hoid",
+      "amount": "$7.8M",
       "stage": "Seed",
-      "investors": "Square Peg",
+      "investors": "Inovo",
       "location": null,
-      "blurb": "Octen Raises $10M Seed. Octen raises $10 million in a seed round led by Square Peg to scale its high-speed AI search infrastructure API.",
+      "blurb": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips. Artificial intelligence model optimization startup Hoid Inc. says it\u2019s giving developers much greater choice about what chips they can use to run their AI applications after raising $7.8 million in seed funding today. The round was led by Inovo.vc and saw the participation of Andreessen Horowitz\u2019s a16z Speedrun and Triamotic Capital, as well as angel [&#8230;]\nThe post No more manual tuning: Hoid rai",
       "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/octen-raises-10m-seed/",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
       "priority": 9
     },
-    "remind_at": "2026-12-07T01:48:39.924581-08:00"
+    "remind_at": "2026-12-07T15:38:46.533281-08:00"
   },
   {
     "item": {
-      "company": "Onde",
-      "amount": "$7.0M",
+      "company": "Color",
+      "amount": "$12.5M",
       "stage": "Seed",
       "investors": null,
       "location": null,
-      "blurb": "Onde Raises Seed Round. Onde raises a seed round from 500 Global and angel investors at a $7M valuation to develop its AI platform for corporate event management.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/onde-raises-seed-round/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-07T01:48:42.897303-08:00"
-  },
-  {
-    "item": {
-      "company": "Sky Spy",
-      "amount": "$6.7M",
-      "stage": "Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "Estonian SIGINT startup Sky Spy raises $6.7M seed for drone sensors - Dealroom. Estonian SIGINT startup Sky Spy raises $6.7M seed for drone sensors&nbsp;&nbsp;Dealroom",
+      "blurb": "Exclusive: Color launches voice AI assistant with $12.5M seed - Axios. Exclusive: Color launches voice AI assistant with $12.5M seed&nbsp;&nbsp;Axios",
       "founders": [],
       "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDB0cjAzUDI4alN5UGRqM2tXVjFFUHNLMFhzWU1iUkc1SXhER1pXNlhvOVdjNjhvUzVJSTNINnBlLWE4TVdKVEpMLUpvRTRabWZtTXFSM1c3cVhvdjBXNjRGSUpyd196OXcwY0tOOERrYjFfbTFBcFVKV1VZLVpNZVhkMWNDZWh3b3dNTHpqaWZ4YS1faXZMQVc0b3RqWXpuMHc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUWlWTzllSVh0LTZJdFMzdHFlTGVpSTZVTFN1TjJqZzM5TUNNVzBVVUJZYzRGNTVXZEI2czRackFvWE9uSFlNS1dJS1VWVW5RSFYwQUV3ak94VGR6eXlKdGR3RTVPaXBvbFZ5NTVESTNVSlR4bVpNMXZiMG1KTWtILVNXbXBZRlBkaEtj?oc=5",
       "priority": 9
     },
-    "remind_at": "2026-12-07T01:48:48.730265-08:00"
+    "remind_at": "2026-12-07T15:38:49.578940-08:00"
   },
   {
     "item": {
-      "company": "Relsym",
-      "amount": null,
+      "company": "KonaSense",
+      "amount": "$5.0M",
       "stage": "Seed",
       "investors": null,
       "location": null,
-      "blurb": "IIT Bombay professor's chip-aging startup Relsym raises seed round - Dealroom. IIT Bombay professor's chip-aging startup Relsym raises seed round&nbsp;&nbsp;Dealroom",
+      "blurb": "KonaSense raises $5M seed to govern enterprise AI use - Dealroom. KonaSense raises $5M seed to govern enterprise AI use&nbsp;&nbsp;Dealroom",
       "founders": [],
       "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYWQ0VUNWenFIcE93bnJPeW9uTmZJblI2by1KUHNPSGM1Njd2aTgwMG1qSkVRbGQ1dnBHNkVQYU5jN0dVQ1NyRXR3YlZJcHpUTFBtUWl2ZnpTYjI1OUFQME9CblZnVXRZT3dDVmZrNzJ5V3o0eDZhSVE3cmxpdGRSRzBQdlR1UVBsemlZUFRyZ2JZTm43QWhhbXlGR3FabkdBV2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkhqVlBRRWxNeEJ5eG04UnBqemhvekNMOTJ0RmsyQzVUTDVyVFdNYWpnd2NlaERxUlhqUndWT2R4bjhZRGJCRkhUNmd0NnNPaHowa0s1X2lfR0tjemRPMEl0U0cxXzYxRE00WTJHMDYwTnE4MkxRZHI3bWE4Vkx6a1FqX1lPcFp5YnlrUFZxaw?oc=5",
       "priority": 9
     },
-    "remind_at": "2026-12-07T01:48:51.501715-08:00"
+    "remind_at": "2026-12-07T15:38:52.391832-08:00"
   },
   {
     "item": {
-      "company": "Trackk",
-      "amount": "$8.0M",
+      "company": "QIZ Security",
+      "amount": "$36.0M",
       "stage": "Series A",
       "investors": null,
       "location": null,
-      "blurb": "Trackk Raises $8M Series A. Trackk raises $8M in a Series A round led by Z47 to expand its Gen Z-focused investing platform across new asset classes and accelerate user growth.",
+      "blurb": "QIZ Security raises Series A, hits $36M in total funding to protect encryption from AI and quantum threats. QIZ Security has raised a Series A funding round led by Team8, bringing its total funding to $36 million, as businesses face mounting pressure to protect their encryption systems against advances in artificial intelligence and quantum computing. The announcement comes [&#8230;]\nThe post QIZ Security raises Series A, hits $36M in total funding to protect encryption from AI and quantum threa",
       "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/trackk-raises-8m-series-a/",
+      "source": "TechStartups",
+      "url": "https://techstartups.com/2026/12/07/qiz-security-raises-series-a-hits-36m-in-total-funding-to-protect-encryption-from-ai-and-quantum-threats/",
       "priority": 8
     },
-    "remind_at": "2026-12-07T01:48:54.291135-08:00"
+    "remind_at": "2026-12-07T15:38:57.948102-08:00"
   },
   {
     "item": {
-      "company": "Antidote Health",
-      "amount": "$200.0M",
+      "company": "Loris",
+      "amount": "$12.0M",
+      "stage": "Series A",
+      "investors": "Bow Capital",
+      "location": null,
+      "blurb": "Loris Raises $12M Series A. Loris raises $12M in Series A funding led by Bow Capital to expand its conversational AI platform for customer service teams.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/loris-raises-12m-series-a/",
+      "priority": 8
+    },
+    "remind_at": "2026-12-07T15:39:00.780268-08:00"
+  },
+  {
+    "item": {
+      "company": "Viktor",
+      "amount": "$100.0M",
       "stage": "Series B",
       "investors": null,
       "location": null,
-      "blurb": "Antidote Health Raises $200M Series B. Antidote Health raises $200M in Series B funding at a $1.2B valuation to scale its AI-native health insurance and virtual primary care platform.",
+      "blurb": "AI startup Viktor raises $100m Series B at $2bn valuation - Sifted. AI startup Viktor raises $100m Series B at $2bn valuation&nbsp;&nbsp;Sifted",
       "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/antidote-health-raises-200m-series-b/",
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WTW5BY0kxVTlicmlwMXExYVJPQ3hrV2ZWcGxKRWo4T21fZWppX2tUbnJJSjVXNnNxN0puNHhtZFNMMU1oUUxVVkNKcDR2OUJpblRiX3NpV2VOZ0dkQ25zM2ZRclpZbEF2Zmc?oc=5",
       "priority": 7
     },
-    "remind_at": "2026-12-07T01:49:05.557408-08:00"
+    "remind_at": "2026-12-07T15:39:03.923554-08:00"
   },
   {
     "item": {
-      "company": "Sarwa",
-      "amount": "$40.0M",
-      "stage": "Series C",
-      "investors": null,
-      "location": null,
-      "blurb": "Sarwa Raises $40M Series C. Sarwa raises $40M in a Series C funding round led by Portage to support the expansion of its digital financial trading platform in the Middle East.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/sarwa-raises-40m-series-c/",
-      "priority": 6
-    },
-    "remind_at": "2026-12-07T01:49:08.451733-08:00"
-  },
-  {
-    "item": {
-      "company": "InDocs",
-      "amount": null,
+      "company": "DatologyAI",
+      "amount": "$100.0M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "InDocs Raises R$620,000 in Funding. InDocs raises R$620,000 in an equity crowdfunding round on EqSeed to expand its corporate legal AI platform for contract analysis and data structuring.",
+      "blurb": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models. Artificial intelligence training data curation startup DatologyAI Inc. today announced that it has raised $100 million in new funding at a $1 billion valuation. Along with enabling the company to scale up its customer deployments globally, the funding is intended to accelerate its research into frontier data curation. Plans for the money also include hiring [&#8230;]\nThe post DatologyAI raises $100M at $1B va",
       "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/indocs-raises-r620000-other/",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
       "priority": 3
     },
-    "remind_at": "2026-12-07T01:49:11.531295-08:00"
+    "remind_at": "2026-12-07T15:39:06.748596-08:00"
   },
   {
     "item": {
-      "company": "AI Hay",
-      "amount": null,
+      "company": "Kora Security",
+      "amount": "$20.0M",
       "stage": null,
-      "investors": "Gentree Fund",
+      "investors": null,
       "location": null,
-      "blurb": "AI Hay Secures Funding Round. AI Hay raises in a funding round led by Gentree Fund to expand its consumer AI platform and develop new Agent AI capabilities.",
+      "blurb": "Kora Security launches with $20M to build and run AI agents for security teams. Applied artificial intelligence cybersecurity startup Kora Security Ltd. formally launched today with $20 million in new funding to build and run AI agents for enterprise security teams. Founded in July, Kora offers tailored AI solutions for security teams through forward-deployed AI engineers who work from a specialized agent builder and evaluation infrastructure for cybersecurity. The [&#8230;]\nThe post Kora Securi",
       "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/ai-hay-secures-funding-round/",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams/",
       "priority": 3
     },
-    "remind_at": "2026-12-07T01:49:14.428296-08:00"
+    "remind_at": "2026-12-07T15:39:12.236200-08:00"
+  },
+  {
+    "item": {
+      "company": "once",
+      "amount": "$100.0M",
+      "stage": null,
+      "investors": null,
+      "location": "San Francisco",
+      "blurb": "Anything, a vibe-coding startup once valued at $100 million, shuts down its app builder after burning through $19.5M in investor cash. Anything, a San Francisco-based vibe-coding startup that raised $19.5 million in venture funding and spent $2 million acquiring its domain name, is shutting down its AI app builder just 15 months after reaching a $100 million valuation. The decision comes [&#8230;]\nThe post Anything, a vibe-coding startup once valued at $100 million, shuts down its app builder af",
+      "founders": [],
+      "source": "TechStartups",
+      "url": "https://techstartups.com/2026/12/07/anything-vibe-coding-startup-shutdown/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-07T15:39:15.166846-08:00"
+  },
+  {
+    "item": {
+      "company": "CYREBRO AI",
+      "amount": "$25.0M",
+      "stage": null,
+      "investors": "Cipher Ridge Capital",
+      "location": null,
+      "blurb": "CYREBRO AI Raises $25M in Funding. CYREBRO AI raises $25 million in a strategic investment from Cipher Ridge Capital to scale its Agentic SOC OS for global MSPs and MSSPs.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/cyrebro-ai-raises-25m-other/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-07T15:39:17.946127-08:00"
+  },
+  {
+    "item": {
+      "company": "Datology",
+      "amount": "$100.0M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters. AI data startup Datology raises $100 million at $1 billion valuation&nbsp;&nbsp;Reuters",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
+      "priority": 3
+    },
+    "remind_at": "2026-12-07T15:39:20.933315-08:00"
+  },
+  {
+    "item": {
+      "company": "QIZ",
+      "amount": "$19.0M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Post-quantum security startup QIZ raises $19 million - Axios. Post-quantum security startup QIZ raises $19 million&nbsp;&nbsp;Axios",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QMFh2alg1Rk95cG1ldEUtWjhKN0VjalNyd2lJUjNMUmpHeWFmT21meF9CdmVBSEIxa1gySXFsM21Wbmh6SDZxd1pZTlNvT1N3ZFhWYkFLRkRmaTI0S1h0STltaGMwZ0RWd1E?oc=5",
+      "priority": 3
+    },
+    "remind_at": "2026-12-07T15:39:29.385260-08:00"
   }
 ]
