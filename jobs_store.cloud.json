@@ -9832,7 +9832,7 @@
     "first_seen": "2026-11-11T03:42:02.758618-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "2a6b608f1bb5dc87bbdf65f7d2235bf4": {
@@ -9853,7 +9853,7 @@
     "first_seen": "2026-11-11T03:42:04.543800-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "454a08a3b4b45da8b9b9ed09ba5a60d0": {
@@ -11246,7 +11246,7 @@
     "first_seen": "2026-11-16T10:48:15.643845-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "778855327fb1521f497bc72e48f881de": {
@@ -11267,8 +11267,8 @@
     "first_seen": "2026-11-16T10:48:17.387542-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
+    "dead_strikes": 1
   },
   "3354b7c5c98f5d4dda2cd5c011046284": {
     "id": "3354b7c5c98f5d4dda2cd5c011046284",
@@ -11288,7 +11288,7 @@
     "first_seen": "2026-11-16T10:48:19.123019-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "624454dfa5c918a373acf3060c60060a": {
@@ -11310,7 +11310,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "090200d7c22f7fea3540d642c9a5f785": {
@@ -11331,7 +11331,7 @@
     "first_seen": "2026-11-16T10:48:22.943135-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "321a7b6119231644fd924186cc9db2e9": {
@@ -11353,7 +11353,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00"
+    "checked_at": "2026-12-08T12:40:48.565957-08:00"
   },
   "805f05b8d856a1cb17946fc4e23a001d": {
     "id": "805f05b8d856a1cb17946fc4e23a001d",
@@ -11374,7 +11374,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "4039a1ee60f04c0110f62f0c5e312a04": {
@@ -11395,7 +11395,7 @@
     "first_seen": "2026-11-16T10:48:28.290041-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "ec35db63f7f9c63f4399b6e63c4ec09f": {
@@ -11416,7 +11416,7 @@
     "first_seen": "2026-11-16T10:48:30.220665-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "1301e9ec070c21220057ad80347ffa0f": {
@@ -11438,7 +11438,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "ead4a77a39508cef4261220e8185245e": {
@@ -11460,7 +11460,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00"
+    "checked_at": "2026-12-08T12:40:48.565957-08:00"
   },
   "08ddebc0300c0cdbc59b3f852a61287b": {
     "id": "08ddebc0300c0cdbc59b3f852a61287b",
@@ -11481,7 +11481,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "a2453004d23a568738557885b116ce72": {
@@ -11503,7 +11503,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "cd04c7f1a7835e0568347eee8ae0e063": {
@@ -11524,7 +11524,7 @@
     "first_seen": "2026-11-16T10:48:39.310647-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "90866702d6a8451a0b6269669064c24d": {
@@ -11545,7 +11545,7 @@
     "first_seen": "2026-11-16T10:48:41.193934-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "db65e5234c7faf32d8e1887b3f5d24e4": {
@@ -11566,7 +11566,7 @@
     "first_seen": "2026-11-16T10:48:42.928290-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "bcdf229dc8e3d18e019d0baea650251e": {
@@ -11587,7 +11587,7 @@
     "first_seen": "2026-11-16T10:49:10.436356-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "0f6af24e960114203080ef25975a1ef1": {
@@ -11609,7 +11609,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00"
+    "checked_at": "2026-12-08T12:40:48.565957-08:00"
   },
   "fceea67de4aa25e7d389b7fbfc95d352": {
     "id": "fceea67de4aa25e7d389b7fbfc95d352",
@@ -11629,7 +11629,7 @@
     "first_seen": "2026-11-16T10:49:14.057822-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T18:51:46.007060-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "9e5c5cc2b24f2d994b3085a329e10d18": {
@@ -12957,7 +12957,7 @@
     "first_seen": "2026-11-24T05:10:06.073195-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "ca09a1c34a980ac7f57ce18ad7639bac": {
@@ -12978,7 +12978,7 @@
     "first_seen": "2026-11-24T05:10:07.740023-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "9eb2e715a4261876ce75a0867905def6": {
@@ -12999,7 +12999,7 @@
     "first_seen": "2026-11-24T05:10:09.542788-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "c739f260da7d6cd1d81090b662c3f37a": {
@@ -13020,7 +13020,7 @@
     "first_seen": "2026-11-24T05:10:11.384828-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T12:40:48.565957-08:00",
     "dead_strikes": 0
   },
   "227ec032c8bdfbc0bf1cf76b6de980a0": {
@@ -14721,6 +14721,139 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T00:24:57.224537-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "4f7f92221eb954756a232ecd8bde33f6": {
+    "id": "4f7f92221eb954756a232ecd8bde33f6",
+    "title": "Junior Brand Designer",
+    "company": "Phantom",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1731626-remote-united-states-junior-brand-designer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": true,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Phantom is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals, prediction markets, tokenized assets, stablecoins and memes. Phantom users are able to discover the markets that matter and the cultural moments that shape them, building conviction through real-time data and the verified performance of top traders. With self-custody and access to open networks at its core, Phantom lets them control their financial moves in the same app they use to safely store or spend money worldwide.\nPhantom has reached #1 in Google Play's finance category and consistently ranks in the top 50 apps across all categories. Check out our Forbes Fintech 50 and CNBC and Statista's World's Top Fintech Companies 2026 !\nWe are around 180 people, fully remote, backed by a $150M Series C investment from a16z, Sequoia Capital and Paradigm.\nWe're looking for a Junior Brand Designer to join our Brand Creative team and help produce the assets that bring Phantom to life across social, product, and brand channels. This is a production focused role for someone who sweats the details, moves fast without cutting corners, and loves building systems that make great design repeatable. If you care deeply about craft, thrive in a high output environment, and are genuinely excited about how AI tools can unlock faster, smarter creative workflows, this role is for you.\nResponsibilities\nProduce brand, social, and product assets across digital formats, social graphics, ad units, in-app visuals, landing page components, and more.\n\nAdapt and resize existing creative across formats and placements while maintaining Phantom\u2019s visual standards at every size.\n\nBuild and maintain a library of reusable, modular design components that keep the team moving fast and the brand consistent.\n\nSupport campaign and product launches by turning briefs into polished deliverables on tight timelines.\n\nCollaborate with senior designers and brand leads to interpret the brand system and apply it accurately across all surfaces.\n\nActively explore AI design tools and help document repeatable processes that the team can adopt and scale.\n\nDesign and produce presentation templates and decks for both internal use (all-hands, team reviews, board updates) and external use (investor materials, partner decks, sales collateral) ensuring they're polished, on-brand, and easy for non-designers to use.\n\nQA your own work, catching inconsistencies in color, type, spacing, and brand alignment before anything ships.\n\nQualifications\n1\u20133 years of experience in a brand, in-house, or production design role.\n\nA portfolio that demonstrates strong craft across brand and digital formats.\n\nProficiency in Figma and Adobe Creative Suite (Illustrator, Photoshop required, After Effects a plus).\n\nHigh attention to detail and a genuine respect for brand consistency.\n\nComfortable managing multiple deliverables across overlapping timelines.\n\nClear communicator who asks the right questions before diving in.\n\nExperience designing presentations in Figma, Google Slides, or Keynote. You know how to make decks that look great and work for the person presenting them.\n\nCurious about AI-powered design tools and motivated to build workflows around them. Experience with tools like Adobe Firefly, Midjourney, or Runway is a plus.\n\nWhy Work With Us\nPhantom's journey to becoming a global trading app began with making crypto easier to use. Today, we\u2019re building on that foundation to help people discover the markets that matter, make informed financial moves, and safely store or spend their money worldwide. Joining Phantom means helping shape that next chapter: building products that bring the freedom of open markets to more people.\nBuild for global impact: Create products used by tens of millions of people, making innovative financial markets more accessible to users around the world.\n\nMake complexity feel simple: Sol",
+    "posted_at": "12h",
+    "priority": 5,
+    "first_seen": "2026-12-08T12:41:38.396266-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "413832bbc591823761e9960362c5a9a4": {
+    "id": "413832bbc591823761e9960362c5a9a4",
+    "title": "Midweight Brand Designer",
+    "company": "Trainline",
+    "location": "London",
+    "salary": "\u00a340,000 - \u00a345,000",
+    "url": "https://uiuxjobsboard.com/job/1731026-midweight-brand-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About us\nAt Trainline, our purpose is to empower greener travel choices, connecting people and places. Trainline enables millions of travellers to find and book the best value tickets across carriers, fares, and journey options through our highly rated mobile app, website, and B2B partner channels.\nGreat journeys start with Trainline \ud83d\ude84\nWe\u2019re Europe\u2019s leading independent rail platform, helping millions of travellers find and book the best-value rail and coach journeys across our app, website and partner channels.\nOur job is to make the green travel choice the best choice. By building a better train travel experience, we help more people choose rail - creating a positive impact for customers, our business and the planet.\nWe\u2019re a team of more than 1,000 Trainliners from over 50 nationalities, working across London, Paris, Barcelona, Milan, Edinburgh and Madrid. Now is a brilliant time to join us and help shape the future of travel.\nIntroducing the Trainline Creative Studio Team \ud83d\udc4b\nTrainline's Creative Studio is where our brand comes to life across every customer touchpoint. It's a multi-disciplinary team that blends strong creative craft with AI-enabled tooling, built in-house, to produce high-quality assets at scale without losing the human thinking behind them. As our Brand Designer, you'll help shape work that supports commercial growth while strengthening how Trainline looks and feels to millions of travellers.\nYou'll work closely with our Lead Brand Designers, creative technologists, copywriters and marketers, taking ideas from concept through to execution across a range of digital formats and channels. The studio spans several countries, so you'll have real autonomy over your own projects while contributing to longer-term work like evolving our design system, refining templates, and shaping how AI-enabled workflows can improve quality, consistency and speed.\nIn this role as the Brand Designer, you will...\ud83d\ude84\nDesign and deliver high-quality creative assets across digital marketing channels, including motion where it fits, bringing Trainline's brand to life at every customer touchpoint.\n\nTake ownership of your own briefs, managing multiple projects and deadlines with confidence and minimal day-to-day oversight.\n\nBuild and maintain reusable templates, components and design patterns that help the studio produce more, consistently, at scale.\n\nExplore and help embed AI-enabled tools and workflows alongside our creative technologists, scaling output while keeping every asset grounded in strong design thinking.\n\nPartner with copywriters, creative technologists and marketers to shape briefs into effective creative solutions.\n\nAdapt creative concepts and layouts for different markets and languages, making sure design integrity holds up once campaigns are localised.\n\nExplain the thinking behind your design decisions to stakeholders at all levels, and know when and how to push back to protect the work.\n\nUse testing, experimentation and performance insights to refine your output, balancing brand consistency with commercial impact.\n\nWe'd love to hear from you if you have...\ud83d\udd0d\nA strong portfolio showing polished, brand-led digital design work built up over a meaningful part of your career.\n\nStrong proficiency in Figma, confidence using modern creative tools including AI-enabled workflows, and the curiosity to explore and share new ones as they emerge.\n\nExperience working within established brand systems, with a good eye for how to help them evolve.\n\nExperience with other creative disciplines such as motion design or photography, or other disciplines is highly beneficial\n\nA solid understanding of typography, layout and visual hierarchy, and experience creating assets across digital marketing channels, including performance marketing.\n\nThe confidence to work independently, manage several projects at once, and take ownership of your output.\n\nA collaborative approach to feedback, comfortable explaining your reasoning and knowing when to push back",
+    "posted_at": "13h",
+    "priority": 4,
+    "first_seen": "2026-12-08T12:41:39.873845-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "b737b80019e74d3417a878bacafc3805": {
+    "id": "b737b80019e74d3417a878bacafc3805",
+    "title": "UX Research Intern",
+    "company": "SageSure",
+    "location": "Jersey City, NJ",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1732926-ux-research-intern-jersey-city-nj-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Overview:\n\nIf you're looking for the stability of a profitable, growing company with the entrepreneurial spirit of a startup, we\u2019re hiring. SageSure, a leader in catastrophe-exposed property insurance, is seeking an Intern to join the Rising Pioneer Program as part of our Software Design team .\n\nOver the course of this 10-week program, Interns will gain tangible, hands-on experience and insight into our business operations. After 3 days of orientation and training, you\u2019ll join one of our lines of business where you\u2019ll be assigned projects, with unlimited opportunity for challenges and achievement. We have, very often, considered our interns for post-graduation roles within the company.\n\nIn this internship you\u2019ll help uncover customer insights, test design hypotheses, and provide evidence that informs the development of our products and services. Along the way, you\u2019ll be mentored by experienced researchers and designers and gain exposure to the full lifecycle of research in a collaborative product organization. If you want to grow your talents with a thriving and innovative software team, we want to hear from you!\n\nWhat you\u2019d be doing:\n\nRotating across different product areas, learning how UX research contributes to design and product development.\n\nSupporting the planning, execution, and synthesis of user research studies (e.g., usability testing, interviews, prototype studies, and field research).\n\nAnalyzing and organizing findings to create clear, actionable insights with cross-functional teams of designers, product managers, and engineers.\n\nAssisting with research operations tasks such as participant recruiting, scheduling, and consent management.\n\nHelping document and share insights in ways that are accessible and useful for the entire organization.\n\nProviding research and analysis support on ad-hoc projects.\n\nLearning and networking with employees, leaders, and other interns during a 10-week, on-the-job experience with potential to earn college credit.\n\nFulfilling tasks set out by team leaders while receiving coaching, mentoring, and feedback from knowledgeable SageSure professionals.\n\nWe\u2019re looking for someone who has:\n\nAn undergraduate or graduate education with an anticipated graduation date in 2027 or 2028.\n\nExcellent communication and organizational skills.\n\nA strong interest in UX research and design, with curiosity about how people interact with organizations, products, and services.\n\nA portfolio showcasing case studies that show research\u2019s impact on design and product decisions\n\nA working knowledge of design, research, and collaboration tools such as Figma, Miro, Dovetail, Ballpark, Rally.\n\nFamiliarity with UX Research methods and tools is a plus.\n\nAuthorization to work in the United States.\n\nHighly preferred candidates also have:\n\nPrior internship experience\n\nSoftware at SageSure:\n\nOriginally founded as a software and analytics business, SageSure's proprietary technology has always been a key source of competitive advantage. We offer agents and policyholders best-in-class, modern capabilities to quote and bind insurance, service policies, and submit and track claims. We operate a microservices-based SaaS platform and conduct a substantial share of our business through our API. Our software product, engineering, and operations teams set the bar for talent in our industry.\n\nWe are continually innovating with modern tools and technologies, and we welcome new perspectives. An ideal candidate will have a passion for some of our key technologies and advocate pragmatic industry practices around availability, scalability, security, and automation. A cloud-based infrastructure, continuous integration and delivery, and a quality-first approach help us to better deliver software. A metrics-driven mindset has become part of our DNA and helps us make data-driven decisions. If you have interests across these domains, we want to help grow and foster them.\nAbout SageSure:\n\nNamed among the Best Places to Work in Insurance by Busin",
+    "posted_at": "15h",
+    "priority": 4,
+    "first_seen": "2026-12-08T12:41:41.419029-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "8e390aef1565885c20da8a1027062c3f": {
+    "id": "8e390aef1565885c20da8a1027062c3f",
+    "title": "UX Researcher",
+    "company": "Clair",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/clair/5052a9f3-1594-459a-bbdc-b4ce413a3f00",
+    "source": "Startups.Gallery",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "ABOUT CLAIR\n\nIf you can send your friends money in seconds, why does it still take your employer two weeks to send your paycheck?\n\nAt Clair, we are on a mission to create financial freedom for America's workers by giving them a digital banking platform that allows them to get paid as soon as they cl",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-08T12:41:43.280090-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "311d373bf17979888deddee068dedcdf": {
+    "id": "311d373bf17979888deddee068dedcdf",
+    "title": "Research, Motion Designer",
+    "company": "Runway Ml",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/runway-ml/08647ea7-af95-42cc-9e41-5cedba9c839e",
+    "source": "Startups.Gallery",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "We are building AI to simulate the world through merging art and science.\n\nWe believe that world models are at the frontier of progress in artificial intelligence. Language models alone won\u2019t solve the world\u2019s hardest problems \u2013 robotics, disease, scientific discovery. Real progress requires models",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-08T12:41:44.776898-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "e0b60a05bb08735ddad4a749d786094a": {
+    "id": "e0b60a05bb08735ddad4a749d786094a",
+    "title": "Product Designer, Design AI",
+    "company": "Stripe",
+    "location": "US / Canada",
+    "salary": "Not listed",
+    "url": "https://stripe.com/jobs/search?gh_jid=8464591",
+    "source": "Stripe",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "Who we are\nAbout Stripe\nStripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone\u2019s reach while doing the most important work of your career.\nAbout the team\nDesign AI builds tools that help Stripe designers explore ideas, build prototypes, and improve the products they ship. We work with designers and engineers across Stripe to find where AI makes the work better, then turn the experiments that prove useful into tools people can use every day.\nWhat you\u2019ll do\nYou\u2019ll design AI-powered tools for people who design and build products at Stripe. You might make it easier to turn an idea into a working prototype, or design how someone reviews and edits a change an AI tool suggests. You\u2019ll bring strong visual and interaction design to workflows that can be complex or unpredictable, making it clear what happened, what needs attention, and what the user can do next.\nResponsibilities\nOwn the design of a workflow or feature from early exploration through implementation and iteration.\nTurn complex workflows into clear, well-crafted interfaces. Sweat the details of typography, layout, hierarchy, interaction states, and accessibility.\nBuild interactive prototypes to compare directions, test ideas with users, and make design decisions tangible for partners.\nWork closely with engineers to refine the experience in the browser and carry the design intent through to what ships.\nShare work early, explain your tradeoffs, and use feedback and observed usage to improve the design.\nWho you are\nWe\u2019re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\nMinimum requirements\nA portfolio of digital product work that shows strong visual UI craft, clear interaction design, and the reasoning behind your decisions.\nExperience taking a product feature from an open-ended problem through design, testing, and implementation with engineers.\nAbility to build interactive prototypes that go beyond static screens, using design tools, code, AI-assisted tools, or a combination.\nExperience using AI tools in your design or prototyping workflow and exercising judgment about what to keep, change, or discard.\nAbility to communicate design decisions clearly and incorporate feedback without losing sight of the user\u2019s needs.\nPreferred qualifications\nExperience designing creative tools, productivity tools, design systems, or other workflow-heavy products.\nExperience designing interactions that make AI-generated work easy to inspect, edit, or undo.\nA strength in motion, interaction prototyping, or designing reusable UI patterns.",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-08T12:41:46.417609-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "413befcd2ee5fcc9bd48a65a12be9883": {
+    "id": "413befcd2ee5fcc9bd48a65a12be9883",
+    "title": "Product Designer, Revenue",
+    "company": "Stripe",
+    "location": "US / Canada",
+    "salary": "Not listed",
+    "url": "https://stripe.com/jobs/search?gh_jid=8448104",
+    "source": "Stripe",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "Who we are\nAbout Stripe\nStripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone\u2019s reach while doing the most important work of your career.\nAbout the team\nProduct Designers at Stripe are strategic partners to Engineering and Product Management. Together, we define user-facing experiences, then translate that thinking into complete products that can be tested, shipped, and refined. We\u2019re responsible for creating powerful, well-crafted, beautiful products that users love and are eager to recommend to others.\u00a0 Stripe Invoicing helps businesses get paid faster and spend less time on manual work. Businesses can create and send invoices in minutes from the Stripe Dashboard or automate invoicing through the API. They can track what\u2019s outstanding, send automatic reminders, and reconcile payments. Their customers can review what they owe and pay online on a Stripe-hosted invoice page.\u00a0 We design for businesses sending their first invoice and finance teams managing collections across markets. In both cases, an invoice is more than a request for payment: it reflects what a business and its customer agreed to. As software takes on more of the work, our job is to make invoicing easier while preserving that shared understanding. Both sides should know what changed, why it changed, and when they need to step in. Protecting that trust matters as much as helping businesses get paid faster.\nWhat you\u2019ll do\nAs a Product Designer on the Invoicing team, you\u2019ll design for both the business sending an invoice and the customer paying it. Your work will span the Stripe Dashboard and the customer-facing invoice experience. You\u2019ll partner with Product and Engineering to make routine tasks faster and bring clarity to more complex workflows, from following up on overdue invoices to matching payments to the right invoice.\nResponsibilities\nOwn design for Invoicing projects, from defining the problem and exploring ideas through launch and iteration.\nDesign workflows that help businesses create and send accurate invoices, see what\u2019s been paid, and prioritize overdue balances.\nMake invoices easy to pay by helping customers understand what they owe, when it\u2019s due, and which payment options are available.\nUse research, product data, and prototypes to test assumptions and guide decisions.\nWork with designers across Stripe to make related workflows feel consistent, and partner closely with engineers through implementation.\nShare work early, explain your design decisions and trade-offs, and use feedback to improve the work.\nWho you are\nWe\u2019re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\nMinimum requirements\nHave 6+ years of relevant product design experience at a technology, product-driven company.\nA portfolio of shipped product work that demonstrates strong interaction and visual design and shows how your decisions addressed user needs.\nExperience simplifying complex workflows while preserving the information and control users need.\nExperience owning design from problem definition through launch in partnership with product managers and engineers.\nAbility to make progress when requirements are still taking shape and communicate your decisions through flows, prototypes, and clear rationale.\nExperience designing within an established design system and working closely with engineers to deliver accessible experiences.\nPreferred qualifications\nExperience designing for billing, invoicing, payments, accounting, or other business operations.\n",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-08T12:41:47.943387-08:00",
     "status": "active",
     "applied_at": null
   }

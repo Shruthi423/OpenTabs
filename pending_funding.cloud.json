@@ -1,62 +1,242 @@
 [
   {
     "item": {
-      "company": "Wield",
-      "amount": "$20.0M",
-      "stage": "Seed",
-      "investors": "Khosla, Khosla Ventures",
-      "location": null,
-      "blurb": "Wield Raises AUD $20M Seed. Wield raises AUD $20M in seed funding led by Khosla Ventures to develop its monetization infrastructure platform for software companies.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/wield-raises-20m-seed/",
-      "priority": 12
-    },
-    "remind_at": "2026-12-08T00:55:18.197151-08:00"
-  },
-  {
-    "item": {
-      "company": "Tuner",
-      "amount": "$1.5M",
-      "stage": "Pre-Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "Tuner Raises $1.5M Pre-seed. Tuner raises $1.5M pre-seed round led by Alchemist to develop a platform for testing and monitoring the reliability of AI voice agents.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/tuner-raises-1-5m-pre-seed/",
-      "priority": 10
-    },
-    "remind_at": "2026-12-08T00:55:21.220769-08:00"
-  },
-  {
-    "item": {
-      "company": "Retailhub",
-      "amount": "$1.2M",
+      "company": "Inco AI",
+      "amount": "$45.0M",
       "stage": "Seed",
       "investors": null,
       "location": null,
-      "blurb": "Retailhub Raises $1.2M Seed. Retailhub raises $1.2M in a seed round led by 21 Ventures to scale its AI-powered shelf-visibility and inventory management technology across the GCC.",
+      "blurb": "Inco AI raises $45M seed round to automate AI inference optimization at scale. Artificial intelligence inference provider startup\u00a0Inco AI Inc. launched today with $45 million in seed funding to optimize and accelerate high-speed agentic AI execution using AI agents themselves. B Capital, E14 and Tectonic led the round, alongside additional angel investors. As artificial intelligence shifts toward agentic systems, the burden is shifting to models being called dozens [&#8230;]\nThe post Inco AI rai",
       "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/retailhub-raises-1-2m-seed/",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
       "priority": 9
     },
-    "remind_at": "2026-12-08T00:55:24.223835-08:00"
+    "remind_at": "2026-12-08T13:12:08.364129-08:00"
   },
   {
     "item": {
-      "company": "QIZ Security",
-      "amount": "$19.0M",
+      "company": "Petual",
+      "amount": null,
       "stage": "Series A",
       "investors": null,
       "location": null,
-      "blurb": "QIZ Security Raises $19M Series A. QIZ Security raises $19M Series A led by Team8 to expand its cryptographic posture management platform and scale its global go-to-market operations.",
+      "blurb": "Petual raises $25 mn Series A to expand AI-powered audit automation - Beinsure. Petual raises $25 mn Series A to expand AI-powered audit automation&nbsp;&nbsp;Beinsure",
       "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/qiz-security-raises-19m-series-a/",
+      "source": "First Round (news)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HZi1nbUcxVXZRQmZUa0JuUDFBakdzSl91ZGdXdXBLVnpRYnRWVWZuOVZpUFF6aW5vSHNFalpfUVNMM2dXZVY3aE9PWGRuc0w0eGFzOC0wbTVoVFdhRHJ4a1QzWDE?oc=5",
       "priority": 8
     },
-    "remind_at": "2026-12-08T00:55:37.043083-08:00"
+    "remind_at": "2026-12-08T13:12:11.265457-08:00"
+  },
+  {
+    "item": {
+      "company": "PlanX",
+      "amount": null,
+      "stage": "Series A",
+      "investors": null,
+      "location": null,
+      "blurb": "Optics startup PlanX raises pre-Series A to push into 3D glass-substrate inspection - Dealroom. Optics startup PlanX raises pre-Series A to push into 3D glass-substrate inspection&nbsp;&nbsp;Dealroom",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGFTSTB1T1FUZXc4bHN0b21ud3dWUnh4S3lmcG5uQ0h4aGx4MEdWYU1JV25qWndBaWdVNGxxdG9oelBha0xweHVSY3N1cmdFZWRNdWFqNFVmX3QwUThkVmVRbzM4UmM4RVYyRGtDTkt6S293RER5blJoTWgzYVJwQk5pMDRTNW5Na3RCUHhmalZvckUwbnZfWTA4aWtkSmdmS0VVRDBJTURVZUQxNWtnbmJxbHMwSDkt?oc=5",
+      "priority": 8
+    },
+    "remind_at": "2026-12-08T13:12:14.102368-08:00"
+  },
+  {
+    "item": {
+      "company": "Ceres",
+      "amount": "$65.0M",
+      "stage": "Series A",
+      "investors": null,
+      "location": null,
+      "blurb": "Ceres Raises $65M In Series A Funding For Light-Based AI Chip - Forbes Middle East. Ceres Raises $65M In Series A Funding For Light-Based AI Chip&nbsp;&nbsp;Forbes Middle East",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2JLNGJSZlVsN0RsdEFjZzFaa0pIMFIxd2RHNnVvR05ta0VNdlRQcGJDaFJSRzZYNlA1ZTVWNEtacGx3elM1NU44R19qRzdMNzZwemw2YzVsTVlwZEg3OTJqSzcxZkhCX0dUd0ZHRWZ0QVR3UGFQSGVwb2o5OGp4aEN0SU1wYkhGLXUyQXNQUWcxWTk4UzdRNTNVS191bFVDdnA2TWVHM0RUWmE0QTZ6WGxxdU1lYld1a2E1S1VQRjFFZmFM?oc=5",
+      "priority": 8
+    },
+    "remind_at": "2026-12-08T13:12:18.705267-08:00"
+  },
+  {
+    "item": {
+      "company": "Reflexivity",
+      "amount": "$52.0M",
+      "stage": "Series C",
+      "investors": null,
+      "location": null,
+      "blurb": "Reflexivity Raises $52M Series C. Reflexivity raises $52 million in a Series C round led by LSEG to scale its AI-powered investment research engine for global financial institutions.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/reflexivity-raises-52m-series-c/",
+      "priority": 6
+    },
+    "remind_at": "2026-12-08T13:12:21.705379-08:00"
+  },
+  {
+    "item": {
+      "company": "Concept",
+      "amount": "$18.0M",
+      "stage": null,
+      "investors": "Andreessen Horowitz",
+      "location": null,
+      "blurb": "Concept Raises $18 Million Led by Andreessen Horowitz to Build Company-Aligned AI Agents - 01net. Concept Raises $18 Million Led by Andreessen Horowitz to Build Company-Aligned AI Agents&nbsp;&nbsp;01net",
+      "founders": [],
+      "source": "a16z (news)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdVpTNkFibE82azN4VE5MVm5ydEJ5TWNkeV9JYXdGeEw0TjdtRENzb1JkbDNvdUs5cEJyd3pmUm42T01CMVFCUEcxX1pMUGdvTHdsQVB2VjAxRllKbV9Nb0Z2T3AxaG5oM09uTE9teEd2UTRIYkxEQXZFTHpqWjYtU0hVSHBCSnRiVjNabHdMR2tsYTNGczJkalU2UF9NeVpfSUJJc3FFeE15OW5qU1E?oc=5",
+      "priority": 6
+    },
+    "remind_at": "2026-12-08T13:12:25.075427-08:00"
+  },
+  {
+    "item": {
+      "company": "Atom Computing",
+      "amount": "$355.0M",
+      "stage": "Series D",
+      "investors": "USIT",
+      "location": null,
+      "blurb": "Atom Computing raises $355M to bring capable fault-tolerant quantum computing to the world. Utility-scale fault-tolerant quantum computing company Atom Computing Inc. announced today that it has raised $355 million in late-stage funding at a $5.9 billion post-money valuation. Atom raised the money in a Series D round led by USIT, with participation from Third Point Ventures, Liquid 2 Ventures and DCVC. New investors included Fidelity International, J.P. Morgan [&#8230;]\nThe post Atom Computing r",
+      "founders": [],
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/",
+      "priority": 5
+    },
+    "remind_at": "2026-12-08T13:12:31.138854-08:00"
+  },
+  {
+    "item": {
+      "company": "Bites",
+      "amount": "$6.0M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million. Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "founders": [],
+      "source": "TechCrunch Startups",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-08T13:12:33.904731-08:00"
+  },
+  {
+    "item": {
+      "company": "Nebius CMO",
+      "amount": null,
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Nebius CMO says Revolut\u2019s AI agents now handle 2 million money-laundering tasks a month\u2014with a single human in the loop. Revolut\u2019s anti-money-laundering review used to take six human touch points. Now it\u2019s AI agents and one human, says Nebius CMO Lindsey Irvine.",
+      "founders": [],
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/08/nebius-cmo-lindsey-irvine-revolut-ai-agents-money-laundering-one-human-in-the-loop/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-08T13:12:39.363397-08:00"
+  },
+  {
+    "item": {
+      "company": "Crystil",
+      "amount": "$6.0M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Crystil raises $6M to tie enterprise AI spend to the teams and customers behind it. Enterprise artificial intelligence spend and governance startup Crystil Holdings Inc. today announced that it has raised $6 million in new funding to expand its go-to-market team. Founded in 2025, Crystil offers an independent AI visibility platform for executive teams that need a clear view of the value and risk of AI across their organization. The [&#8230;]\nThe post Crystil raises $6M to tie enterprise AI spend",
+      "founders": [],
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/08/crystil-raises-6m-to-tie-enterprise-ai-spend-to-the-teams-and-customers-behind-it/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-08T13:12:42.161264-08:00"
+  },
+  {
+    "item": {
+      "company": "Lynxight",
+      "amount": "$15.0M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Lynxight raises $15M to prevent drowning with AI-powered pool safety technology and accelerate U.S. expansion. A swimming pool&#8217;s existing security cameras could help save a life. Lynxight, an AI startup that uses computer vision to detect swimmers in distress and alert pool staff in real time, has raised $15 million to bring its technology to [&#8230;]\nThe post Lynxight raises $15M to prevent drowning with AI-powered pool safety technology and accelerate U.S. expansion first appeared on Te",
+      "founders": [],
+      "source": "TechStartups",
+      "url": "https://techstartups.com/2026/12/08/lynxight-raises-15m-to-prevent-drowning-with-ai-powered-pool-safety-technology-and-accelerate-u-s-expansion/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-08T13:12:45.074908-08:00"
+  },
+  {
+    "item": {
+      "company": "Sonera",
+      "amount": "$126.0M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Sonera Raises $126M Growth Capital. Sonera raises $126 million in growth capital led by Silversmith to expand its outbound communications and compliance platform for AI-driven engagement.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/sonera-raises-126m-growth-capital/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-08T13:12:47.999684-08:00"
+  },
+  {
+    "item": {
+      "company": "Applied Compute",
+      "amount": null,
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Applied Compute - 2026 Funding Rounds & List of Investors - Tracxn. Applied Compute - 2026 Funding Rounds & List of Investors&nbsp;&nbsp;Tracxn",
+      "founders": [],
+      "source": "Sequoia (news)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRF9rTC1lZkZUSGk0WDFESXE3RmEyMHJLcjFhcHl4cUhmT3hKR0w0bklBcWgzM0xBR1MtSFBhLXVnWkhIbGNUbVZqbGhzblNwVGU4eTNZNktxSE5NWTYtVnhDTGxMb3ltSHpFODVCYlpHRk1FWDFtMVdmX0xkX3pOUngzZS1Zb0VTdzExdGF2ekdDN0haYklkek1ScGdfdmhWNHJEcDNmcFJHV3NOeFFhR3BTN1c?oc=5",
+      "priority": 3
+    },
+    "remind_at": "2026-12-08T13:12:52.447928-08:00"
+  },
+  {
+    "item": {
+      "company": "Zo",
+      "amount": "$20.0M",
+      "stage": null,
+      "investors": null,
+      "location": "San Francisco",
+      "blurb": "NYC AI startup Zo raises $20M, credits city for fostering tech innovation over San Francisco - New York Post. NYC AI startup Zo raises $20M, credits city for fostering tech innovation over San Francisco&nbsp;&nbsp;New York Post",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WMEREeVhINTVQWjRraFlWWkk1ZTVYZmhTLUFaRHFNNC1XUy11TTNzWk8wdVJITGhrQm1MSEFmYzJGVzNhdzdWa01sSXBFa0dEenkzS2xqNlJZTkE5bWZEX1VieWhuRm9jaHVGSF9LTjZNbDdlTXM0?oc=5",
+      "priority": 3
+    },
+    "remind_at": "2026-12-08T13:12:55.436735-08:00"
+  },
+  {
+    "item": {
+      "company": "Apptor",
+      "amount": "$7.0M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Apptor raises $7 million to build AI agents that decide how brands interact with every customer - CTech. Apptor raises $7 million to build AI agents that decide how brands interact with every customer&nbsp;&nbsp;CTech",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LM3hDVDBpZlFkWnVLRlRyNTZ4YU0wUE1LakhlTlpmWlUzYUN0U184ZVJyS3RGQUVxWGZRQzBxeGl5RU9iRXhhWW1zRTV6UFJRQS1TU2UtNTNYOHI1UWxoTHdNcFNzNGFL?oc=5",
+      "priority": 3
+    },
+    "remind_at": "2026-12-08T13:12:58.374754-08:00"
+  },
+  {
+    "item": {
+      "company": "Obin AI",
+      "amount": null,
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Obin AI raises funding for AI agents at financial institutions - Axios. Obin AI raises funding for AI agents at financial institutions&nbsp;&nbsp;Axios",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHUxaHVLeTUzOHd5bVRTaWhmWUxIb3R2TUNPN2puV2hrVFp1akxVM0cyb2xnNmEyTldxNjkxOG5EY3JSNnZLdWRtQVBsQm1wM1haQ2hFNHJZa0dYQU8zOHh4d0QxSEZDbFRjTXd6VEU5cnZRdXBBZGdjTVoxYVZqX252blBQelJmS3lFWElLTV93UQ?oc=5",
+      "priority": 3
+    },
+    "remind_at": "2026-12-08T13:13:01.158778-08:00"
   }
 ]

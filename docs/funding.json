@@ -1,5 +1,276 @@
 [
   {
+    "id": "da738fa78c8039536a746cce11e11962",
+    "company": "Obin AI",
+    "amount": "Undisclosed",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHUxaHVLeTUzOHd5bVRTaWhmWUxIb3R2TUNPN2puV2hrVFp1akxVM0cyb2xnNmEyTldxNjkxOG5EY3JSNnZLdWRtQVBsQm1wM1haQ2hFNHJZa0dYQU8zOHh4d0QxSEZDbFRjTXd6VEU5cnZRdXBBZGdjTVoxYVZqX252blBQelJmS3lFWElLTV93UQ?oc=5",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:43:02.158936-08:00",
+    "status": "active"
+  },
+  {
+    "id": "2472bc0b9d4354d97f75b6219a3dd52b",
+    "company": "Apptor",
+    "amount": "$7.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LM3hDVDBpZlFkWnVLRlRyNTZ4YU0wUE1LakhlTlpmWlUzYUN0U184ZVJyS3RGQUVxWGZRQzBxeGl5RU9iRXhhWW1zRTV6UFJRQS1TU2UtNTNYOHI1UWxoTHdNcFNzNGFL?oc=5",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:59.374905-08:00",
+    "status": "active"
+  },
+  {
+    "id": "12d0a70369f256397e01af4c2ef3c1b5",
+    "company": "Zo",
+    "amount": "$20.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WMEREeVhINTVQWjRraFlWWkk1ZTVYZmhTLUFaRHFNNC1XUy11TTNzWk8wdVJITGhrQm1MSEFmYzJGVzNhdzdWa01sSXBFa0dEenkzS2xqNlJZTkE5bWZEX1VieWhuRm9jaHVGSF9LTjZNbDdlTXM0?oc=5",
+    "priority": 3,
+    "founders": [],
+    "location": "San Francisco",
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:56.436880-08:00",
+    "status": "active"
+  },
+  {
+    "id": "de74e400ce49e93176ea7c9e998941d5",
+    "company": "Applied Compute",
+    "amount": "Undisclosed",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "Sequoia (news)",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRF9rTC1lZkZUSGk0WDFESXE3RmEyMHJLcjFhcHl4cUhmT3hKR0w0bklBcWgzM0xBR1MtSFBhLXVnWkhIbGNUbVZqbGhzblNwVGU4eTNZNktxSE5NWTYtVnhDTGxMb3ltSHpFODVCYlpHRk1FWDFtMVdmX0xkX3pOUngzZS1Zb0VTdzExdGF2ekdDN0haYklkek1ScGdfdmhWNHJEcDNmcFJHV3NOeFFhR3BTN1c?oc=5",
+    "priority": 3,
+    "founders": [],
+    "location": "Sunnyvale",
+    "roles": [
+      {
+        "title": "Product Designer, HMI",
+        "url": "https://jobs.ashbyhq.com/applied/4e7b038e-6c5d-4735-8bef-d8425b6985e3",
+        "location": "Sunnyvale"
+      },
+      {
+        "title": "Brand Designer",
+        "url": "https://jobs.ashbyhq.com/applied/e0c23485-f535-4086-8b1e-41c5a0cd6de4",
+        "location": "Sunnyvale"
+      },
+      {
+        "title": "Product Designer, Defense",
+        "url": "https://jobs.ashbyhq.com/applied/3036d5f2-5723-4ffb-8599-269435b35200",
+        "location": "Sunnyvale"
+      },
+      {
+        "title": "Product Design - Tools",
+        "url": "https://jobs.ashbyhq.com/applied/89ce3202-6b09-45db-8dc3-c0bac601f6cb",
+        "location": "Sunnyvale"
+      },
+      {
+        "title": "Product Designer, Defense",
+        "url": "https://jobs.ashbyhq.com/applied/9be0a3c4-4489-4392-9ceb-ac85ff3db3d5",
+        "location": "Sunnyvale"
+      },
+      {
+        "title": "UX Test Engineer - New Grad (2027)",
+        "url": "https://jobs.ashbyhq.com/applied/c222bb2f-893d-455b-8dd2-f585205632e4",
+        "location": "Sunnyvale"
+      }
+    ],
+    "first_seen": "2026-12-08T12:42:53.448087-08:00",
+    "status": "active"
+  },
+  {
+    "id": "e0aa4d6d3ad994617e26acf22ecee59e",
+    "company": "Sonera",
+    "amount": "$126.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "The SaaS News",
+    "url": "https://www.thesaasnews.com/news/sonera-raises-126m-growth-capital/",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:48.999822-08:00",
+    "status": "active"
+  },
+  {
+    "id": "a1d31e421d9662c4484dc89f0103b27a",
+    "company": "Lynxight",
+    "amount": "$15.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "TechStartups",
+    "url": "https://techstartups.com/2026/12/08/lynxight-raises-15m-to-prevent-drowning-with-ai-powered-pool-safety-technology-and-accelerate-u-s-expansion/",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:46.075030-08:00",
+    "status": "active"
+  },
+  {
+    "id": "db547d50fedc3c531c17f466c280dd34",
+    "company": "Crystil",
+    "amount": "$6.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/08/crystil-raises-6m-to-tie-enterprise-ai-spend-to-the-teams-and-customers-behind-it/",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:43.161383-08:00",
+    "status": "active"
+  },
+  {
+    "id": "d830b9c8bebab82408a609cdaa3e5bb4",
+    "company": "Nebius CMO",
+    "amount": "Undisclosed",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "Fortune",
+    "url": "https://fortune.com/2026/12/08/nebius-cmo-lindsey-irvine-revolut-ai-agents-money-laundering-one-human-in-the-loop/",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:40.363558-08:00",
+    "status": "active"
+  },
+  {
+    "id": "32791f72bbf78307257d021b4308b719",
+    "company": "Bites",
+    "amount": "$6.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "TechCrunch Startups",
+    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:34.904864-08:00",
+    "status": "active"
+  },
+  {
+    "id": "3b324614898367bde5a890a1d984c150",
+    "company": "Atom Computing",
+    "amount": "$355.0M",
+    "stage": "Series D",
+    "investors": "USIT",
+    "source": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/",
+    "priority": 5,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:32.139033-08:00",
+    "status": "active"
+  },
+  {
+    "id": "40d3523a7cf9cfc603e04614ebfcd7f0",
+    "company": "Concept",
+    "amount": "$18.0M",
+    "stage": "?",
+    "investors": "Andreessen Horowitz",
+    "source": "a16z (news)",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdVpTNkFibE82azN4VE5MVm5ydEJ5TWNkeV9JYXdGeEw0TjdtRENzb1JkbDNvdUs5cEJyd3pmUm42T01CMVFCUEcxX1pMUGdvTHdsQVB2VjAxRllKbV9Nb0Z2T3AxaG5oM09uTE9teEd2UTRIYkxEQXZFTHpqWjYtU0hVSHBCSnRiVjNabHdMR2tsYTNGczJkalU2UF9NeVpfSUJJc3FFeE15OW5qU1E?oc=5",
+    "priority": 6,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:26.075588-08:00",
+    "status": "active"
+  },
+  {
+    "id": "5ff95210cd1f6df744c6971350d99d7b",
+    "company": "Reflexivity",
+    "amount": "$52.0M",
+    "stage": "Series C",
+    "investors": "Undisclosed",
+    "source": "The SaaS News",
+    "url": "https://www.thesaasnews.com/news/reflexivity-raises-52m-series-c/",
+    "priority": 6,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:22.705525-08:00",
+    "status": "active"
+  },
+  {
+    "id": "9768ee0ea5e48af7fe76bafc11c969e8",
+    "company": "Ceres",
+    "amount": "$65.0M",
+    "stage": "Series A",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2JLNGJSZlVsN0RsdEFjZzFaa0pIMFIxd2RHNnVvR05ta0VNdlRQcGJDaFJSRzZYNlA1ZTVWNEtacGx3elM1NU44R19qRzdMNzZwemw2YzVsTVlwZEg3OTJqSzcxZkhCX0dUd0ZHRWZ0QVR3UGFQSGVwb2o5OGp4aEN0SU1wYkhGLXUyQXNQUWcxWTk4UzdRNTNVS191bFVDdnA2TWVHM0RUWmE0QTZ6WGxxdU1lYld1a2E1S1VQRjFFZmFM?oc=5",
+    "priority": 8,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:19.705413-08:00",
+    "status": "active"
+  },
+  {
+    "id": "e754261f89e4ed176a8b1129207bf4ec",
+    "company": "PlanX",
+    "amount": "Undisclosed",
+    "stage": "Series A",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGFTSTB1T1FUZXc4bHN0b21ud3dWUnh4S3lmcG5uQ0h4aGx4MEdWYU1JV25qWndBaWdVNGxxdG9oelBha0xweHVSY3N1cmdFZWRNdWFqNFVmX3QwUThkVmVRbzM4UmM4RVYyRGtDTkt6S293RER5blJoTWgzYVJwQk5pMDRTNW5Na3RCUHhmalZvckUwbnZfWTA4aWtkSmdmS0VVRDBJTURVZUQxNWtnbmJxbHMwSDkt?oc=5",
+    "priority": 8,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:15.102544-08:00",
+    "status": "active"
+  },
+  {
+    "id": "30d5a6e71e2a8006ae087be47b4809c9",
+    "company": "Petual",
+    "amount": "Undisclosed",
+    "stage": "Series A",
+    "investors": "Undisclosed",
+    "source": "First Round (news)",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HZi1nbUcxVXZRQmZUa0JuUDFBakdzSl91ZGdXdXBLVnpRYnRWVWZuOVZpUFF6aW5vSHNFalpfUVNMM2dXZVY3aE9PWGRuc0w0eGFzOC0wbTVoVFdhRHJ4a1QzWDE?oc=5",
+    "priority": 8,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:12.265609-08:00",
+    "status": "active"
+  },
+  {
+    "id": "149b8778cd664c43a674df4d1977fb31",
+    "company": "Inco AI",
+    "amount": "$45.0M",
+    "stage": "Seed",
+    "investors": "Undisclosed",
+    "source": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+    "priority": 9,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T12:42:09.364264-08:00",
+    "status": "active"
+  },
+  {
     "id": "607d1e8d9e6b8862a24946b693705647",
     "company": "QIZ Security",
     "amount": "$19.0M",
@@ -5747,67 +6018,6 @@
     "location": null,
     "roles": [],
     "first_seen": "2026-11-07T16:08:00.320871-08:00",
-    "status": "active"
-  },
-  {
-    "id": "fce996fc9fd0669ce7ed9e18b60a1ee5",
-    "company": "OpenAI",
-    "amount": "$11.0B",
-    "stage": "?",
-    "investors": "Undisclosed",
-    "source": "a16z (news)",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYkZCa2xWNDJ3eVFfY1hqdUowSXJzYXNXcGJrTDdRNEwzNXhObmtrV0RHbE9xWFNOS2dsNDdnSi0tS0RzQzdRaE1vYVV3STBsMUJ5NDd1NmJPZ2xZcFVKZ3luYk1INnBZRXhCd3B5RFpIdlJEcXYtbDNaOTU2bUliOG5LNnZIU3BTRml2eVVJbWMtLXRQbEVpbHUwWUtFZEFZRlhoVg?oc=5",
-    "priority": 3,
-    "founders": [],
-    "location": "San Francisco",
-    "roles": [
-      {
-        "title": "Product Designer, People Innovation Labs",
-        "url": "https://jobs.ashbyhq.com/openai/3874db80-f3ec-4dd1-8d56-6441e8f7299d",
-        "location": "San Francisco"
-      },
-      {
-        "title": "Product Designer, Growth",
-        "url": "https://jobs.ashbyhq.com/openai/3d71df2d-7d19-4ca9-97c4-b361c8a362f9",
-        "location": "Remote"
-      },
-      {
-        "title": "Product Designer, Payments",
-        "url": "https://jobs.ashbyhq.com/openai/3813977e-5940-456d-bf5a-16efcdc3a6dc",
-        "location": "Remote"
-      },
-      {
-        "title": "Product Designer, Engineering Acceleration",
-        "url": "https://jobs.ashbyhq.com/openai/73fdf2c0-4318-4b13-addc-b66bc1308ba4",
-        "location": "Remote"
-      },
-      {
-        "title": "Product Designer, Accessibility",
-        "url": "https://jobs.ashbyhq.com/openai/2ace6bbe-a7ac-4930-bcdc-14c618179b1f",
-        "location": "Remote"
-      },
-      {
-        "title": "Product Designer, Higher Education",
-        "url": "https://jobs.ashbyhq.com/openai/4885f56d-9f59-4c40-81d8-c33a167cb26c",
-        "location": "Remote"
-      }
-    ],
-    "first_seen": "2026-11-07T12:38:32.413519-08:00",
-    "status": "active"
-  },
-  {
-    "id": "3f767080c08117366929f972d338b455",
-    "company": "Cowboy",
-    "amount": "$5.0M",
-    "stage": "Seed",
-    "investors": "Undisclosed",
-    "source": "Funding Sweep (news)",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbFUxUFl0WTRsRUptb0pRYk9rYm8xNk1STjJ3NkxZUTc4cm0tT0pUYld2YzVKcTVRWHNTSGZ2R2NkelhzcXRMZ0dfLXNfOExKanRjWFRlOTlSb0hPWTA2amlKMEFWaGxyaHhYS3VPc1hESFpBR3VhNmRYbzBhRmxWa3pFQnBGUnplMDd0TVpoeEJIeHJjemlYRHdiZENuZlgyRGhEbDBGamY0Z1BONm0yZGhPZw?oc=5",
-    "priority": 9,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-07T08:43:27.302431-08:00",
     "status": "active"
   }
 ]
