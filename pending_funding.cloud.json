@@ -1,197 +1,62 @@
 [
   {
     "item": {
-      "company": "Hesper AI",
-      "amount": "$1.5M",
-      "stage": "Pre-Seed",
-      "investors": "Afore Capital",
+      "company": "Wield",
+      "amount": "$20.0M",
+      "stage": "Seed",
+      "investors": "Khosla, Khosla Ventures",
       "location": null,
-      "blurb": "Hesper AI Raises $1.5M Pre-seed. Hesper AI raises $1.5M pre-seed round led by Afore Capital to expand its AI-powered insurance claims platform and accelerate claim resolution times.",
+      "blurb": "Wield Raises AUD $20M Seed. Wield raises AUD $20M in seed funding led by Khosla Ventures to develop its monetization infrastructure platform for software companies.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/hesper-ai-raises-1-5m-pre-seed/",
+      "url": "https://www.thesaasnews.com/news/wield-raises-20m-seed/",
+      "priority": 12
+    },
+    "remind_at": "2026-12-08T00:55:18.197151-08:00"
+  },
+  {
+    "item": {
+      "company": "Tuner",
+      "amount": "$1.5M",
+      "stage": "Pre-Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Tuner Raises $1.5M Pre-seed. Tuner raises $1.5M pre-seed round led by Alchemist to develop a platform for testing and monitoring the reliability of AI voice agents.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/tuner-raises-1-5m-pre-seed/",
       "priority": 10
     },
-    "remind_at": "2026-12-07T15:38:43.708630-08:00"
+    "remind_at": "2026-12-08T00:55:21.220769-08:00"
   },
   {
     "item": {
-      "company": "Hoid",
-      "amount": "$7.8M",
-      "stage": "Seed",
-      "investors": "Inovo",
-      "location": null,
-      "blurb": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips. Artificial intelligence model optimization startup Hoid Inc. says it\u2019s giving developers much greater choice about what chips they can use to run their AI applications after raising $7.8 million in seed funding today. The round was led by Inovo.vc and saw the participation of Andreessen Horowitz\u2019s a16z Speedrun and Triamotic Capital, as well as angel [&#8230;]\nThe post No more manual tuning: Hoid rai",
-      "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-07T15:38:46.533281-08:00"
-  },
-  {
-    "item": {
-      "company": "Color",
-      "amount": "$12.5M",
+      "company": "Retailhub",
+      "amount": "$1.2M",
       "stage": "Seed",
       "investors": null,
       "location": null,
-      "blurb": "Exclusive: Color launches voice AI assistant with $12.5M seed - Axios. Exclusive: Color launches voice AI assistant with $12.5M seed&nbsp;&nbsp;Axios",
+      "blurb": "Retailhub Raises $1.2M Seed. Retailhub raises $1.2M in a seed round led by 21 Ventures to scale its AI-powered shelf-visibility and inventory management technology across the GCC.",
       "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUWlWTzllSVh0LTZJdFMzdHFlTGVpSTZVTFN1TjJqZzM5TUNNVzBVVUJZYzRGNTVXZEI2czRackFvWE9uSFlNS1dJS1VWVW5RSFYwQUV3ak94VGR6eXlKdGR3RTVPaXBvbFZ5NTVESTNVSlR4bVpNMXZiMG1KTWtILVNXbXBZRlBkaEtj?oc=5",
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/retailhub-raises-1-2m-seed/",
       "priority": 9
     },
-    "remind_at": "2026-12-07T15:38:49.578940-08:00"
-  },
-  {
-    "item": {
-      "company": "KonaSense",
-      "amount": "$5.0M",
-      "stage": "Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "KonaSense raises $5M seed to govern enterprise AI use - Dealroom. KonaSense raises $5M seed to govern enterprise AI use&nbsp;&nbsp;Dealroom",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkhqVlBRRWxNeEJ5eG04UnBqemhvekNMOTJ0RmsyQzVUTDVyVFdNYWpnd2NlaERxUlhqUndWT2R4bjhZRGJCRkhUNmd0NnNPaHowa0s1X2lfR0tjemRPMEl0U0cxXzYxRE00WTJHMDYwTnE4MkxRZHI3bWE4Vkx6a1FqX1lPcFp5YnlrUFZxaw?oc=5",
-      "priority": 9
-    },
-    "remind_at": "2026-12-07T15:38:52.391832-08:00"
+    "remind_at": "2026-12-08T00:55:24.223835-08:00"
   },
   {
     "item": {
       "company": "QIZ Security",
-      "amount": "$36.0M",
-      "stage": "Series A",
-      "investors": null,
-      "location": null,
-      "blurb": "QIZ Security raises Series A, hits $36M in total funding to protect encryption from AI and quantum threats. QIZ Security has raised a Series A funding round led by Team8, bringing its total funding to $36 million, as businesses face mounting pressure to protect their encryption systems against advances in artificial intelligence and quantum computing. The announcement comes [&#8230;]\nThe post QIZ Security raises Series A, hits $36M in total funding to protect encryption from AI and quantum threa",
-      "founders": [],
-      "source": "TechStartups",
-      "url": "https://techstartups.com/2026/12/07/qiz-security-raises-series-a-hits-36m-in-total-funding-to-protect-encryption-from-ai-and-quantum-threats/",
-      "priority": 8
-    },
-    "remind_at": "2026-12-07T15:38:57.948102-08:00"
-  },
-  {
-    "item": {
-      "company": "Loris",
-      "amount": "$12.0M",
-      "stage": "Series A",
-      "investors": "Bow Capital",
-      "location": null,
-      "blurb": "Loris Raises $12M Series A. Loris raises $12M in Series A funding led by Bow Capital to expand its conversational AI platform for customer service teams.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/loris-raises-12m-series-a/",
-      "priority": 8
-    },
-    "remind_at": "2026-12-07T15:39:00.780268-08:00"
-  },
-  {
-    "item": {
-      "company": "Viktor",
-      "amount": "$100.0M",
-      "stage": "Series B",
-      "investors": null,
-      "location": null,
-      "blurb": "AI startup Viktor raises $100m Series B at $2bn valuation - Sifted. AI startup Viktor raises $100m Series B at $2bn valuation&nbsp;&nbsp;Sifted",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WTW5BY0kxVTlicmlwMXExYVJPQ3hrV2ZWcGxKRWo4T21fZWppX2tUbnJJSjVXNnNxN0puNHhtZFNMMU1oUUxVVkNKcDR2OUJpblRiX3NpV2VOZ0dkQ25zM2ZRclpZbEF2Zmc?oc=5",
-      "priority": 7
-    },
-    "remind_at": "2026-12-07T15:39:03.923554-08:00"
-  },
-  {
-    "item": {
-      "company": "DatologyAI",
-      "amount": "$100.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "DatologyAI raises $100M at $1B valuation to help enterprises train their own AI models. Artificial intelligence training data curation startup DatologyAI Inc. today announced that it has raised $100 million in new funding at a $1 billion valuation. Along with enabling the company to scale up its customer deployments globally, the funding is intended to accelerate its research into frontier data curation. Plans for the money also include hiring [&#8230;]\nThe post DatologyAI raises $100M at $1B va",
-      "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-07T15:39:06.748596-08:00"
-  },
-  {
-    "item": {
-      "company": "Kora Security",
-      "amount": "$20.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Kora Security launches with $20M to build and run AI agents for security teams. Applied artificial intelligence cybersecurity startup Kora Security Ltd. formally launched today with $20 million in new funding to build and run AI agents for enterprise security teams. Founded in July, Kora offers tailored AI solutions for security teams through forward-deployed AI engineers who work from a specialized agent builder and evaluation infrastructure for cybersecurity. The [&#8230;]\nThe post Kora Securi",
-      "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-07T15:39:12.236200-08:00"
-  },
-  {
-    "item": {
-      "company": "once",
-      "amount": "$100.0M",
-      "stage": null,
-      "investors": null,
-      "location": "San Francisco",
-      "blurb": "Anything, a vibe-coding startup once valued at $100 million, shuts down its app builder after burning through $19.5M in investor cash. Anything, a San Francisco-based vibe-coding startup that raised $19.5 million in venture funding and spent $2 million acquiring its domain name, is shutting down its AI app builder just 15 months after reaching a $100 million valuation. The decision comes [&#8230;]\nThe post Anything, a vibe-coding startup once valued at $100 million, shuts down its app builder af",
-      "founders": [],
-      "source": "TechStartups",
-      "url": "https://techstartups.com/2026/12/07/anything-vibe-coding-startup-shutdown/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-07T15:39:15.166846-08:00"
-  },
-  {
-    "item": {
-      "company": "CYREBRO AI",
-      "amount": "$25.0M",
-      "stage": null,
-      "investors": "Cipher Ridge Capital",
-      "location": null,
-      "blurb": "CYREBRO AI Raises $25M in Funding. CYREBRO AI raises $25 million in a strategic investment from Cipher Ridge Capital to scale its Agentic SOC OS for global MSPs and MSSPs.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/cyrebro-ai-raises-25m-other/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-07T15:39:17.946127-08:00"
-  },
-  {
-    "item": {
-      "company": "Datology",
-      "amount": "$100.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters. AI data startup Datology raises $100 million at $1 billion valuation&nbsp;&nbsp;Reuters",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
-      "priority": 3
-    },
-    "remind_at": "2026-12-07T15:39:20.933315-08:00"
-  },
-  {
-    "item": {
-      "company": "QIZ",
       "amount": "$19.0M",
-      "stage": null,
+      "stage": "Series A",
       "investors": null,
       "location": null,
-      "blurb": "Post-quantum security startup QIZ raises $19 million - Axios. Post-quantum security startup QIZ raises $19 million&nbsp;&nbsp;Axios",
+      "blurb": "QIZ Security Raises $19M Series A. QIZ Security raises $19M Series A led by Team8 to expand its cryptographic posture management platform and scale its global go-to-market operations.",
       "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QMFh2alg1Rk95cG1ldEUtWjhKN0VjalNyd2lJUjNMUmpHeWFmT21meF9CdmVBSEIxa1gySXFsM21Wbmh6SDZxd1pZTlNvT1N3ZFhWYkFLRkRmaTI0S1h0STltaGMwZ0RWd1E?oc=5",
-      "priority": 3
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/qiz-security-raises-19m-series-a/",
+      "priority": 8
     },
-    "remind_at": "2026-12-07T15:39:29.385260-08:00"
+    "remind_at": "2026-12-08T00:55:37.043083-08:00"
   }
 ]

@@ -10440,10 +10440,10 @@
     "posted_at": "Recently",
     "priority": 1,
     "first_seen": "2026-11-16T10:46:13.543822-08:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-07T15:07:03.934943-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
+    "dead_strikes": 2
   },
   "bf3172835c7242525f3ade8492ff5f82": {
     "id": "bf3172835c7242525f3ade8492ff5f82",
@@ -10735,7 +10735,7 @@
     "first_seen": "2026-11-16T10:47:06.206248-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "a6d4aac7d34a31908a2386a2332666be": {
@@ -10756,7 +10756,7 @@
     "first_seen": "2026-11-16T10:47:08.078256-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "0d0d368cc7eb78373310d09f2e54d747": {
@@ -10777,7 +10777,7 @@
     "first_seen": "2026-11-16T10:47:09.983748-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "65b0f1c070175e616db1217c63a971a8": {
@@ -10798,7 +10798,7 @@
     "first_seen": "2026-11-16T10:47:11.927523-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "a31647af414f48d2bdaea805264fc323": {
@@ -10819,7 +10819,7 @@
     "first_seen": "2026-11-16T10:47:13.671585-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "194ff2cd6ae1b62075cd3585cd47ecb8": {
@@ -10840,7 +10840,7 @@
     "first_seen": "2026-11-16T10:47:15.621051-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "78216ad6998d88bffb1da6df49b9d2f0": {
@@ -10862,7 +10862,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "b2e140ab612cbd0ba573c6596d545dc1": {
@@ -10884,7 +10884,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 1,
-    "checked_at": "2026-11-27T03:07:04.435835-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "fb76d28da977d5dfe0f0438cf9388913": {
@@ -10906,7 +10906,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00"
+    "checked_at": "2026-12-08T00:24:00.095924-08:00"
   },
   "1f6751930e394dc31f0f64a532032613": {
     "id": "1f6751930e394dc31f0f64a532032613",
@@ -10927,7 +10927,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00"
+    "checked_at": "2026-12-08T00:24:00.095924-08:00"
   },
   "e595331fae98fd9ab0a31d42ff67d3f2": {
     "id": "e595331fae98fd9ab0a31d42ff67d3f2",
@@ -10948,7 +10948,8 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00"
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
+    "dead_strikes": 0
   },
   "3f4e41f01a78c4c4c58efde694d8a963": {
     "id": "3f4e41f01a78c4c4c58efde694d8a963",
@@ -10969,7 +10970,8 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00"
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
+    "dead_strikes": 0
   },
   "f8794f32bd6f2a4f2e0ca64888c24af6": {
     "id": "f8794f32bd6f2a4f2e0ca64888c24af6",
@@ -10990,7 +10992,8 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00"
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
+    "dead_strikes": 0
   },
   "99cad1a70212b15ac8573bb238e5b62f": {
     "id": "99cad1a70212b15ac8573bb238e5b62f",
@@ -11010,7 +11013,7 @@
     "first_seen": "2026-11-16T10:47:30.061119-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "72d323bbc272389bd31627446d3385a3": {
@@ -11032,7 +11035,8 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00"
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
+    "dead_strikes": 0
   },
   "0b47b10d84759607a9a763906f75e435": {
     "id": "0b47b10d84759607a9a763906f75e435",
@@ -11052,7 +11056,7 @@
     "first_seen": "2026-11-16T10:47:33.688755-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "a3d8e74e8697004ef5abf669fc02da11": {
@@ -11073,7 +11077,7 @@
     "first_seen": "2026-11-16T10:47:35.562832-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "d42d21e9e44c22bebdc2ade1b5ab08c1": {
@@ -11094,7 +11098,7 @@
     "first_seen": "2026-11-16T10:47:37.302989-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "416e836abac2c48afb1d6dab8944ab62": {
@@ -11115,7 +11119,7 @@
     "first_seen": "2026-11-16T10:47:39.171977-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "5462dd6baae7c1a396b8cc7645df81aa": {
@@ -11137,7 +11141,8 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00"
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
+    "dead_strikes": 0
   },
   "9505755a0957d1ebec28d3c3162555ad": {
     "id": "9505755a0957d1ebec28d3c3162555ad",
@@ -11157,7 +11162,7 @@
     "first_seen": "2026-11-16T10:48:08.344550-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "066fd252c5ec8597590c44882e0edbda": {
@@ -11178,7 +11183,7 @@
     "first_seen": "2026-11-16T10:48:10.088567-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "823eef207fc2b8f837f1b6e1448fe28f": {
@@ -11199,7 +11204,7 @@
     "first_seen": "2026-11-16T10:48:11.996961-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "46564f509f81ca83d9858feb4ff355fa": {
@@ -11220,7 +11225,7 @@
     "first_seen": "2026-11-16T10:48:13.874009-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-27T12:07:31.665906-08:00",
+    "checked_at": "2026-12-08T00:24:00.095924-08:00",
     "dead_strikes": 0
   },
   "23f1e42ab157660359decfab2cdc676c": {
@@ -14697,6 +14702,25 @@
     "posted_at": "15h",
     "priority": 4,
     "first_seen": "2026-12-07T15:08:23.856756-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "aab1aa7aee4208200717451630313366": {
+    "id": "aab1aa7aee4208200717451630313366",
+    "title": "UX Research Intern",
+    "company": "SageSure Insurance",
+    "location": "Jersey City, United States",
+    "salary": "Not listed",
+    "url": "https://sagesure.com/careers/current-job-openings?gh_jid=4728685006&gh_src=bgycty6n6us&Gh_src=e29d71301us&t=3253f722teu",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Overview:If you're looking for the stability of a profitable, growing company with the entrepreneurial spirit of a startup, we\u2019re hiring. SageSure, a leader in catastrophe-exposed property insurance, is seeking an Intern to join the Rising Pioneer Program as part of our Software Design team.&nbsp;Ov",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-08T00:24:57.224537-08:00",
     "status": "active",
     "applied_at": null
   }
