@@ -1,77 +1,257 @@
 [
   {
     "item": {
-      "company": "White Circle",
-      "amount": "$60.0M",
-      "stage": "Seed",
-      "investors": "DST Global Partners",
+      "company": "LiteLLM",
+      "amount": "$24.7M",
+      "stage": "Series A",
+      "investors": "Kleiner Perkins",
       "location": null,
-      "blurb": "AI agent safety startup White Circle closes $60M investment. White Circle PBC today announced that it has closed a $60 million funding round led by DST Global Partners. The investment firm was joined by BOND, QuantumLight and several returning backers. The raise follows a March seed round that included contributions from executives at OpenAI Group PBC, Mistral AI SA and other tech firms. White [&#8230;]\nThe post AI agent safety startup White Circle closes $60M investment appeared first on Silico",
+      "blurb": "LiteLLM raises $24.7M to help companies control AI access and spending. LiteLLM, a popular open-source gateway and proxy that sits between production applications and artificial intelligence models, announced Tuesday that it has raised $24.7 million in early funding led by Kleiner Perkins. First Harmonic, Y Combinator, Gravity Fund and Pioneer Fund also participated in the Series A funding round. Enterprise organizations face a dilemma as they [&#8230;]\nThe post LiteLLM raises $24.7M to help com",
       "founders": [],
       "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
-      "priority": 9
+      "url": "https://siliconangle.com/2026/12/09/litellm-raises-24-7m-to-help-companies-control-ai-access-and-spending/",
+      "priority": 11
     },
-    "remind_at": "2026-12-08T21:48:00.725006-08:00"
+    "remind_at": "2026-12-09T11:45:05.757794-08:00"
   },
   {
     "item": {
-      "company": "Formal",
-      "amount": "$35.0M",
+      "company": "Trame Labs",
+      "amount": "$4.0M",
+      "stage": "Pre-Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Trame Labs Raises $4M Pre-Seed. Trame Labs raises $4M in a pre-seed round led by SISTAFUND to expand its AI-powered financial infrastructure platform and grow its engineering team.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/trame-labs-raises-4m-pre-seed/",
+      "priority": 10
+    },
+    "remind_at": "2026-12-09T11:45:08.672094-08:00"
+  },
+  {
+    "item": {
+      "company": "Reflection Robotics",
+      "amount": "$12.0M",
+      "stage": "Seed",
+      "investors": "Cota Capital and Fusion Fund",
+      "location": "Seattle",
+      "blurb": "Reflection Robotics launches with new model to revolutionize electronics manufacturing. Seattle-based robotics startup Reflection Robotics Inc. launched today, unveiling a precision manufacturing robot foundation model that can learn new workflows in a day rather than months. The company also announced it closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, to fuel development. The model is named Reflection Robotics [&#8230;]\nThe post Reflection Robotics launches with",
+      "founders": [],
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-09T11:45:14.305373-08:00"
+  },
+  {
+    "item": {
+      "company": "Suridata",
+      "amount": null,
+      "stage": "Seed",
+      "investors": "Triaxis Capital, Crescera Capital",
+      "location": null,
+      "blurb": "Suridata Raises $525K Seed. Suridata raises $525K in a seed round co-led by Triaxis Capital and Crescera Capital to expand its healthtech data analytics platform.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/suridata-raises-525k-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-09T11:45:17.370514-08:00"
+  },
+  {
+    "item": {
+      "company": "Burger Index",
+      "amount": "$4.0M",
+      "stage": "Seed",
+      "investors": "Vision Ventures",
+      "location": null,
+      "blurb": "Burger Index Raises $4M Seed. Burger Index raises $4M seed round led by Vision Ventures to expand its AI data infrastructure platform across global food and grocery markets.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/burger-index-raises-4m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-09T11:45:23.522399-08:00"
+  },
+  {
+    "item": {
+      "company": "Apptor AI",
+      "amount": "$7.0M",
+      "stage": "Seed",
+      "investors": "PICO Venture Partners",
+      "location": null,
+      "blurb": "Apptor AI Raises $7M Seed. Apptor AI raises $7M in a seed round led by PICO Venture Partners to expand its autonomous customer growth engine for consumer brands.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/apptor-ai-raises-7m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-09T11:45:30.196861-08:00"
+  },
+  {
+    "item": {
+      "company": "Agrails",
+      "amount": "$3.2M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Agrails Raises $3.2M Seed. Agrails raises $3.2M in seed funding to expand its AI-powered embedded insurance infrastructure for emerging markets across Africa.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/agrails-raises-3-2m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-09T11:45:33.164113-08:00"
+  },
+  {
+    "item": {
+      "company": "OORI",
+      "amount": null,
+      "stage": "Seed",
+      "investors": "Bunat Ventures",
+      "location": null,
+      "blurb": "OORI Raises Seven-figure Seed. OORI raises a seven-figure seed round co-led by Bunat Ventures and Ibtikar Holding to expand its Shariah-compliant private market investment platform.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/oori-raises-seven-figure-seed-round-to-expand-shariah-compliant-investments-in-saudi-arabia/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-09T11:45:36.056001-08:00"
+  },
+  {
+    "item": {
+      "company": "Dotfile",
+      "amount": "$12.0M",
+      "stage": "Series A",
+      "investors": "Proofpoint Capital, Companyon Ventures",
+      "location": null,
+      "blurb": "Dotfile Raises $12M Series A. Dotfile raises $12M Series A led by Proofpoint Capital and Companyon Ventures to scale its AI-driven compliance automation platform internationally.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/dotfile-raises-12m-series-a/",
+      "priority": 8
+    },
+    "remind_at": "2026-12-09T11:45:39.043493-08:00"
+  },
+  {
+    "item": {
+      "company": "Zo Computer",
+      "amount": "$20.0M",
       "stage": "Series A",
       "investors": null,
       "location": null,
-      "blurb": "Formal raises $35M Series A led by a16z to curb AI agent overreach - BigGo Finance. Formal raises $35M Series A led by a16z to curb AI agent overreach&nbsp;&nbsp;BigGo Finance",
+      "blurb": "Zo Computer Raises $20M Series A. Zo Computer raises $20M Series A led by Decibel to launch Zo Cloud, a programmable platform for AI agents and human collaboration.",
       "founders": [],
-      "source": "a16z (news)",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZOFZxbUg4WnkyMG0zdmJrMlFZai1zVmMxVGdYajVNQ3FNWXhJQ1NvVHA0cUhCR19WWFNLT25yYWJySXM5cWlmY1ctWExXSDdaMWE5UFZSUXlONGFyTWxZTTVmaHpEelRYeUtwcEhPUERZajFnMmc?oc=5",
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/zo-computer-raises-20m-series-a/",
       "priority": 8
     },
-    "remind_at": "2026-12-08T21:48:05.249148-08:00"
+    "remind_at": "2026-12-09T11:45:45.946270-08:00"
   },
   {
     "item": {
-      "company": "Mecka",
-      "amount": "$126.0M",
+      "company": "Donna",
+      "amount": "$12.0M",
+      "stage": "Series A",
+      "investors": null,
+      "location": null,
+      "blurb": "Donna Raises $12M Series A. Donna raises $12M in a Series A round led by Newion to scale its AI-powered voice assistant platform for global field sales teams.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/donna-raises-12m-series-a/",
+      "priority": 8
+    },
+    "remind_at": "2026-12-09T11:45:48.875215-08:00"
+  },
+  {
+    "item": {
+      "company": "Opmed",
+      "amount": "$30.0M",
+      "stage": "Series B",
+      "investors": "Viola Growth",
+      "location": null,
+      "blurb": "Opmed Raises $30M Series B. Opmed raises $30 million in Series B funding led by Viola Growth to expand its AI-driven hospital scheduling and operations software across new care settings.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/opmed-raises-30m-series-b/",
+      "priority": 7
+    },
+    "remind_at": "2026-12-09T11:45:51.792166-08:00"
+  },
+  {
+    "item": {
+      "company": "Exa",
+      "amount": "$500.0M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round. Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "blurb": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months. After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world\u2019s information\" much like Google's mission in its early days.",
       "founders": [],
       "source": "TechCrunch Startups",
-      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
       "priority": 3
     },
-    "remind_at": "2026-12-08T21:48:08.010269-08:00"
+    "remind_at": "2026-12-09T11:45:54.688356-08:00"
   },
   {
     "item": {
-      "company": "Samsung",
-      "amount": "$14.5B",
+      "company": "AgentPhone",
+      "amount": "$4.5M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition. Samsung Electronics Co. Ltd. revealed today it has agreed a deal to buy a company called Modexus Solutions Inc. for a massive $14.5 billion, the largest acquisition in its history. Samsung has already emerged as one of the biggest beneficiaries of the artificial intelligence infrastructure boom thanks to its role as one of the world\u2019s [&#8230;]\nThe post Samsung to buy cooling tech firm Modexus Solution",
+      "blurb": "AgentPhone raises $4.5M to give AI agents their own phone numbers. The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
       "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+      "source": "TechCrunch Startups",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
       "priority": 3
     },
-    "remind_at": "2026-12-08T21:48:10.742694-08:00"
+    "remind_at": "2026-12-09T11:45:57.534160-08:00"
   },
   {
     "item": {
-      "company": "Genesys",
-      "amount": "$3.0B",
+      "company": "World Mechanics",
+      "amount": "$30.0M",
       "stage": null,
-      "investors": "Stop Growth",
+      "investors": null,
       "location": null,
-      "blurb": "Genesys Hits $3B in Cloud ARR, and $500M+ in AI ARR Still Didn\u2019t Stop Growth Slowing From 35% to 25%. Genesys has sold contact center software for decades, is backed by private equity, and started with a mostly on-prem customer base. It has now moved enough of that base to the cloud to reach $3 billion in cloud ARR, and more than $500 million of that is AI. 1. $3 Billion in Cloud ARR, Still... Continue Reading",
+      "blurb": "World Mechanics debuts with $30M to open the black box of physical AI. Physical artificial intelligence interpretability startup World Mechanics PBC formally launched today with $30 million in new funding to help make AI that operates in the physical world understandable and safer to deploy. Founded this year, World Mechanics is a frontier AI research lab and public benefit corporation that develops interpretability for world models and physical [&#8230;]\nThe post World Mechanics debuts with $30",
       "founders": [],
-      "source": "SaaStr",
-      "url": "https://www.saastr.com/genesys-hits-3b-in-cloud-arr-and-500m-in-ai-arr-still-didnt-stop-growth-slowing-from-35-to-25/",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
       "priority": 3
     },
-    "remind_at": "2026-12-08T21:48:13.498057-08:00"
+    "remind_at": "2026-12-09T11:46:03.083047-08:00"
+  },
+  {
+    "item": {
+      "company": "CareVision",
+      "amount": null,
+      "stage": null,
+      "investors": "GrowthX Capital",
+      "location": null,
+      "blurb": "CareVision Raises $500,000 in Funding. CareVision raises $500,000 in a funding round from GrowthX Capital to expand its AI-powered preventive health-screening platform.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/carevision-raises-500000-other/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-09T11:46:06.016858-08:00"
+  },
+  {
+    "item": {
+      "company": "Hercules",
+      "amount": "$41.0M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Fig founder\u2019s startup Hercules raises $41M to bring vibe coding to business software - Crypto Briefing. Fig founder\u2019s startup Hercules raises $41M to bring vibe coding to business software&nbsp;&nbsp;Crypto Briefing",
+      "founders": [],
+      "source": "a16z (news)",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sOWYyR0RTQ2xwVUh6QUhsa2V6MVExZkQ4Y3RoOEhxakNSVTlnY1EzT2ZUanh2YUVlQ3ZKbFk1OTBoRXpGOGtWajdqTmphWGNjWGVmbEpteWZyRHM0V3JQX09qV2pKSVRObzJmWDJpQ09xbF81N01N?oc=5",
+      "priority": 3
+    },
+    "remind_at": "2026-12-09T11:46:10.040105-08:00"
   }
 ]

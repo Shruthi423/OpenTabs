@@ -1,5 +1,56 @@
 [
   {
+    "id": "07e9635a501d2a0f20954b45ee21167d",
+    "title": "Product Designer",
+    "company": "Cuspai",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/cuspai/32b2e50a-9d16-44d0-a9bb-23cc60d3126c",
+    "source": "Startups.Gallery",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-09T11:14:45.783296-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
+    "id": "b1e10154170fb9a9c22d5d74dc909570",
+    "title": "Product Designer",
+    "company": "Reacher",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1733526-remote-north-america-product-designer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "11h",
+    "priority": 5,
+    "first_seen": "2026-12-09T11:14:44.209210-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
+    "id": "da79dc62b2b0a9fa1cdad77acdfa55f8",
+    "title": "User Experience Designer",
+    "company": "ResMed",
+    "location": "San Diego, CA",
+    "salary": "$117,000 - $184,000",
+    "url": "https://uiuxjobsboard.com/job/1735426-user-experience-designer-san-diego-ca-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "10h",
+    "priority": 4,
+    "first_seen": "2026-12-09T11:14:42.730714-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
     "id": "995dc02a56bf3fc781a3912368b63e8b",
     "title": "Founding Designer",
     "company": "Formal",
@@ -361,7 +412,8 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-08T21:16:29.135117-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "yes"
   },
   {
     "id": "20a2c4263d334b3ee88e270f1aef4f1e",
@@ -377,7 +429,8 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T21:16:27.386367-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "yes"
   },
   {
     "id": "0f51e6e4dca4647c10d47ceba7396c77",
@@ -393,7 +446,8 @@
     "posted_at": "Recently",
     "priority": 1,
     "first_seen": "2026-12-08T21:16:25.531450-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "yes"
   },
   {
     "id": "a4907b9947d8d8fdcf4ad75ac71e721d",
@@ -409,7 +463,8 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T21:16:23.629305-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "yes"
   },
   {
     "id": "68823971b93f1dc847b9a6f2fc455f9a",
@@ -441,7 +496,8 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T21:16:20.049111-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "yes"
   },
   {
     "id": "3140e0ecc12cd8beaee3b9c6def0b116",
@@ -473,7 +529,8 @@
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-12-08T21:16:16.667104-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "yes"
   },
   {
     "id": "413befcd2ee5fcc9bd48a65a12be9883",
@@ -5096,23 +5153,6 @@
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-11-09T02:01:05.157543-08:00",
-    "status": "active",
-    "jd": "yes"
-  },
-  {
-    "id": "391ddc853ff79cf1b12793f10768d05b",
-    "title": "Founding Product Designer",
-    "company": "Blue (S25)",
-    "location": "Santa Clara, CA, US",
-    "salary": "$160K - $300K",
-    "url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D120009&defaults%5BsignUpActive%5D=true&defaults%5Bwaas_company%5D=30813",
-    "source": "Y Combinator",
-    "is_new_grad": false,
-    "is_big_tech": false,
-    "founders": [],
-    "posted_at": "Recently",
-    "priority": 2,
-    "first_seen": "2026-11-08T10:37:35.998992-08:00",
     "status": "active",
     "jd": "yes"
   }

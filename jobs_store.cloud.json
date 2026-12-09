@@ -605,8 +605,8 @@
     "first_seen": "2026-09-23T14:12:55.292881-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
+    "dead_strikes": 1
   },
   "f23c0f146e9a6a760c9962de997a1030": {
     "id": "f23c0f146e9a6a760c9962de997a1030",
@@ -626,7 +626,7 @@
     "first_seen": "2026-09-24T05:17:47.523859-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "f5f98924cb7078753d950752c87e99ca": {
@@ -647,7 +647,7 @@
     "first_seen": "2026-09-24T05:17:49.118580-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "7ce140ec6cabdc63071c796a21e66b3c": {
@@ -668,7 +668,7 @@
     "first_seen": "2026-09-24T05:17:50.924487-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "e41fa9324692211a4202d7e0ee27fd3b": {
@@ -1905,7 +1905,7 @@
     "first_seen": "2026-09-30T06:41:15.307856-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "e2c0d715f3b14444a1de7ed0aa4bd064": {
@@ -1926,7 +1926,7 @@
     "first_seen": "2026-09-30T06:41:17.096576-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "3d3582687f9e0a47964cbdaa80fc9466": {
@@ -3249,7 +3249,7 @@
     "first_seen": "2026-10-07T06:42:00.388788-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T03:13:18.975640-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "47bc454b57baf3d03d66f53721d1ecfc": {
@@ -3270,7 +3270,7 @@
     "first_seen": "2026-10-07T06:42:02.153454-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "c49ac8b4f3c90ceb14322ce8e444d0ce": {
@@ -3291,7 +3291,7 @@
     "first_seen": "2026-10-07T06:42:03.930900-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "b1e27b64c972c940e80456788a9d1205": {
@@ -3312,7 +3312,7 @@
     "first_seen": "2026-10-07T06:42:05.718774-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "c1727041f5dc8cd3140b063705223cc2": {
@@ -4152,7 +4152,7 @@
     "first_seen": "2026-10-12T15:57:41.659800-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T03:13:18.975640-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "77cd76b4a25063f451c2df66e7c49008": {
@@ -4173,7 +4173,7 @@
     "first_seen": "2026-10-12T15:57:43.344615-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T03:13:18.975640-08:00"
+    "checked_at": "2026-12-09T11:13:52.797652-08:00"
   },
   "fcebd780bb1f2a28f51925c67a342779": {
     "id": "fcebd780bb1f2a28f51925c67a342779",
@@ -4193,7 +4193,7 @@
     "first_seen": "2026-10-12T15:57:45.091385-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T03:13:18.975640-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "d018b09186e65e6a796cecf2d1f5442d": {
@@ -5201,7 +5201,7 @@
     "first_seen": "2026-10-19T13:50:51.412792-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T03:13:18.975640-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "178e2e7b54fda7a3018df46e17821938": {
@@ -5327,7 +5327,7 @@
     "first_seen": "2026-10-21T08:14:00.441757-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "fe009e78c6e6370a120f38f946c11487": {
@@ -5727,7 +5727,7 @@
     "first_seen": "2026-10-24T18:42:34.257872-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00"
+    "checked_at": "2026-12-09T11:13:52.797652-08:00"
   },
   "e243719a09d34066462299cb6809a246": {
     "id": "e243719a09d34066462299cb6809a246",
@@ -9874,7 +9874,7 @@
     "first_seen": "2026-11-11T03:42:06.199438-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "144073526f400ef843a667c09a14509a": {
@@ -9896,7 +9896,7 @@
     "first_seen": "2026-11-11T03:42:54.769130-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "bb5991c0a5d10456bf8b1e8b4ade220c": {
@@ -11755,7 +11755,7 @@
     "first_seen": "2026-11-17T02:56:32.671813-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T03:13:18.975640-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "c7118f62e131ea0ae5b24671381558f3": {
@@ -11776,7 +11776,7 @@
     "first_seen": "2026-11-17T02:56:34.325678-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T03:13:18.975640-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "7d26079047d21e58dc1cb8e2fbeb95f1": {
@@ -11797,7 +11797,7 @@
     "first_seen": "2026-11-17T02:56:36.107180-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T03:13:18.975640-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "8bb54fe34b10c40945fedaa5b3f5e25c": {
@@ -11818,7 +11818,7 @@
     "first_seen": "2026-11-17T02:56:37.862642-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T03:13:18.975640-08:00",
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
     "dead_strikes": 0
   },
   "56dc03b0085fd0c59e5b0ce7a1416bf5": {
@@ -14365,7 +14365,9 @@
     "priority": 3,
     "first_seen": "2026-12-06T10:49:46.666772-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
+    "dead_strikes": 0
   },
   "90683c6401188f5bf948ba80ab5ab895": {
     "id": "90683c6401188f5bf948ba80ab5ab895",
@@ -14384,7 +14386,9 @@
     "priority": 1,
     "first_seen": "2026-12-06T10:49:48.346820-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
+    "dead_strikes": 0
   },
   "58fcd9b1908584e15cfb7c89df36db79": {
     "id": "58fcd9b1908584e15cfb7c89df36db79",
@@ -14403,7 +14407,9 @@
     "priority": 5,
     "first_seen": "2026-12-06T10:49:50.040458-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-09T11:13:52.797652-08:00",
+    "dead_strikes": 0
   },
   "be98b2e8b8e0c9ba90f5e38aff8dce0a": {
     "id": "be98b2e8b8e0c9ba90f5e38aff8dce0a",
@@ -14873,7 +14879,7 @@
     "is_big_tech": true,
     "visa": null,
     "founders": [],
-    "description": "",
+    "description": "Are you passionate about crafting intuitive, impactful experiences that millions of people interact with every day? As a Product Designer at Amazon, you will tackle complex design challenges across end-to-end product flows, translating ambiguous problems into clear, thoughtful solutions. You will work at the intersection of user experience, visual design, and emerging technology \u2014 shaping how customers engage with our products across multiple modalities and platforms.\n\nAmazon North America Stores Design team is dedicated to being the beacon of design excellence within the highly visual, emotive, and impassioned space where shopping and cutting-edge technology meet. We need your experience, optimism, and energy to build simple, fluid, and beautiful experiences that accommodate Amazon\u2019s growing and diverse product selection (e.g. home and lifestyle, electronics, household essentials, beauty, fashion, pets, and more), and give customers everything they need to make confident buying decisions while delighting them along the way. We are constantly spotting opportunities to set new standards and challenge the status quo, which is why we need designers who are ready to make a serious impact on our industry and the world.\n\nA Product Designer role on our team offers the opportunity to lead the design of innovative retail and platform shopping experiences across multiple big, exciting and diverse programs worldwide. In this role, you will partner closely with product management, engineering, and research teams to frame problems, explore concepts, and deliver polished designs that drive meaningful customer outcomes. You will bring a strong craft sensibility, a curiosity for how AI can enhance user experiences, and a collaborative mindset that helps your team move faster and build better. If you are a self-starter who thrives on turning complexity into clarity, we would love to hear from you.\n\nKey job responsibilities\n- Design end-to-end user experiences across multiple states, edge cases, and modalities, translating customer needs and technical constraints into simple, accessible solutions.\n- Collaborate with product management, engineering, and research partners to frame problems, align on design direction, and deliver high-quality experiences from concept through launch.\n- Build and improve reusable design patterns, components, and documented approaches that raise the quality bar and accelerate your team's output.\n- Integrate generative AI capabilities into user-facing workflows, evaluating AI outputs against customer needs and ensuring human judgment is maintained at critical decision points.\n- Synthesize qualitative and quantitative insights from user research and product data to inform experience decisions and shape product roadmaps through design perspective.\n\nA day in the life\nYou will start your morning reviewing recent user research findings and iterating on interaction flows in your design tools. By midday, you are facilitating a design review with your engineering and product partners, walking through trade-offs and gathering feedback that sharpens the solution. In the afternoon, you might prototype a new AI-powered feature, test component accessibility, or document a reusable pattern for the broader design team. Throughout it all, you stay connected to what ships, refining the experience even after launch based on real customer signals.\n\nAbout the team\nOur team is a collaborative group of designers, researchers, and technologists who are passionate about creating products that genuinely improve the customer experience at Amazon scale. We value inclusive perspectives, knowledge sharing, and mentorship, and we believe great design comes from working across disciplines with openness and curiosity.\n\nWe are focused on building intelligent, human-centered experiences that leverage new technologies responsibly. We love a complex problem and moving fast in a growing and changing environment. We appreciate action and learning from mis",
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-12-08T21:16:16.667104-08:00",
@@ -14897,7 +14903,8 @@
     "priority": 2,
     "first_seen": "2026-12-08T21:16:18.311187-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "jd_failed": 1
   },
   "36979b536e712513078baf46061faa00": {
     "id": "36979b536e712513078baf46061faa00",
@@ -14911,7 +14918,7 @@
     "is_big_tech": false,
     "visa": null,
     "founders": [],
-    "description": "",
+    "description": "<p>Looking for a UX Researcher local to Chicago, IL or Peoria, IL or Cary, NC. This will be a long term contract and will need to be local to the locations listed in order to go onsite as needed. Please apply with your most up to date resume and portfolio if interested! <p><strong>Description</strong><p>1. Translate research and test findings into actionable, prioritized recommendations for UI designs.<p>2. Ability to clarify user, customer, and business needs and translate into concepts for compelling interactions and user experience<p>3. Understanding of research methodologies and experience facilitating research <p>4. Experience integrating user research into product designs and design practices<p>5. Communicate with design on prototype requirements to test and iterate<p>6. Document key goals, themes, elements, and behaviors that must be implemented by downstream UI teams<p>7. Create shareable UX artifacts based on the teams research and activities (such as journey maps, storyboards, and user flows, etc)<p>8. Document the overall UX strategy (UI, physical attributes, guiding principles, and more) that will be leveraged across all downstream partners<p>9. Prioritize research needs/backlog based on product roadmap<p><strong>Additional Skills & Qualifications</strong><p>i. Empathy<p>1. Were looking for methods of their organization and synthesis of both stakeholder and user sentiment. How much do they capture from opportunities to empathize, how is it used, do they listen with openness to learn?<p>ii. Adaptive Thinking<p>1. Were looking for ability to quickly pivot with changing requirements and understandings of the product. Are challenges seen as learning opportunities? Do they work with others with an openness to change, but also able to confidently make decisions of their own?<p><strong>Job Type & Location</strong><p>This is a Contract position based out of Chicago, IL.</p><strong>Pay and Benefits</strong><p>The pay range for this position is $65.00 - $65.00/hr. <p> Individual compensation offered for this position within this range will depend on many factors, including qualifications, skills, relevant experience, job knowledge, geographic location, internal equity, and other pertinent job-related factors.<p>Eligibility requirements apply to some benefits and may depend on your job\nclassification and length of employment. Benefits are subject to change and may be\nsubject to specific elections, plan, or program terms. If eligible, the benefits\navailable for this temporary role may include the following:\n\nMedical, dental & vision\nCritical Illness, Accident, and Hospital\n401(k) Retirement Plan Pre-tax and Roth post-tax contributions available\nLife Insurance (Voluntary Life & AD&D for the employee and dependents)\nShort and long-term disability\nHealth Spending Account (HSA)\nTransportation benefits\nEmployee Assistance Program\nTime Off/Leave (PTO, Vacation or Sick Leave)</p><strong>Job Type & Location</strong><p>This is a Contract position based out of Chicago, IL.</p><strong>Application Deadline</strong><p>This position is anticipated to close on Dec 4, 2026.</p><strong>Workplace Type</strong><p>This is a hybrid position in Chicago,IL.<p> </p>\n<p> </p>\n<font size=\"6\"></font><h4>About TEKsystems</h4>\n\n<p>We're partners in transformation. We help clients activate ideas and solutions to take advantage of a new world of opportunity. We are a team of 80,000 strong, working with over 6,000 clients, including 80% of the Fortune 500, across North America, Europe and Asia. As an industry leader in Full-Stack Technology Services, Talent Services, and real-world application, we work with progressive leaders to drive change. That's the power of true partnership. TEKsystems is an Allegis Group company. </p>\n\n<p>The company is an equal opportunity employer and will consider all applications without regards to race, sex, age, color, religion, national origin, veteran status, disability, sexual orientation, gender identity, genetic information",
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T21:16:20.049111-08:00",
@@ -14935,7 +14942,8 @@
     "priority": 5,
     "first_seen": "2026-12-08T21:16:21.780078-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "jd_failed": 1
   },
   "a4907b9947d8d8fdcf4ad75ac71e721d": {
     "id": "a4907b9947d8d8fdcf4ad75ac71e721d",
@@ -14949,7 +14957,7 @@
     "is_big_tech": false,
     "visa": null,
     "founders": [],
-    "description": "",
+    "description": "Charles River Analytics has an exciting opportunity for a passionate senior level researcher with experience in Human-Systems Integration, Human Factors, or Human-Computer Interaction to develop new tools and interfaces that help users partner with technology in challenging work environments.\nIn this role, you will lead and grow teams of researchers, designers, and engineers to understand work domains and user-support requirements, develop new human-AI interaction concepts, and demonstrate and evaluate interactive prototypes. You will define, propose, and direct technical work, building and maintaining strong relationships with customers, sponsors, and partners. You will also provide Human Systems subject matter expertise and will collaborate with staff across disciplines to conceive and pursue research opportunities in new and exciting technical areas and domains.\nDevelop and execute a research agenda in areas of Human-Systems Integration and Human-Autonomy Teaming\nStudy, model, and understand diverse customer needs in complex systems\nDevelop work-support solutions that build on principles of human perception, cognition, and decision making\nCoordinate and oversee the work of other researchers, designers, and software engineers to implement and evaluate solution concepts as part of a user-centered design process\nBuild and maintain relationships with customers and collaborators\nLead and contribute to proposals, technical reports, and research publications\nCommand and Control, Mission Planning, Supervisory Control, Predictive Health and Maintenance, Cyber Operations, Intelligence Operations\nMaster\u2019s degree in Human Factors, Cognitive Systems Engineering, Interaction Design, or Cognitive Science (or a related field)\nHands-on experience analyzing work environments and conceiving, demonstrating, and evaluating user interface\nStrong written and verbal skills and prior experience in proposal writing, customer interaction, and presentation at technical conferences; experience working in a research lab or with DoD pursuits preferred\nAbility to be onsite at least 3 days per week (60% onsite / 40% remote) in Cambridge, MA\nPay Range: At GRVTY, we understand that compensation is influenced by many factors\u2014such as geographic location, federal contract labor categories, wage rates, prior experience, skillsets, education, and certifications.\nWe\u2019re proud to offer a work environment that empowers our team to achieve a strong work-life balance. GRVTY provides competitive pay, comprehensive benefits, and meaningful opportunities for professional growth.\nOur benefits package is designed to support the well-being of our employees and their families, and includes coverage in areas such as healthcare, financial wellness, retirement planning, family assistance, continued education, and paid time off.\nThe toughest national security challenges demand vision and ingenuity, not just resources. We deliver mission and technical expertise to outpace our adversaries. We\u2019re purpose-built to tackle the most entrenched, systemic national security issues around the world.\nWe partner with our customers to help them overcome challenges in every corner of technology and defense\u2014including the ones still being explored. Our growing capabilities create complementary advantages, giving on-the-ground operations the edge they need to succeed. We muster everything we have to answer every challenge presented, every day of our lives.\nAt GRVTY, we believe that when our employees thrive, our company thrives. That\u2019s why we offer a comprehensive and competitive benefits package designed to support your well-being, growth, and work-life balance.\n\u2022 \u00a0 \u00a0Robust health plan including medical, dental, and vision\n\u2022 \u00a0 \u00a0Health Savings Account with company contribution\n\u2022 \u00a0 \u00a0Annual Paid Time Off and Paid Holidays\n\u2022 \u00a0 \u00a0Paid Parental Leave\n\u2022 \u00a0 \u00a0401k with generous company match\n\u2022 \u00a0 \u00a0Training and Development Opportunities\n\u2022 \u00a0 \u00a0Award Programs\n\u2022 \u00a0 \u00a0Variety of Company Sponsored Events\nGRVTY, is an",
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T21:16:23.629305-08:00",
@@ -14968,7 +14976,7 @@
     "is_big_tech": false,
     "visa": null,
     "founders": [],
-    "description": "",
+    "description": "About Middesk:\nMiddesk is building the data and intelligence infrastructure that helps businesses work together with confidence. We started by creating a comprehensive platform for understanding businesses, bringing together authoritative and proprietary data to help customers verify business identities, onboard customers faster, and manage risk throughout the customer lifecycle.\nToday, Middesk is used by more than 700 banks and fintechs, and in 2025 we verified more than 7 million companies. We've also expanded beyond business verification to help companies form, register, manage, and maintain their businesses, supporting more than 50,000 companies in setting up over 100,000 accounts required to hire employees, run payroll, and stay compliant.\nMiddesk came out of Y Combinator, and is backed by Sequoia Capital, Accel, Insight Partners, and Canapi. We're proud to be named on the Forbes Fintech 50 and Best Startup Employers lists.\n\nThe Role\nCompanies in regulated, compliance-heavy industries rely on Middesk to know which businesses to trust. You'll design the experiences that help them get it right, focusing on our emerging business identity intelligence products. This work sits at the edge of what data science models and LLMs can do, so knowing when AI adds real value matters as much as knowing how to design for it.\n\nWhat You\u2019ll Do\nPartner with product and engineering from problem framing through launch, owning the design\n\nTest rough concepts early with your team and customers, then iterate\n\nMake pragmatic tradeoffs and ship the simplest solution that works, then improve it\n\nTurn dense, complex information into clear experiences customers can act on\n\nExplore where models and LLMs genuinely help users, and where they don't\n\nDesign around how our platform, data, and APIs actually work\n\nBuild and ship parts of the front end directly, using our internal LLM-powered tooling\n\nWhat We\u2019re Looking For\n8+ years designing B2B software, including time at a fast-growing startup\n\nA sharp sense of what matters to users, and what can wait\n\nExperience with AI- or model-based products, or a strong point of view on them\n\nA self-starter comfortable with imperfect information and finding your own way to unblock work\n\nA habit of seeking out customers yourself to clarify problems and validate ideas\n\nA portfolio that shows a high bar for craft and how you simplify complex problems\n\nClear communication, especially explaining the \"why\" behind your work\n\nComfort designing, prototyping, and shipping front-end work with tools like Claude Code or Codex, using Figma when it fits\n\nNice to Haves\nProduct management or product engineering experience\n\nExperience in fintech, compliance, risk, or identity verification\n\nLocation\nWe follow a hybrid work model, and for this role, there is an expectation of 2 days per week in our SF office. Candidates should be based within a commutable distance, as we believe in the value of in-person collaboration and building strong team connections while also supporting flexibility where possible.",
     "posted_at": "Recently",
     "priority": 1,
     "first_seen": "2026-12-08T21:16:25.531450-08:00",
@@ -14987,7 +14995,7 @@
     "is_big_tech": false,
     "visa": null,
     "founders": [],
-    "description": "",
+    "description": "Chicago, Illinois, United States; Minneapolis, Minnesota, United States\nDLR Group is an integrated design firm with a promise to elevate the human experience through design. This fuels the work we do around the world and inspires our mission to improve the lives of our clients, our communities, and our planet. If this sparks your interest, you\u2019re in the right place.\nPosition Summary\nJoin DLR Group\u2019s Hospitality Branding team as a Hospitality Branding Designer, helping shape distinctive hospitality brands through thoughtful design, visual storytelling, and meaningful guest experiences.\nWe are seeking a creative, curious, and detail-oriented designer who understands that great hospitality branding extends beyond a logo. It is expressed through every interaction, from the first impression to the smallest detail within a space.\u00a0Working closely with the Hospitality Branding Design Leader, Brand Strategists, and integrated Architecture and Interiors teams, this position contributes to the development of compelling brand identities and their translation across the physical environment. The ideal candidate brings strong conceptual thinking, exceptional graphic design skills, and a passion for creating brands that feel authentic, memorable, and inherently connected to the spaces they inhabit.\n\u2022 Develop and execute distinctive visual brand identities, including logos, wordmarks, typography, color palettes, graphic languages, and comprehensive identity systems.\n\u2022 Collaborate with Hospitality Branding leadership and integrated design teams to translate brand strategy, positioning, and storytelling into compelling visual concepts and design applications.\n\u2022 Participate in project discovery and research, exploring local culture, history,\u00a0competitive landscapes, guest demographics, and relevant design influences to inform creative direction.\n\u2022 Contribute actively to brainstorming, conceptual development, and creative reviews,\u00a0bringing original ideas, curiosity, and a strong visual point of view.\n\u2022 Design and develop brand applications across hospitality touchpoints, including print and digital collateral, menus, guest amenities, packaging, environmental graphics, signage concepts, and other guest-facing experiences.\n\u2022 Work collaboratively with Hospitality Architecture and Interiors teams to ensure brand\u00a0expression is thoughtfully integrated into the built environment, materials, and overall guest experience.\n\u2022 Develop visual presentations, moodboards, design studies, and client-ready materials that communicate creative concepts with clarity and confidence.\n\u2022 Present design work internally and participate in client presentations, incorporating feedback while maintaining the integrity and consistency of the creative direction.\n\u2022 Develop comprehensive brand guidelines, brand books, and identity standards documenting visual systems and their applications.\n\u2022 Create production-ready artwork, editable templates, and brand collateral toolkits that support consistent brand implementation and ongoing client use.\n\u2022 Coordinate with internal teams, consultants, fabricators, and vendors as needed to\u00a0support accurate execution of branded elements.\n\u2022 Manage assigned design responsibilities across multiple projects while maintaining high standards of creativity, organization, accuracy, and attention to detail.\nRequired Qualifications:\n\u2022 5\u201310 years of professional experience in graphic design, brand identity, or visual communications.\n\u2022 Bachelor\u2019s degree in Graphic Design, Visual Communications, or a related design\u00a0discipline.\n\u2022 Strong portfolio demonstrating original brand identity development, conceptual thinking, typography, and sophisticated visual design.\n\u2022 Advanced proficiency in Adobe Creative Cloud, particularly Illustrator, InDesign,Photoshop, and Acrobat.\n\u2022 Demonstrated experience developing cohesive visual identity systems and applying\u00a0brand standards across multiple platforms and touchpoints.\n\u2022 Strong understanding of typography, composition, color",
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T21:16:27.386367-08:00",
@@ -15006,7 +15014,7 @@
     "is_big_tech": false,
     "visa": null,
     "founders": [],
-    "description": "",
+    "description": "Advanced Systems Group, LLC enables creativity through better technology and operations for media creatives and content owners. From acquisition to delivery, on-premises or in the cloud, ASG ensures our clients\u2019 success through tailored solutions. One of North America\u2019s largest Media and Entertainment Technology and Operations suppliers, we provide engineering services, physical and cloud integration, training, support, and managed services. ASG delivers customized operations and services for all phases of media production, including creative and engineering. Founded in 1997, and providing nationwide services, ASG has teams based in North America, South America, and Europe.\nJob Summary\nThe Visual Designer is a mid-to-senior-level creative professional responsible for developing and executing compelling visual experiences across a diverse portfolio of product teams and brand ecosystems. This role combines exceptional design craft with the ability to translate creative direction into impactful static and motion-based assets across digital, marketing, social, and video platforms.\nWorking with a high degree of autonomy, the Visual Designer will manage multiple creative workstreams, partner closely with video production and editing teams, and collaborate with product, marketing, and cross-functional stakeholders to deliver thoughtful, high-quality creative solutions. The ideal candidate brings a strong foundation in visual design, motion graphics, and brand development, with the ability to evolve existing identities, establish cohesive visual systems, and bring creative concepts to life from initial exploration through final delivery.\nThis individual is both a hands-on designer and a trusted creative partner, bringing sound judgment, proactive communication, and the ability to advance a creative vision while balancing competing priorities and business objectives.\nThis is a Full-Time, fully remote position requiring 40 hours per week, Monday through Friday, with an effective date of mid-January 2027.\nWhat you\u2019ll do:\nVideo Production Partnership & Motion Design\nVideo Creative Partnership: Serve as a primary design partner to video production and editing teams, developing and delivering visual assets that support the full video production lifecycle and enhance the overall storytelling experience.\n\nVideo Graphics & Visual Packages: Create cohesive visual packages for video content, including title treatments, lower thirds, transitions, end cards, B-roll graphics, product/UI animations, and other supporting elements.\n\nMotion Design & Animation: Conceptualize and execute polished 2D motion graphics, animated typography, logo animations, kinetic text, transitions, and short-form motion pieces for video, social, and digital campaigns.\n\nMotion System Development: Develop reusable motion templates, graphic systems, and visual toolkits that establish consistency across video series, campaigns, and product communications.\n\nBrand Development\nBrand Identity Evolution: Extend and evolve existing brand identities through the development of new visual assets, graphic languages, and supporting design systems while maintaining alignment with established brand principles and guidelines.\n\nMulti-Brand Design Execution: Interpret and apply distinct brand guidelines across multiple product teams, adapting seamlessly to different audiences, visual styles, and creative objectives.\n\nCross-Platform Asset Development: Design and deliver a broad range of creative assets across digital and marketing touchpoints, including campaign graphics, event collateral, web assets, YouTube thumbnails, social content, and product communications.\n\nPresentation & Editorial Design: Develop visually compelling presentation decks, executive materials, and editorial layouts that use strong typography, composition, hierarchy, and visual storytelling to communicate complex ideas clearly.\n\nData Visualization & Infographics: Translate complex data, metrics, and technical concepts into",
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-08T21:16:29.135117-08:00",
@@ -15088,7 +15096,7 @@
     "first_seen": "2026-12-08T21:16:36.323121-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "239b1322aa85373addc99c2163776d8f": {
     "id": "239b1322aa85373addc99c2163776d8f",
@@ -15165,7 +15173,7 @@
     "first_seen": "2026-12-08T21:16:43.565956-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "e45b00fbae164b4c9df4a282d870083a": {
     "id": "e45b00fbae164b4c9df4a282d870083a",
@@ -15204,7 +15212,7 @@
     "first_seen": "2026-12-08T21:16:47.275848-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "e2e1b86f82f06b8e945340d647e76491": {
     "id": "e2e1b86f82f06b8e945340d647e76491",
@@ -15224,7 +15232,7 @@
     "first_seen": "2026-12-08T21:16:49.140128-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "b075ce50e882f5c8443d4973b3a3257f": {
     "id": "b075ce50e882f5c8443d4973b3a3257f",
@@ -15263,7 +15271,7 @@
     "first_seen": "2026-12-08T21:16:52.859739-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "6b574aabaccd9f3c38eb77afd59f2a00": {
     "id": "6b574aabaccd9f3c38eb77afd59f2a00",
@@ -15283,7 +15291,7 @@
     "first_seen": "2026-12-08T21:17:20.202257-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "c26cbe06b3871811fa0a0d6ebba87b2b": {
     "id": "c26cbe06b3871811fa0a0d6ebba87b2b",
@@ -15303,7 +15311,7 @@
     "first_seen": "2026-12-08T21:17:22.087850-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "fdd0cf2bf51d68e68b98a57034af523c": {
     "id": "fdd0cf2bf51d68e68b98a57034af523c",
@@ -15323,7 +15331,7 @@
     "first_seen": "2026-12-08T21:17:23.832272-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "73bdba7b61aa0db13b4a15eedd39b0ef": {
     "id": "73bdba7b61aa0db13b4a15eedd39b0ef",
@@ -15381,7 +15389,7 @@
     "first_seen": "2026-12-08T21:17:29.327386-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "62879e750a3b18a132e722e444648653": {
     "id": "62879e750a3b18a132e722e444648653",
@@ -15419,6 +15427,63 @@
     "posted_at": "Recently",
     "priority": 1,
     "first_seen": "2026-12-08T21:18:02.746968-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "da79dc62b2b0a9fa1cdad77acdfa55f8": {
+    "id": "da79dc62b2b0a9fa1cdad77acdfa55f8",
+    "title": "User Experience Designer",
+    "company": "ResMed",
+    "location": "San Diego, CA",
+    "salary": "$117,000 - $184,000",
+    "url": "https://uiuxjobsboard.com/job/1735426-user-experience-designer-san-diego-ca-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Help turn complex sleep data into experiences people can understand and act on.\n\nAt Resmed, our Consumer Digital Experience team is designing new ways for people to understand their sleep and take meaningful action to improve their health. As a Senior User Experience Designer, you'll help shape our consumer sleep monitoring experience, connecting digital and hardware experiences and making complex health information clear, useful and approachable.\nYou'll work closely with Product, Engineering, Research, Content and CX, with Product as a key thought partner. You'll lead UX work from early problem definition through delivery, helping determine how we translate sleep and health data into experiences people can trust and use.\nYou'll also work in an AI-native product development environment, using AI across exploration, synthesis, prototyping and design iteration while applying strong judgement around usability, accessibility and quality.\nThis role is based in San Diego, California, with flexibility to work across onsite and remote settings.\nApplicants must be currently authorized to work in the United States on a full-time basis. This position is ineligible for visa sponsorship at this time.\nWhat You'll Do\nLead UX from discovery through delivery, including problem framing, user flows, wireframes, prototypes, interaction specifications and design quality assurance.\nOwn and evolve consumer sleep monitoring experiences across connected monitoring devices and companion digital experiences.\nTranslate complex sleep, health and consumer data into clear, actionable experiences that help people better understand their health.\nPartner closely with Product as a thought partner, exploring problems together rather than working from predetermined requirements.\nCollaborate across digital and hardware product teams to create a connected, consistent consumer experience.\nApply interaction design and information architecture principles to simplify complex, data-rich workflows without losing important detail.\nContribute reusable patterns and experience standards that strengthen consistency across products.\nDesign with accessibility, usability and inclusivity at the forefront of the experience.\nUse AI tools throughout exploration, research synthesis, prototyping, documentation and iteration to accelerate learning and decision-making.\nEvaluate AI-generated outputs for usability, accessibility, ethics and accuracy, recognising when human review is necessary.\nBuild trust into experiences through thoughtful use of system confidence, user control, confirmation moments and escalation paths.\nWork openly through ambiguity, sharing ideas early and refining solutions alongside cross-functional partners.\n\nWhat You Bring\n4-12 years of experience in user experience, interaction, or product design for complex digital products.\nA strong portfolio showing complex digital product work, thoughtful design decisions and delivered outcomes.\nDeep capability in interaction design, information architecture, workflow design and prototyping.\nExperience designing data-rich digital products, with a portfolio demonstrating strong visual design across complex information.\nStrong collaboration and communication skills, including the confidence to explain decisions and work through trade-offs with cross-functional partners.\nThe ability to simplify complexity while retaining the information people need to make informed decisions.\nPractical knowledge of accessibility and inclusive design.\nComfort using AI tools as part of your design practice and critically assessing AI-enabled experiences.\nA portfolio link with your application so the team can review examples of your work.\n\nNice to have\nExperience designing AI-enabled or conversational experiences.\nExperience creating experiences that span digital products and hardware devices.\nExperience in consumer health or wellness, healthcare, regulated environments, enterprise software or operations-focused products.\n\nWhat Sets You Apart\nThough",
+    "posted_at": "10h",
+    "priority": 4,
+    "first_seen": "2026-12-09T11:14:42.730714-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "b1e10154170fb9a9c22d5d74dc909570": {
+    "id": "b1e10154170fb9a9c22d5d74dc909570",
+    "title": "Product Designer",
+    "company": "Reacher",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1733526-remote-north-america-product-designer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Location: Los Angeles, or Remote (US or Canada)\nEmployment Type: Full-time\nAbout Reacher\nReacher is the AI-powered social commerce platform for brands and creators. We started on TikTok Shop, where we\u2019re an official partner, and we now also build for Meta, YouTube Shopping, Amazon, and Shopify, so brands can run their creator and affiliate programs on every channel from one place. More than 2,000 brands use Reacher Pro to find creators, run outreach, and manage their programs end to end. Reacher Plus is our AI-native managed service, and the Reacher Creator app helps thousands of creators earn more, paying out over $500K to creators every month.\nWe\u2019re backed by Y Combinator and Steve Huffman (CEO of Reddit), have years of runway, and have tripled revenue in the last year. Our team of 35 works across the US, Europe, and Asia. It\u2019s a small team growing fast, so the work you do here has a real impact on brands and creators from day one.\nWe care deeply about both sides of our marketplace: the brand experience, where companies and agencies find and manage the creators who drive sales, and the consumer experience, where creators discover brands, negotiate deals, and grow their business with us. Both are high ownership surfaces, and we want someone who can help us think them through and build them.\nThe Role\nWe\u2019re hiring a product designer who can also be a builder. Someone who can sit with a customer, whether a brand or a creator, understand what they actually need, sketch the flow, and then quickly prototype it. You\u2019ll be the second person on our team who does both product and design end to end. This is not a \u201chand off a Figma file and wait\u201d role. You\u2019ll design the experience and prototype in code to move from idea to working product in days. You\u2019ll own a big share of the product across both our brand and creator experiences, and the craft and feel of it will be yours.\nWhat You\u2019ll Do\nOwn the design across our brand and creator (consumer) experiences, from first concept to shipped feature, with a high bar for visual craft and consumer grade polish.\n\nTalk to customers regularly, both brands and creators. Understand their pain points, build strong relationships, and turn what you hear into product decisions.\n\nPrototype fast in code. Build the real thing, put it in front of users, and iterate based on their feedback.\n\nOpen front end PRs (React, TypeScript, modern CSS) and work alongside engineering. You care about the pixels, the copy, and the edge cases.\n\nUse Claude Code and AI native workflows to extend what one person can build and ship.\n\nHelp shape product direction and priorities alongside the founders.\n\nWhat We\u2019re Looking For\n3-5+ years of product design experience minimum in a full-time or freelance role.\n\nA strong portfolio of shipped consumer or business products, with clear evidence of design craft. Things people actually use, where the taste and the outcome are visible. Show us what you\u2019ve built.\n\nExcellent visual and interaction design sensibility, with a consumer instinct. Our users, both brands and creators, expect a product that looks and feels great, and this is the heart of the role.\n\nYou design and code. You\u2019re comfortable in Figma and in a code editor, and you can turn your own designs into working front end (React, TypeScript, HTML, CSS) yourself.\n\nYou actively talk to customers. You dig into their pain points, build good relationships, and bring real user research back into the product.\n\nYou care about the data and how design drives the business goal, not just how something looks.\n\nAI native in how you work. You already use Claude Code, or tools like it, to prototype and ship faster.\n\nYou ship fast and stay in motion. You\u2019d rather get something in front of users now than polish it in isolation for a month, and you still sweat the details.\n\nComfortable with ambiguity and ownership in an early stage environment.\n\nNice to Have\nExperience in the creator economy, social commerce, influencer marketing, or TikTok Shop and ",
+    "posted_at": "11h",
+    "priority": 5,
+    "first_seen": "2026-12-09T11:14:44.209210-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "07e9635a501d2a0f20954b45ee21167d": {
+    "id": "07e9635a501d2a0f20954b45ee21167d",
+    "title": "Product Designer",
+    "company": "Cuspai",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/cuspai/32b2e50a-9d16-44d0-a9bb-23cc60d3126c",
+    "source": "Startups.Gallery",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "ABOUT CUSPAI \n\nCuspAI is the frontier AI company on a mission to solve the breakthrough materials needed to power human progress. While nature took billions of years to perfect molecules, we are harnessing AI to unlock trillion-dollar materials breakthroughs in months, not millennia. Our founding te",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-09T11:14:45.783296-08:00",
     "status": "active",
     "applied_at": null
   }
