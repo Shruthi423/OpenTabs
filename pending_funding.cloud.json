@@ -1,242 +1,77 @@
 [
   {
     "item": {
-      "company": "Inco AI",
-      "amount": "$45.0M",
+      "company": "White Circle",
+      "amount": "$60.0M",
       "stage": "Seed",
-      "investors": null,
+      "investors": "DST Global Partners",
       "location": null,
-      "blurb": "Inco AI raises $45M seed round to automate AI inference optimization at scale. Artificial intelligence inference provider startup\u00a0Inco AI Inc. launched today with $45 million in seed funding to optimize and accelerate high-speed agentic AI execution using AI agents themselves. B Capital, E14 and Tectonic led the round, alongside additional angel investors. As artificial intelligence shifts toward agentic systems, the burden is shifting to models being called dozens [&#8230;]\nThe post Inco AI rai",
+      "blurb": "AI agent safety startup White Circle closes $60M investment. White Circle PBC today announced that it has closed a $60 million funding round led by DST Global Partners. The investment firm was joined by BOND, QuantumLight and several returning backers. The raise follows a March seed round that included contributions from executives at OpenAI Group PBC, Mistral AI SA and other tech firms. White [&#8230;]\nThe post AI agent safety startup White Circle closes $60M investment appeared first on Silico",
       "founders": [],
       "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+      "url": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
       "priority": 9
     },
-    "remind_at": "2026-12-08T13:12:08.364129-08:00"
+    "remind_at": "2026-12-08T21:48:00.725006-08:00"
   },
   {
     "item": {
-      "company": "Petual",
-      "amount": null,
+      "company": "Formal",
+      "amount": "$35.0M",
       "stage": "Series A",
       "investors": null,
       "location": null,
-      "blurb": "Petual raises $25 mn Series A to expand AI-powered audit automation - Beinsure. Petual raises $25 mn Series A to expand AI-powered audit automation&nbsp;&nbsp;Beinsure",
-      "founders": [],
-      "source": "First Round (news)",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HZi1nbUcxVXZRQmZUa0JuUDFBakdzSl91ZGdXdXBLVnpRYnRWVWZuOVZpUFF6aW5vSHNFalpfUVNMM2dXZVY3aE9PWGRuc0w0eGFzOC0wbTVoVFdhRHJ4a1QzWDE?oc=5",
-      "priority": 8
-    },
-    "remind_at": "2026-12-08T13:12:11.265457-08:00"
-  },
-  {
-    "item": {
-      "company": "PlanX",
-      "amount": null,
-      "stage": "Series A",
-      "investors": null,
-      "location": null,
-      "blurb": "Optics startup PlanX raises pre-Series A to push into 3D glass-substrate inspection - Dealroom. Optics startup PlanX raises pre-Series A to push into 3D glass-substrate inspection&nbsp;&nbsp;Dealroom",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWGFTSTB1T1FUZXc4bHN0b21ud3dWUnh4S3lmcG5uQ0h4aGx4MEdWYU1JV25qWndBaWdVNGxxdG9oelBha0xweHVSY3N1cmdFZWRNdWFqNFVmX3QwUThkVmVRbzM4UmM4RVYyRGtDTkt6S293RER5blJoTWgzYVJwQk5pMDRTNW5Na3RCUHhmalZvckUwbnZfWTA4aWtkSmdmS0VVRDBJTURVZUQxNWtnbmJxbHMwSDkt?oc=5",
-      "priority": 8
-    },
-    "remind_at": "2026-12-08T13:12:14.102368-08:00"
-  },
-  {
-    "item": {
-      "company": "Ceres",
-      "amount": "$65.0M",
-      "stage": "Series A",
-      "investors": null,
-      "location": null,
-      "blurb": "Ceres Raises $65M In Series A Funding For Light-Based AI Chip - Forbes Middle East. Ceres Raises $65M In Series A Funding For Light-Based AI Chip&nbsp;&nbsp;Forbes Middle East",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd2JLNGJSZlVsN0RsdEFjZzFaa0pIMFIxd2RHNnVvR05ta0VNdlRQcGJDaFJSRzZYNlA1ZTVWNEtacGx3elM1NU44R19qRzdMNzZwemw2YzVsTVlwZEg3OTJqSzcxZkhCX0dUd0ZHRWZ0QVR3UGFQSGVwb2o5OGp4aEN0SU1wYkhGLXUyQXNQUWcxWTk4UzdRNTNVS191bFVDdnA2TWVHM0RUWmE0QTZ6WGxxdU1lYld1a2E1S1VQRjFFZmFM?oc=5",
-      "priority": 8
-    },
-    "remind_at": "2026-12-08T13:12:18.705267-08:00"
-  },
-  {
-    "item": {
-      "company": "Reflexivity",
-      "amount": "$52.0M",
-      "stage": "Series C",
-      "investors": null,
-      "location": null,
-      "blurb": "Reflexivity Raises $52M Series C. Reflexivity raises $52 million in a Series C round led by LSEG to scale its AI-powered investment research engine for global financial institutions.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/reflexivity-raises-52m-series-c/",
-      "priority": 6
-    },
-    "remind_at": "2026-12-08T13:12:21.705379-08:00"
-  },
-  {
-    "item": {
-      "company": "Concept",
-      "amount": "$18.0M",
-      "stage": null,
-      "investors": "Andreessen Horowitz",
-      "location": null,
-      "blurb": "Concept Raises $18 Million Led by Andreessen Horowitz to Build Company-Aligned AI Agents - 01net. Concept Raises $18 Million Led by Andreessen Horowitz to Build Company-Aligned AI Agents&nbsp;&nbsp;01net",
+      "blurb": "Formal raises $35M Series A led by a16z to curb AI agent overreach - BigGo Finance. Formal raises $35M Series A led by a16z to curb AI agent overreach&nbsp;&nbsp;BigGo Finance",
       "founders": [],
       "source": "a16z (news)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdVpTNkFibE82azN4VE5MVm5ydEJ5TWNkeV9JYXdGeEw0TjdtRENzb1JkbDNvdUs5cEJyd3pmUm42T01CMVFCUEcxX1pMUGdvTHdsQVB2VjAxRllKbV9Nb0Z2T3AxaG5oM09uTE9teEd2UTRIYkxEQXZFTHpqWjYtU0hVSHBCSnRiVjNabHdMR2tsYTNGczJkalU2UF9NeVpfSUJJc3FFeE15OW5qU1E?oc=5",
-      "priority": 6
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZOFZxbUg4WnkyMG0zdmJrMlFZai1zVmMxVGdYajVNQ3FNWXhJQ1NvVHA0cUhCR19WWFNLT25yYWJySXM5cWlmY1ctWExXSDdaMWE5UFZSUXlONGFyTWxZTTVmaHpEelRYeUtwcEhPUERZajFnMmc?oc=5",
+      "priority": 8
     },
-    "remind_at": "2026-12-08T13:12:25.075427-08:00"
+    "remind_at": "2026-12-08T21:48:05.249148-08:00"
   },
   {
     "item": {
-      "company": "Atom Computing",
-      "amount": "$355.0M",
-      "stage": "Series D",
-      "investors": "USIT",
-      "location": null,
-      "blurb": "Atom Computing raises $355M to bring capable fault-tolerant quantum computing to the world. Utility-scale fault-tolerant quantum computing company Atom Computing Inc. announced today that it has raised $355 million in late-stage funding at a $5.9 billion post-money valuation. Atom raised the money in a Series D round led by USIT, with participation from Third Point Ventures, Liquid 2 Ventures and DCVC. New investors included Fidelity International, J.P. Morgan [&#8230;]\nThe post Atom Computing r",
-      "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/",
-      "priority": 5
-    },
-    "remind_at": "2026-12-08T13:12:31.138854-08:00"
-  },
-  {
-    "item": {
-      "company": "Bites",
-      "amount": "$6.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million. Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-      "founders": [],
-      "source": "TechCrunch Startups",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-08T13:12:33.904731-08:00"
-  },
-  {
-    "item": {
-      "company": "Nebius CMO",
-      "amount": null,
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Nebius CMO says Revolut\u2019s AI agents now handle 2 million money-laundering tasks a month\u2014with a single human in the loop. Revolut\u2019s anti-money-laundering review used to take six human touch points. Now it\u2019s AI agents and one human, says Nebius CMO Lindsey Irvine.",
-      "founders": [],
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/08/nebius-cmo-lindsey-irvine-revolut-ai-agents-money-laundering-one-human-in-the-loop/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-08T13:12:39.363397-08:00"
-  },
-  {
-    "item": {
-      "company": "Crystil",
-      "amount": "$6.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Crystil raises $6M to tie enterprise AI spend to the teams and customers behind it. Enterprise artificial intelligence spend and governance startup Crystil Holdings Inc. today announced that it has raised $6 million in new funding to expand its go-to-market team. Founded in 2025, Crystil offers an independent AI visibility platform for executive teams that need a clear view of the value and risk of AI across their organization. The [&#8230;]\nThe post Crystil raises $6M to tie enterprise AI spend",
-      "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/08/crystil-raises-6m-to-tie-enterprise-ai-spend-to-the-teams-and-customers-behind-it/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-08T13:12:42.161264-08:00"
-  },
-  {
-    "item": {
-      "company": "Lynxight",
-      "amount": "$15.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Lynxight raises $15M to prevent drowning with AI-powered pool safety technology and accelerate U.S. expansion. A swimming pool&#8217;s existing security cameras could help save a life. Lynxight, an AI startup that uses computer vision to detect swimmers in distress and alert pool staff in real time, has raised $15 million to bring its technology to [&#8230;]\nThe post Lynxight raises $15M to prevent drowning with AI-powered pool safety technology and accelerate U.S. expansion first appeared on Te",
-      "founders": [],
-      "source": "TechStartups",
-      "url": "https://techstartups.com/2026/12/08/lynxight-raises-15m-to-prevent-drowning-with-ai-powered-pool-safety-technology-and-accelerate-u-s-expansion/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-08T13:12:45.074908-08:00"
-  },
-  {
-    "item": {
-      "company": "Sonera",
+      "company": "Mecka",
       "amount": "$126.0M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "Sonera Raises $126M Growth Capital. Sonera raises $126 million in growth capital led by Silversmith to expand its outbound communications and compliance platform for AI-driven engagement.",
+      "blurb": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round. Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
       "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/sonera-raises-126m-growth-capital/",
+      "source": "TechCrunch Startups",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
       "priority": 3
     },
-    "remind_at": "2026-12-08T13:12:47.999684-08:00"
+    "remind_at": "2026-12-08T21:48:08.010269-08:00"
   },
   {
     "item": {
-      "company": "Applied Compute",
-      "amount": null,
+      "company": "Samsung",
+      "amount": "$14.5B",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "Applied Compute - 2026 Funding Rounds & List of Investors - Tracxn. Applied Compute - 2026 Funding Rounds & List of Investors&nbsp;&nbsp;Tracxn",
+      "blurb": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition. Samsung Electronics Co. Ltd. revealed today it has agreed a deal to buy a company called Modexus Solutions Inc. for a massive $14.5 billion, the largest acquisition in its history. Samsung has already emerged as one of the biggest beneficiaries of the artificial intelligence infrastructure boom thanks to its role as one of the world\u2019s [&#8230;]\nThe post Samsung to buy cooling tech firm Modexus Solution",
       "founders": [],
-      "source": "Sequoia (news)",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRF9rTC1lZkZUSGk0WDFESXE3RmEyMHJLcjFhcHl4cUhmT3hKR0w0bklBcWgzM0xBR1MtSFBhLXVnWkhIbGNUbVZqbGhzblNwVGU4eTNZNktxSE5NWTYtVnhDTGxMb3ltSHpFODVCYlpHRk1FWDFtMVdmX0xkX3pOUngzZS1Zb0VTdzExdGF2ekdDN0haYklkek1ScGdfdmhWNHJEcDNmcFJHV3NOeFFhR3BTN1c?oc=5",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
       "priority": 3
     },
-    "remind_at": "2026-12-08T13:12:52.447928-08:00"
+    "remind_at": "2026-12-08T21:48:10.742694-08:00"
   },
   {
     "item": {
-      "company": "Zo",
-      "amount": "$20.0M",
+      "company": "Genesys",
+      "amount": "$3.0B",
       "stage": null,
-      "investors": null,
-      "location": "San Francisco",
-      "blurb": "NYC AI startup Zo raises $20M, credits city for fostering tech innovation over San Francisco - New York Post. NYC AI startup Zo raises $20M, credits city for fostering tech innovation over San Francisco&nbsp;&nbsp;New York Post",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WMEREeVhINTVQWjRraFlWWkk1ZTVYZmhTLUFaRHFNNC1XUy11TTNzWk8wdVJITGhrQm1MSEFmYzJGVzNhdzdWa01sSXBFa0dEenkzS2xqNlJZTkE5bWZEX1VieWhuRm9jaHVGSF9LTjZNbDdlTXM0?oc=5",
-      "priority": 3
-    },
-    "remind_at": "2026-12-08T13:12:55.436735-08:00"
-  },
-  {
-    "item": {
-      "company": "Apptor",
-      "amount": "$7.0M",
-      "stage": null,
-      "investors": null,
+      "investors": "Stop Growth",
       "location": null,
-      "blurb": "Apptor raises $7 million to build AI agents that decide how brands interact with every customer - CTech. Apptor raises $7 million to build AI agents that decide how brands interact with every customer&nbsp;&nbsp;CTech",
+      "blurb": "Genesys Hits $3B in Cloud ARR, and $500M+ in AI ARR Still Didn\u2019t Stop Growth Slowing From 35% to 25%. Genesys has sold contact center software for decades, is backed by private equity, and started with a mostly on-prem customer base. It has now moved enough of that base to the cloud to reach $3 billion in cloud ARR, and more than $500 million of that is AI. 1. $3 Billion in Cloud ARR, Still... Continue Reading",
       "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LM3hDVDBpZlFkWnVLRlRyNTZ4YU0wUE1LakhlTlpmWlUzYUN0U184ZVJyS3RGQUVxWGZRQzBxeGl5RU9iRXhhWW1zRTV6UFJRQS1TU2UtNTNYOHI1UWxoTHdNcFNzNGFL?oc=5",
+      "source": "SaaStr",
+      "url": "https://www.saastr.com/genesys-hits-3b-in-cloud-arr-and-500m-in-ai-arr-still-didnt-stop-growth-slowing-from-35-to-25/",
       "priority": 3
     },
-    "remind_at": "2026-12-08T13:12:58.374754-08:00"
-  },
-  {
-    "item": {
-      "company": "Obin AI",
-      "amount": null,
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Obin AI raises funding for AI agents at financial institutions - Axios. Obin AI raises funding for AI agents at financial institutions&nbsp;&nbsp;Axios",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHUxaHVLeTUzOHd5bVRTaWhmWUxIb3R2TUNPN2puV2hrVFp1akxVM0cyb2xnNmEyTldxNjkxOG5EY3JSNnZLdWRtQVBsQm1wM1haQ2hFNHJZa0dYQU8zOHh4d0QxSEZDbFRjTXd6VEU5cnZRdXBBZGdjTVoxYVZqX252blBQelJmS3lFWElLTV93UQ?oc=5",
-      "priority": 3
-    },
-    "remind_at": "2026-12-08T13:13:01.158778-08:00"
+    "remind_at": "2026-12-08T21:48:13.498057-08:00"
   }
 ]

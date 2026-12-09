@@ -18599,5 +18599,97 @@
     "roles": [],
     "first_seen": "2026-12-08T12:43:02.158936-08:00",
     "status": "active"
+  },
+  "b2ea94877b008d4bc190ace42e2630a2": {
+    "id": "b2ea94877b008d4bc190ace42e2630a2",
+    "company": "White Circle",
+    "amount": "$60.0M",
+    "stage": "Seed",
+    "investors": "DST Global Partners",
+    "source": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
+    "priority": 9,
+    "blurb": "AI agent safety startup White Circle closes $60M investment. White Circle PBC today announced that it has closed a $60 million funding round led by DST Global Partners. The investment firm was joined by BOND, QuantumLight and several returning backers. The raise follows a March seed round that included contributions from executives at OpenAI Group PBC, Mistral AI SA and other tech firms. White [&#8230;]\nThe post AI agent safety startup White Circle closes $60M investment appeared first on Silico",
+    "founders": [],
+    "location": "Remote",
+    "roles": [
+      {
+        "title": "Product Designer",
+        "url": "https://jobs.ashbyhq.com/whitecircle/ca1228ee-92e8-4eaa-9d67-cc4d3e3240ce",
+        "location": "Remote"
+      }
+    ],
+    "first_seen": "2026-12-08T21:18:01.725228-08:00",
+    "status": "active"
+  },
+  "5f9b70ee63d7cfdfc3a6d97e4681b374": {
+    "id": "5f9b70ee63d7cfdfc3a6d97e4681b374",
+    "company": "Formal",
+    "amount": "$35.0M",
+    "stage": "Series A",
+    "investors": "Undisclosed",
+    "source": "a16z (news)",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZOFZxbUg4WnkyMG0zdmJrMlFZai1zVmMxVGdYajVNQ3FNWXhJQ1NvVHA0cUhCR19WWFNLT25yYWJySXM5cWlmY1ctWExXSDdaMWE5UFZSUXlONGFyTWxZTTVmaHpEelRYeUtwcEhPUERZajFnMmc?oc=5",
+    "priority": 8,
+    "blurb": "Formal raises $35M Series A led by a16z to curb AI agent overreach - BigGo Finance. Formal raises $35M Series A led by a16z to curb AI agent overreach&nbsp;&nbsp;BigGo Finance",
+    "founders": [],
+    "location": "San Francisco",
+    "roles": [
+      {
+        "title": "Founding Designer",
+        "url": "https://jobs.ashbyhq.com/formal/8ae393a9-23d3-4fb8-a800-a763b2c85854",
+        "location": "San Francisco"
+      }
+    ],
+    "first_seen": "2026-12-08T21:18:06.249286-08:00",
+    "status": "active"
+  },
+  "0553e3c99836e4125570f35cdee4f5eb": {
+    "id": "0553e3c99836e4125570f35cdee4f5eb",
+    "company": "Mecka",
+    "amount": "$126.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "TechCrunch Startups",
+    "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "priority": 3,
+    "blurb": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round. Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T21:18:09.010412-08:00",
+    "status": "active"
+  },
+  "c471375d90f19514ce0f78e3408c06d8": {
+    "id": "c471375d90f19514ce0f78e3408c06d8",
+    "company": "Samsung",
+    "amount": "$14.5B",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+    "priority": 3,
+    "blurb": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition. Samsung Electronics Co. Ltd. revealed today it has agreed a deal to buy a company called Modexus Solutions Inc. for a massive $14.5 billion, the largest acquisition in its history. Samsung has already emerged as one of the biggest beneficiaries of the artificial intelligence infrastructure boom thanks to its role as one of the world\u2019s [&#8230;]\nThe post Samsung to buy cooling tech firm Modexus Solution",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T21:18:11.742871-08:00",
+    "status": "active"
+  },
+  "b59760e332da0c8da5dcbfd677b0745d": {
+    "id": "b59760e332da0c8da5dcbfd677b0745d",
+    "company": "Genesys",
+    "amount": "$3.0B",
+    "stage": "?",
+    "investors": "Stop Growth",
+    "source": "SaaStr",
+    "url": "https://www.saastr.com/genesys-hits-3b-in-cloud-arr-and-500m-in-ai-arr-still-didnt-stop-growth-slowing-from-35-to-25/",
+    "priority": 3,
+    "blurb": "Genesys Hits $3B in Cloud ARR, and $500M+ in AI ARR Still Didn\u2019t Stop Growth Slowing From 35% to 25%. Genesys has sold contact center software for decades, is backed by private equity, and started with a mostly on-prem customer base. It has now moved enough of that base to the cloud to reach $3 billion in cloud ARR, and more than $500 million of that is AI. 1. $3 Billion in Cloud ARR, Still... Continue Reading",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T21:18:14.498239-08:00",
+    "status": "active"
   }
 }

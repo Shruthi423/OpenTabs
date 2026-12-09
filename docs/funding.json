@@ -1,5 +1,71 @@
 [
   {
+    "id": "b59760e332da0c8da5dcbfd677b0745d",
+    "company": "Genesys",
+    "amount": "$3.0B",
+    "stage": "?",
+    "investors": "Stop Growth",
+    "source": "SaaStr",
+    "url": "https://www.saastr.com/genesys-hits-3b-in-cloud-arr-and-500m-in-ai-arr-still-didnt-stop-growth-slowing-from-35-to-25/",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T21:18:14.498239-08:00",
+    "status": "active"
+  },
+  {
+    "id": "c471375d90f19514ce0f78e3408c06d8",
+    "company": "Samsung",
+    "amount": "$14.5B",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T21:18:11.742871-08:00",
+    "status": "active"
+  },
+  {
+    "id": "0553e3c99836e4125570f35cdee4f5eb",
+    "company": "Mecka",
+    "amount": "$126.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "TechCrunch Startups",
+    "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-08T21:18:09.010412-08:00",
+    "status": "active"
+  },
+  {
+    "id": "5f9b70ee63d7cfdfc3a6d97e4681b374",
+    "company": "Formal",
+    "amount": "$35.0M",
+    "stage": "Series A",
+    "investors": "Undisclosed",
+    "source": "a16z (news)",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZOFZxbUg4WnkyMG0zdmJrMlFZai1zVmMxVGdYajVNQ3FNWXhJQ1NvVHA0cUhCR19WWFNLT25yYWJySXM5cWlmY1ctWExXSDdaMWE5UFZSUXlONGFyTWxZTTVmaHpEelRYeUtwcEhPUERZajFnMmc?oc=5",
+    "priority": 8,
+    "founders": [],
+    "location": "San Francisco",
+    "roles": [
+      {
+        "title": "Founding Designer",
+        "url": "https://jobs.ashbyhq.com/formal/8ae393a9-23d3-4fb8-a800-a763b2c85854",
+        "location": "San Francisco"
+      }
+    ],
+    "first_seen": "2026-12-08T21:18:06.249286-08:00",
+    "status": "active"
+  },
+  {
     "id": "da738fa78c8039536a746cce11e11962",
     "company": "Obin AI",
     "amount": "Undisclosed",
@@ -6003,21 +6069,6 @@
     "location": null,
     "roles": [],
     "first_seen": "2026-11-07T22:28:02.790719-08:00",
-    "status": "active"
-  },
-  {
-    "id": "92e81e4a34af45b7af1b276f3ce43b9e",
-    "company": "Venomics AI",
-    "amount": "$2.7M",
-    "stage": "Pre-Seed",
-    "investors": "Undisclosed",
-    "source": "Funding Sweep (news)",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc1ZEWjRoQjhXTXlCXzlrMlZGZ3U4dEZFck9sZmJjT3NKcDZwRi1MUV83b25Hcl9KZGFEalEzVzhJUzJuM09nV3NLMVNVaU9iVE5uU24tY1pfeGtoMURqZHBKNk51VVNZNFQ5emZRdjJsd25hMkpzYVJMa09fYy1rTlNkNTUyY2xfZ2IxckdoRl9aeC1ISG16WTlWNkh0bHcwM0NLX1Z6dHZGLTNRUXVpNVVBQU9QQXRz?oc=5",
-    "priority": 10,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-07T16:08:00.320871-08:00",
     "status": "active"
   }
 ]
