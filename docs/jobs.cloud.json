@@ -1,5 +1,22 @@
 [
   {
+    "id": "5b0c84a5d65ebc8a2ade99000c983c89",
+    "title": "Product Designer",
+    "company": "Valkai",
+    "location": "New York City",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/valkai/0342d14a-cd0a-4bbb-b89b-abdbd730aba9",
+    "source": "\ud83d\udcb0 Valkai (just raised)",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-10T00:29:16.611157-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
     "id": "07e9635a501d2a0f20954b45ee21167d",
     "title": "Product Designer",
     "company": "Cuspai",
@@ -98,7 +115,8 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T21:17:29.327386-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "f5b198f6fbbf925c92955b80c9c2e36e",
@@ -148,7 +166,8 @@
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-12-08T21:17:23.832272-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "c26cbe06b3871811fa0a0d6ebba87b2b",
@@ -164,7 +183,8 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T21:17:22.087850-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "6b574aabaccd9f3c38eb77afd59f2a00",
@@ -180,7 +200,8 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-08T21:17:20.202257-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "7ecedeb280432d89db58a4dc91824222",
@@ -196,7 +217,8 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T21:16:52.859739-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "b075ce50e882f5c8443d4973b3a3257f",
@@ -229,7 +251,8 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-08T21:16:49.140128-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "56e1c2b96c913325c20d670b73809bb9",
@@ -245,7 +268,8 @@
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-12-08T21:16:47.275848-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "e45b00fbae164b4c9df4a282d870083a",
@@ -278,7 +302,8 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T21:16:43.565956-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "d9e38bb2e8467f3076604ad041acb8d2",
@@ -345,7 +370,8 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T21:16:36.323121-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "88079b4dbc3aa69eccc15873a234a078",
@@ -480,7 +506,8 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-08T21:16:21.780078-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "yes"
   },
   {
     "id": "36979b536e712513078baf46061faa00",

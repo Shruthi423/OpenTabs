@@ -603,10 +603,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-09-23T14:12:55.292881-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-09T11:13:52.797652-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
+    "dead_strikes": 2
   },
   "f23c0f146e9a6a760c9962de997a1030": {
     "id": "f23c0f146e9a6a760c9962de997a1030",
@@ -689,7 +689,7 @@
     "first_seen": "2026-09-24T05:17:52.701314-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "e625058339775322206312f0f24a20e5": {
@@ -710,7 +710,7 @@
     "first_seen": "2026-09-24T05:17:54.502271-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "621507666705255764ac4a74053c97c5": {
@@ -731,7 +731,7 @@
     "first_seen": "2026-09-24T10:26:01.232533-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "116ff82c2622e4d1240a78e55a260055": {
@@ -752,7 +752,7 @@
     "first_seen": "2026-09-24T10:26:03.142034-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "f5755c4d4879d808ae536504e43eb498": {
@@ -773,7 +773,7 @@
     "first_seen": "2026-09-24T13:38:14.460756-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00"
+    "checked_at": "2026-12-10T00:27:55.368556-08:00"
   },
   "240e613f86f51a1d7a50ccf37f4435cc": {
     "id": "240e613f86f51a1d7a50ccf37f4435cc",
@@ -1842,7 +1842,7 @@
     "first_seen": "2026-09-29T15:30:03.962203-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "019dca12fe3aacc70d8f725f58d26672": {
@@ -2159,7 +2159,7 @@
     "first_seen": "2026-10-01T17:01:42.112198-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "8f1900a1743ac8553046a676d6d1f13f": {
@@ -2180,7 +2180,7 @@
     "first_seen": "2026-10-01T17:01:44.024355-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "06139a1e141a16e7a0ddc9c5ce28b3ed": {
@@ -2222,7 +2222,7 @@
     "first_seen": "2026-10-02T17:13:26.197709-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "bbb290d89c1f3690a7b38b5e1e5f1e43": {
@@ -3333,8 +3333,8 @@
     "first_seen": "2026-10-07T12:32:38.680159-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
+    "dead_strikes": 1
   },
   "e9c0244391bafdc83af39404fe67b278": {
     "id": "e9c0244391bafdc83af39404fe67b278",
@@ -3480,7 +3480,7 @@
     "first_seen": "2026-10-08T15:45:17.879732-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "689d05191ec1fcce227b05079f87f19d": {
@@ -3501,7 +3501,7 @@
     "first_seen": "2026-10-08T15:45:19.511364-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "a2f8f84acc32450cbbec237ff3ee8c14": {
@@ -11839,7 +11839,7 @@
     "first_seen": "2026-11-17T11:31:44.094541-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "6d83abc32b3140b4ec408325d5530963": {
@@ -13104,7 +13104,7 @@
     "first_seen": "2026-11-25T08:35:13.563556-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "803c9392b397cbb7df3fe0c18e16f57a": {
@@ -13125,7 +13125,7 @@
     "first_seen": "2026-11-25T08:35:15.184610-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "4198648176d17df8bfa8ccb7df8ab39c": {
@@ -13146,7 +13146,7 @@
     "first_seen": "2026-11-25T08:35:16.722161-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "ddcb32cca8898b936edc0450f5fed93e": {
@@ -13167,7 +13167,7 @@
     "first_seen": "2026-11-25T08:35:18.288108-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "5a2f4dc2ce0e66fdc2abc96237a939ee": {
@@ -13188,7 +13188,7 @@
     "first_seen": "2026-11-25T08:35:19.981562-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "c9424b25fb95a55858feb0e17670aca3": {
@@ -13209,7 +13209,7 @@
     "first_seen": "2026-11-25T08:35:21.547397-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "2a87fb3a98c54e98e2d33925fa740d22": {
@@ -13230,7 +13230,7 @@
     "first_seen": "2026-11-25T08:35:23.215827-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "c0082ba689f90fe5df7eb2c968b04869": {
@@ -13251,7 +13251,7 @@
     "first_seen": "2026-11-25T08:35:24.873919-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "c43bb7d9196cb43f5d53a74cca05135a": {
@@ -13272,7 +13272,7 @@
     "first_seen": "2026-11-25T08:35:26.406346-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "4e3df9bc8b6180fea7877cb01efa054e": {
@@ -13293,7 +13293,7 @@
     "first_seen": "2026-11-25T08:35:27.963374-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "576638f073f1d083a01e7aa63dd5d1f1": {
@@ -13314,7 +13314,7 @@
     "first_seen": "2026-11-25T08:35:29.604183-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T11:02:05.973999-08:00",
+    "checked_at": "2026-12-10T00:27:55.368556-08:00",
     "dead_strikes": 0
   },
   "bd6632c32f3f13fad407c4c8e6e4999c": {
@@ -14904,7 +14904,7 @@
     "first_seen": "2026-12-08T21:16:18.311187-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "36979b536e712513078baf46061faa00": {
     "id": "36979b536e712513078baf46061faa00",
@@ -14937,7 +14937,7 @@
     "is_big_tech": false,
     "visa": null,
     "founders": [],
-    "description": "",
+    "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. We\u00e2\u0080\u0099re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that\u00e2\u0080\u0099s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future. Department Overview The Futures Insights Team is Motorola Solutions\u00e2\u0080\u0099 research-led futures and strategic foresight pod, embedded within the broader UX Research organization. Our team is primarily split across the United States and United Kingdom. Our work sits between user experience research, strategic foresight, design, and business strategy. We partner across multiple functions while maintaining enough independence to challenge existing assumptions and investigate opportunities that do not yet fit neatly within today\u00e2\u0080\u0099s organizational boundaries. We approach futuring/futures as a space that is explored and co-created rather than predicted. We seek direction in uncertainty, contradiction, edge cases and emerging behaviours \u00e2\u0080\u0093 as well as in established customer needs. The aim is ultimately to create strategic option value for Motorola: making uncertain futures more intelligible and identifying high-leverage opportunities earlier. Job Description Join us in shaping the future of Motorola Solutions\u00e2\u0080\u0099 critical technologies. As a Senior Futures Researcher in the Futures Insights Team, you will play a pivotal role in informing Horizon 3 (5\u00e2\u0080\u009310+ year) strategic planning and emergent product, service, and experience opportunities. Your research will help the organization anticipate disruption by situating emerging technologies and broader trends within a deep understanding of enduring human motivations, workflows, and systemic needs. Operating upstream of defined product requirements, you will combine grounded user insights, emergent signals, and executive priorities to identify the human-centered problems worth investigating and translate ambiguous evidence into compelling strategic direction. Success in this role is measured not by the research you deliver, but by what it changes: the decisions it informs, the bets it de-risks, and the opportunities it moves forward. We are looking for someone with a strategic, collaborative, and operational mindset. You should be excited to hit the ground running and operate comfortably in this ambiguous space. You might describe yourself as an applied anthropologist, design ethnographer, cultural researcher, strategic foresight analyst, or senior UX researcher with deep mixed-methods experience. We want to hear from you if you are intellectually curious, methodologically rigorous, and comfortable challenging assumptions to guide organizational and product strategies. Key Responsibilities Deliver End-to-End Research Programs: Develop, execute and manage strategic, futures-facing research initiatives from initial problem framing to activation, ensuring insights land with the partners and decisions they're meant to shape. Interpret, Reframe, and Scope Work: Build cross-functional relationships with executive leaders and senior product, design, and strategy stakeholders to understand and translate organizational priorities and tech-driven briefs into rigorous, human-centered research projects that will generate strategic value. Execute Rigorous UX & Futures Research: Conduct rich contextual research (ethnography, exploratory interviewing) alongside other mixed futures methods (behavior trends, adoption curves, STEEP & horizon scanning, signal detection) to map alternative futures and ground them in human realities. Look beyond obvious markets to identify fringe actors, analogous industries, and weak signals. Executive Storytelling & Strategy-Building: Translate findings into clear, actionable ",
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-08T21:16:21.780078-08:00",
@@ -15096,7 +15096,7 @@
     "first_seen": "2026-12-08T21:16:36.323121-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "239b1322aa85373addc99c2163776d8f": {
     "id": "239b1322aa85373addc99c2163776d8f",
@@ -15173,7 +15173,7 @@
     "first_seen": "2026-12-08T21:16:43.565956-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "e45b00fbae164b4c9df4a282d870083a": {
     "id": "e45b00fbae164b4c9df4a282d870083a",
@@ -15212,7 +15212,7 @@
     "first_seen": "2026-12-08T21:16:47.275848-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "e2e1b86f82f06b8e945340d647e76491": {
     "id": "e2e1b86f82f06b8e945340d647e76491",
@@ -15232,7 +15232,7 @@
     "first_seen": "2026-12-08T21:16:49.140128-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "b075ce50e882f5c8443d4973b3a3257f": {
     "id": "b075ce50e882f5c8443d4973b3a3257f",
@@ -15271,7 +15271,7 @@
     "first_seen": "2026-12-08T21:16:52.859739-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "6b574aabaccd9f3c38eb77afd59f2a00": {
     "id": "6b574aabaccd9f3c38eb77afd59f2a00",
@@ -15291,7 +15291,7 @@
     "first_seen": "2026-12-08T21:17:20.202257-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "c26cbe06b3871811fa0a0d6ebba87b2b": {
     "id": "c26cbe06b3871811fa0a0d6ebba87b2b",
@@ -15311,7 +15311,7 @@
     "first_seen": "2026-12-08T21:17:22.087850-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "fdd0cf2bf51d68e68b98a57034af523c": {
     "id": "fdd0cf2bf51d68e68b98a57034af523c",
@@ -15331,7 +15331,7 @@
     "first_seen": "2026-12-08T21:17:23.832272-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "73bdba7b61aa0db13b4a15eedd39b0ef": {
     "id": "73bdba7b61aa0db13b4a15eedd39b0ef",
@@ -15389,7 +15389,7 @@
     "first_seen": "2026-12-08T21:17:29.327386-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "62879e750a3b18a132e722e444648653": {
     "id": "62879e750a3b18a132e722e444648653",
@@ -15484,6 +15484,26 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-09T11:14:45.783296-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "5b0c84a5d65ebc8a2ade99000c983c89": {
+    "id": "5b0c84a5d65ebc8a2ade99000c983c89",
+    "title": "Product Designer",
+    "company": "Valkai",
+    "location": "New York City",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/valkai/0342d14a-cd0a-4bbb-b89b-abdbd730aba9",
+    "source": "\ud83d\udcb0 Valkai (just raised)",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "is_funded": true,
+    "funding_note": "Valkai raised $1.5B",
+    "founders": [],
+    "description": "THE ROLE\n\nAs a Product Designer at Valkai, you are accountable for outcomes, not just designs. You'll work across product, engineering, and pharma stakeholders to define the right problems and ship solutions that change how life sciences professionals interact with AI. You'll distill complex, high-s",
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-10T00:29:16.611157-08:00",
     "status": "active",
     "applied_at": null
   }
