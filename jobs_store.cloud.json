@@ -3331,10 +3331,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-10-07T12:32:38.680159-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-10T00:27:55.368556-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
+    "dead_strikes": 2
   },
   "e9c0244391bafdc83af39404fe67b278": {
     "id": "e9c0244391bafdc83af39404fe67b278",
@@ -4235,7 +4235,7 @@
     "first_seen": "2026-10-12T15:57:48.703126-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
     "dead_strikes": 0
   },
   "4aea056fade0707d375d671fec1933bf": {
@@ -4256,7 +4256,7 @@
     "first_seen": "2026-10-12T15:57:50.530275-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
     "dead_strikes": 0
   },
   "6e218068c9e40460edd0d17e3520ed77": {
@@ -4465,7 +4465,7 @@
     "first_seen": "2026-10-14T04:49:06.994203-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
     "dead_strikes": 0
   },
   "c2d3b2d37b4c9b3371c01c12fccbad2a": {
@@ -5348,7 +5348,7 @@
     "first_seen": "2026-10-21T08:14:02.006042-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
     "dead_strikes": 0
   },
   "d3bb4884fc4fa9debdf37cf0d1399559": {
@@ -5369,7 +5369,7 @@
     "first_seen": "2026-10-21T08:14:03.552787-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
     "dead_strikes": 0
   },
   "082f09f57aa89b3997c8d24cb34774f0": {
@@ -5390,7 +5390,7 @@
     "first_seen": "2026-10-21T08:14:05.219810-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
     "dead_strikes": 0
   },
   "08476702f7e1e1c10ee79d302bb9fbe7": {
@@ -6839,7 +6839,7 @@
     "first_seen": "2026-10-30T02:40:00.428518-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
     "dead_strikes": 0
   },
   "5b240b980aa521c959fb73817551c437": {
@@ -6860,7 +6860,7 @@
     "first_seen": "2026-10-30T13:50:06.174683-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
     "dead_strikes": 0
   },
   "db19cb75fed34ad2fd77c8476a965fe3": {
@@ -14428,7 +14428,9 @@
     "priority": 4,
     "first_seen": "2026-12-07T15:07:59.780330-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
+    "dead_strikes": 0
   },
   "3defcd7a5ee61efccd7df2e920e4c058": {
     "id": "3defcd7a5ee61efccd7df2e920e4c058",
@@ -14447,7 +14449,8 @@
     "priority": 4,
     "first_seen": "2026-12-07T15:08:01.257271-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00"
   },
   "61427fe3157e8e3875fb6746177b5846": {
     "id": "61427fe3157e8e3875fb6746177b5846",
@@ -14466,7 +14469,9 @@
     "priority": 4,
     "first_seen": "2026-12-07T15:08:02.782540-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
+    "dead_strikes": 0
   },
   "63ee7dd2dfd49d0b82e4230b164c7436": {
     "id": "63ee7dd2dfd49d0b82e4230b164c7436",
@@ -14485,7 +14490,9 @@
     "priority": 4,
     "first_seen": "2026-12-07T15:08:04.483276-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
+    "dead_strikes": 0
   },
   "babe1d64f9d8e9e14a2ababa0248adbf": {
     "id": "babe1d64f9d8e9e14a2ababa0248adbf",
@@ -14504,7 +14511,9 @@
     "priority": 1,
     "first_seen": "2026-12-07T15:08:06.135597-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
+    "dead_strikes": 0
   },
   "c494871caea86999559a628c393db8f4": {
     "id": "c494871caea86999559a628c393db8f4",
@@ -14523,7 +14532,9 @@
     "priority": 3,
     "first_seen": "2026-12-07T15:08:07.799726-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
+    "dead_strikes": 0
   },
   "d026e058187dc833a53d15190b9ce614": {
     "id": "d026e058187dc833a53d15190b9ce614",
@@ -14542,7 +14553,9 @@
     "priority": 4,
     "first_seen": "2026-12-07T15:08:09.334257-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
+    "dead_strikes": 0
   },
   "adef64e0873ebac9ad6740c32ae6ff08": {
     "id": "adef64e0873ebac9ad6740c32ae6ff08",
@@ -14561,7 +14574,9 @@
     "priority": 4,
     "first_seen": "2026-12-07T15:08:10.979684-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
+    "dead_strikes": 0
   },
   "19cd4fef7fb58b26edf28e4f2fc065a5": {
     "id": "19cd4fef7fb58b26edf28e4f2fc065a5",
@@ -14580,7 +14595,9 @@
     "priority": 4,
     "first_seen": "2026-12-07T15:08:12.630508-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
+    "dead_strikes": 0
   },
   "ef958f6cb2dcc52bf90d43cf608fa3a9": {
     "id": "ef958f6cb2dcc52bf90d43cf608fa3a9",
@@ -14599,7 +14616,8 @@
     "priority": 4,
     "first_seen": "2026-12-07T15:08:14.173382-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00"
   },
   "7a18aa6712cbd5aa3c08e0bf80289e7b": {
     "id": "7a18aa6712cbd5aa3c08e0bf80289e7b",
@@ -14618,7 +14636,8 @@
     "priority": 4,
     "first_seen": "2026-12-07T15:08:15.825822-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00"
   },
   "42627266e382ab6567435ddb416a5203": {
     "id": "42627266e382ab6567435ddb416a5203",
@@ -14637,7 +14656,8 @@
     "priority": 3,
     "first_seen": "2026-12-07T15:08:17.361635-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00"
   },
   "45f370dbc613816cd679f5852aca7213": {
     "id": "45f370dbc613816cd679f5852aca7213",
@@ -14656,7 +14676,8 @@
     "priority": 2,
     "first_seen": "2026-12-07T15:08:18.890374-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00"
   },
   "6cd877a834b0bc1f25d6bdee2ed6a680": {
     "id": "6cd877a834b0bc1f25d6bdee2ed6a680",
@@ -14675,7 +14696,9 @@
     "priority": 4,
     "first_seen": "2026-12-07T15:08:20.557379-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
+    "dead_strikes": 0
   },
   "7a849110ace1825d73628f9f61f40a8a": {
     "id": "7a849110ace1825d73628f9f61f40a8a",
@@ -14694,7 +14717,9 @@
     "priority": 4,
     "first_seen": "2026-12-07T15:08:22.211306-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
+    "dead_strikes": 0
   },
   "97d2f2dd06ae4f677933d66d835c7105": {
     "id": "97d2f2dd06ae4f677933d66d835c7105",
@@ -14713,7 +14738,9 @@
     "priority": 4,
     "first_seen": "2026-12-07T15:08:23.856756-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-10T17:49:19.615592-08:00",
+    "dead_strikes": 0
   },
   "aab1aa7aee4208200717451630313366": {
     "id": "aab1aa7aee4208200717451630313366",
@@ -14904,7 +14931,7 @@
     "first_seen": "2026-12-08T21:16:18.311187-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "36979b536e712513078baf46061faa00": {
     "id": "36979b536e712513078baf46061faa00",
@@ -15504,6 +15531,120 @@
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-12-10T00:29:16.611157-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "ce6e9dce87701c6a1ea593bbcf63c598": {
+    "id": "ce6e9dce87701c6a1ea593bbcf63c598",
+    "title": "Product Designer",
+    "company": "Termgrid",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1736926-product-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Termgrid is rewriting the rules of private capital markets. We built the category-defining operating system for deal professionals \u2014 the platform where the world's most sophisticated private equity sponsors , lenders , and advisors manage every stage of their financing workflows.\n\nFounded in 2019 by Dipish \u00a0( Harvard MBA, IIT , Columbia ; ex- Providence Equity ) and Vishal \u00a0(Columbia MS CS; ex- CTO Link3D, acquired by Nasdaq: MTLS), Termgrid has achieved what few fintech companies dream of: 4 of the top 5 global private equity firms trust us as their core technology partner. 1600+ institutions. 30,000+ professionals.\n\nThe Role\nYou will be the second designer at Termgrid. You will own design for one product area end to end and work directly with the Design Lead, product managers, and engineers.\n\nThis role is for a designer who cares what happens after launch. We measure design by whether people adopt a feature, finish the task, and come back, and we want someone who is as comfortable reading a funnel as drawing a flow\n\nWhat You\u2019ll Do\n\nOwn a product area end to end - Take problems from framing through flows, high-fidelity design, engineering handoff, and QA.\n\nMake complexity clear - Turn dense financial data into tables, comparisons, and dashboards that hold up with real, messy inputs.\n\nDesign AI-powered experiences - Shape assistants, generated summaries, and suggestions people can trust: show where an answer came from, make it easy to review and correct, and design for cases where the AI is unsure or wrong.\n\nDesign for adoption - Improve onboarding, feature discovery, empty states and in-product guidance so new capabilities get found and used.\n\nLearn from real usage - Agree on success metrics with the product manager before design starts. After launch, read funnels, usage and session data, and test changes through feature flags, beta groups and staged rollouts before they reach everyone.\n\nBuild with the design system - Work in Figma and Claude with shared components, and contribute new patterns when gaps appear.\n\nPrototype with AI - Use AI tools to explore ideas and build working prototypes, then test them with users and internal teams. Know when an AI-generated idea is wrong, and why.\n\nExplain your decisions - Write a short, clear rationale that a product manager and an engineer can act on without a call.\n\nWhat We\u2019re Looking For\n\n2 to 4 years of product design experience, with at least one shipped B2B, SaaS, or data-heavy web product\n\nA data-driven way of working: you have used product analytics (Pendo, Mixpanel, Amplitude or similar) to find a problem or prove a result\n\nA portfolio of 2 to 3 case studies that show your reasoning, your own contribution, and what happened after launch (or how you would have measured it), not only final screens\n\nStrong Figma and Claude skills: components, variants, auto layout and pattern design\n\nComfort building working, coded prototypes with AI tools (such as Claude, v0 or Cursor) as part of your design workflow\nExperience working with engineers through build and QA",
+    "posted_at": "17h",
+    "priority": 4,
+    "first_seen": "2026-12-10T17:50:12.081206-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "e08ce47ac7608e5642533243360e1840": {
+    "id": "e08ce47ac7608e5642533243360e1840",
+    "title": "UI-UX Designer",
+    "company": "Vantor",
+    "location": "McLean, VA",
+    "salary": "$150,000 - $200,000",
+    "url": "https://uiuxjobsboard.com/job/1737326-ui-ux-designer-mclean-va-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Vantor is forging the new frontier of spatial intelligence, helping decision makers and operators navigate what\u2019s happening now and shape what\u2019s coming next.\u00a0 Vantor is a place for problem solvers, changemakers, and go-getters\u2014where people are working together to help our customers see the world differently, and in doing so, be seen differently. Come be part of a mission, not just a job, where you can: Shape your own future, build the next big thing, and change the world.\nTo be eligible for this position, you must be a U.S. Citizen. This position requires an active U.S. Government security clearance, applicants who do not currently hold the required clearance will not be eligible for consideration. Employment for cleared roles is contingent upon verification of clearance status.&#xa;&#xa; Export Control/ITAR: Certain roles may be subject to U.S. export control laws, requiring U.S. person status as defined by 8 U.S.C. 1324b(a)(3).\nPlease review the job details below.\nThis position requires an active U.S. Government Security Clearance at the TS/SCI level with required polygraph.\nWe are seeking an experienced UI/UX Designer to lead human-centered design efforts for mission-critical applications supporting government users. This role is responsible for end-to-end UX and UI design, from user research and analysis through interaction design, prototyping, and delivery. The ideal candidate brings a strong balance of research-driven UX practice and high-quality visual/UI design and is comfortable operating within the constraints of government environments.\nThis role works closely with product managers, engineers, and stakeholders to ensure designs are grounded in real user needs, validated through research, and translated into intuitive, accessible interfaces.\nResponsibilities:\nUser Research & Analysis\nPlan and conduct user research activities including interviews, usability testing, and feedback sessions with diverse user groups (e.g., analysts, SMEs, managers, data scientists).\nAnalyze and synthesize research findings into actionable insights, personas, user journeys, and workflow maps.\nDocument research findings and recommendations to support stakeholder understanding and buy-in, particularly in government settings.\nApply ethical, secure, and compliant research practices appropriate for classified or sensitive environments.\n\nUX Strategy & Design Systems\nLead UX and UI efforts\nDefine, maintain, and evolve design systems and component libraries in collaboration with engineering teams.\nEstablish consistent interaction patterns, workflows, and design standards across multiple applications.\nCreate service blueprints and end-to-end experience maps to align cross-functional teams.\n\nUI Design & Prototyping\nDevelop interactive prototypes using tools such as Figma, Adobe XD, or similar, to explore concepts and validate user flows.\nProduce high-fidelity UI designs that are accessible, usable, and visually consistent.\nEnsure designs align with accessibility standards (e.g., WCAG) and applicable government design guidelines.\nDocument interaction behaviors, design rationale, and micro-copy to support implementation.\nMinimum Qualifications:\nBachelor\u2019s degree in Design, Human-Computer Interaction, Psychology, Computer Science, or a related field (or equivalent experience).\nMinimum of 5 years of professional experience in UI/UX design.\nDemonstrated experience conducting UX research, analysis, and synthesis (not UI-only).\nStrong proficiency with design and prototyping tools such as Figma, Adobe XD, or equivalent.\nExperience collaborating closely with product managers and engineering teams.\nAbility to clearly articulate design decisions and research findings to stakeholders.\nWillingness to work onsite full time in McLean, VA.\nPreferred Qualifications:\nPortfolio (website, case studies, or work samples) demonstrating UX research methodology, analysis, and UI design quality.\nExperience designing for mission-critical or government systems.\nFamiliarity wit",
+    "posted_at": "17h",
+    "priority": 4,
+    "first_seen": "2026-12-10T17:50:13.985382-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "4ef1eb0c54b57caf7998da03bc894356": {
+    "id": "4ef1eb0c54b57caf7998da03bc894356",
+    "title": "UI / UX Designer",
+    "company": "TIAA",
+    "location": "New York",
+    "salary": "$130,000 - $155,000",
+    "url": "https://uiuxjobsboard.com/job/1737426-ui-ux-designer-new-york-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "UI / UX Designer and Project Manager\nThe UI/UX Designer & Project Manager will lead the design and delivery of intuitive, high-performance user experiences across our Advisor Portal and other interfaces. You will translate complex investment management and operational workflows into elegant, efficient interfaces while driving cross-functional projects from concept through production.\nThis is a hands-on, hybrid role at the intersection of product design, technology, and financial markets. You will work closely with software engineers, portfolio managers, and client experience personnel to understand business requirements and design thoughtful user experiences for our client advisors.\nOur platform manages billions of dollars in client assets, and your work will directly impact the usability and reliability of it.\nKey Responsibilities and Duties\nOwn the end-to-end UI/UX design process, from user request and workflow mapping to production-ready designs\nTranslate complex financial and technical requirements into clear, actionable design specifications that prioritizes the advisor experience\nPartner closely with engineers to ensure designs are technically feasible, implemented accurately, and optimized for performance\nPartner with relevant stakeholders on user interviews and iterative design reviews to identify friction points and improve user experiences\nLead cross-functional projects from requirements gathering and planning through development, testing, and deployment\nAssist in managing project backlogs, prioritizing competing requirements, tracking dependencies, and proactively identifying risks and blockers\nContinuously identify opportunities to streamline workflows, reduce manual processes, and improve operational efficiency of the Advisor Portal\nEducational Requirements\nUniversity (Degree)\n\nWork Experience\n3+ Years Required; 5+ Years Preferred\n\nPhysical Requirements\nPhysical Requirements: Sedentary Work\n\nCareer Level\n7IC\u200b\nRequired Qualifications:\n3+ years of professional experience in UI/UX design, product design, or a related discipline in the asset management space, with demonstrated responsibility for managing software delivery projects\nPreferred Qualifications:\n5+ years of professional experience in UI/UX design, product design, or a related discipline in the asset management space, with demonstrated responsibility for managing software delivery projects\nStrong proficiency in Figma or comparable design and prototyping tools\nStrong understanding of user-centered design principles, interaction design, and usability best practices\nExperience translating ambiguous business requirements into clear designs, functional specifications, and actionable development tasks\nDemonstrated ability to manage software projects across multiple stakeholders, priorities, and technical dependencies\nAbility to collaborate effectively with software engineers and understand frontend development concepts, APIs, and technical constraints\nExcellent communication, organizational, and stakeholder management skills\nAbility to balance strategic product thinking with hands-on execution in a fast-paced environment\nFamiliarity with portfolio management and custodial operations\nWorking knowledge of HTML, CSS, JavaScript, React, or modern frontend development frameworks\nFamiliarity with financial market data or other institutional financial technology platforms\nExperience coordinating releases, UAT environments, and production deployments\nUnderstanding of accessibility standards, responsive design, and frontend performance considerations\nExperience establishing product development processes and improving collaboration between business, design, and engineering teams\nBackground in a startup or rapidly scaling technology organization\nAnticipated Posting End Date:\n2027-01-29Base Pay Range: $130,000/yr - $155,000/yr Actual base salary may vary based upon, but not limited to, relevant experience, time in role, base salary of internal peers, prior performance, busine",
+    "posted_at": "19h",
+    "priority": 3,
+    "first_seen": "2026-12-10T17:50:15.662280-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "b8173531a3052421a5fbe9a812a07b99": {
+    "id": "b8173531a3052421a5fbe9a812a07b99",
+    "title": "User Researcher",
+    "company": "Clearwater Analytics",
+    "location": "Boise, ID",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1737026-user-researcher-boise-id-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "We\u2019re\u00a0hiring a User Researcher with B2B experience to help teams understand complex institutional workflows,\u00a0validate\u00a0product direction, and unify end-to-end user experiences across Clearwater\u2019s platform.\u00a0You\u2019ll\u00a0work closely with Designers, Product Managers, and Engineers to plan and execute research throughout the product lifecycle\u2014 turning insights into clear, actionable recommendations and building shared understanding across teams.\n\nThis role requires someone who can confidently navigate participant recruiting constraints common in B2B (hard-to-reach roles, limited availability, compliance/approvals, specialized domains) and clearly communicate tradeoffs, timelines, and mitigation strategies.\n\nKey Responsibilities:\nPlan and conduct end-to-end research across discovery, concepting, design validation, and post-launch evaluation using\u00a0appropriate methods\u00a0(e.g., interviews, contextual inquiry, workflow studies, usability testing, surveys, diary studies, and analytics-informed research).\nPartner with Product, Design, and Engineering to shape research questions, define\u00a0hypotheses, and ensure research is embedded into delivery cycles.\nBuild research plans, screeners, discussion guides, and test protocols tailored\u00a0to institutional, role-based workflows (e.g., accounting, ops, portfolio/asset roles,\u00a0reporting).\nTriage and synthesize continuous user feedback from multiple channels to inform product design and development decision-making.\nContribute to repository hygiene, research templates, recruiting pipelines, and UX standards.\nDrive recruiting strategy for B2B research:\u00a0 Identify target roles and segments, define inclusion/exclusion criteria, and\u00a0determine\u00a0sample approach.\nProactively surface and articulate recruiting risks (e.g., low incidence roles,\u00a0account constraints, NDA/compliance needs, busy end-of-month cycles).\nCollaborate with Client Services, Product, Sales, and account stakeholders to\u00a0recruit responsibly and minimize customer burden.\n\nRequired Qualifications:\n2+ years of user research experience, with significant B2B/SaaS research exposure.\nDemonstrated ability to research complex products and specialized user roles.\nStrong qualitative research skills (interviews, contextual inquiry, usability testing) and\u00a0practical synthesis methods.\nProven experience partnering with Design, Product, and Engineering in\u00a0iterative product\u00a0development.\nAbility to clearly articulate recruiting challenges and propose realistic plans,\ntradeoffs, and mitigation strategies.\nExperience delivering insights in compelling ways\u2014presentations, workshops, reports,\u00a0and storytelling grounded in evidence.\nPortfolio or case studies showing your process and impact (problem framing \u2192\u00a0method choice \u2192 insights \u2192\u00a0influence on\u00a0product decisions).\n\nPreferred Qualifications:\nMaster\u2019s degree in HCI, Human Factors, Cognitive/Applied Psychology, Anthropology, Information Science, or a related field, or equivalent practical experience.\nExperience in fintech, investment operations, accounting, reporting, risk, or other\u00a0regulated/complex domains.\nQuantitative research capability (survey design, analysis, triangulation with product\u00a0analytics).\nFamiliarity with enterprise constraints: permissions/roles, audits, compliance,\u00a0procurement, and data sensitivity.\nExperience building or scaling a research practice (templates, repositories, standards,\u00a0intake processes).\nAbility to construct customer journey maps, jobs-to-be-done documentation, and workflow models that span multiple products and personas.\nExperience researching AI/LLM-driven or agentic products, including evaluating trust, accuracy, explainability, and human-in-the-loop workflows.\nProficiency with AI and core research and design tools including (examples): Claude Enterprise, Dovetail, EnjoyHQ, UserTesting, User Interviews, Qualtrics, Marvin, Optimal Workshop, Pendo, Fullstory, Figma, FigJam, Confluence and Jira.\n\nCore Skills:\nB2B recruiting strategy and stakeholder coordination\nWorkshop facilitation and cross-",
+    "posted_at": "20h",
+    "priority": 4,
+    "first_seen": "2026-12-10T17:50:17.411624-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "75e7236dca44789300b2ff359bfa2742": {
+    "id": "75e7236dca44789300b2ff359bfa2742",
+    "title": "Brand Designer",
+    "company": "Wabi",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/wabi/b740edce-ee91-4166-bb40-4fc3038151a4",
+    "source": "Startups.Gallery",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "THE ROLE\n\nWabi is the AI assistant that organizes your life. It learns about your world, brings the different parts of your life together in threads and gets to work for you before you ask. We're an 18-person, founder-led team, half in SF and half remote.\n\nWe're hiring a Brand Designer to own how Wa",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-10T17:50:19.137487-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "d229ee744b1612a02935d58e353a463b": {
+    "id": "d229ee744b1612a02935d58e353a463b",
+    "title": "Product Designer, FigJam",
+    "company": "Figma",
+    "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+    "salary": "Not listed",
+    "url": "https://boards.greenhouse.io/figma/jobs/6282422004?gh_jid=6282422004",
+    "source": "Figma",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "We\u2019re looking for a strategic Product Designer to help shape the future of Collab Tools. Collab Tools includes FigJam, Figma Slides, and Figma Specs. You\u2019ll be at the forefront of defining how product teams plan, capture intent, and communicate: from the initial brainstorm to the functional prototype. As we integrate AI to make these workflows more intuitive and powerful, you\u2019ll help us build the next generation of surfaces that empower teams to align and execute faster than ever.\nThis is a full time role that can be held from one of our US hubs or remotely in the United States.\nWhat you\u2019ll do at Figma:\nLead design for FigJam, Figma\u2019s collaborative canvas for planning and alignment, with ownership from discovery and prototyping through shipping and iteration\nDefine and champion a clear vision for how FigJam should evolve, translating that vision into concrete proposals for foundational improvements, design principles, and 0-to-1 bets working closely with product and engineering partners.\nExplore how context, AI, and code can help teams build to think as quickly as they build to ship, prototyping ways to move seamlessly between discovery, planning, alignment, and building\nDefine and improve the quality of AI experiences. Partner with Product and Engineering to develop evals and rubrics grounded in real user behavior, establish quality baselines, and use the results to improve agent outputs.\nGround decisions in user research, product data, and close observation of how people create, using that evidence to test assumptions and refine your point of view.\nContribute to our design org\u2019s culture by participating in design critiques, mentoring peers, and sharing best practices across teams\n8+ years of experience in product design, including leading complex software projects from early exploration through launch and iteration\nA portfolio of shipped work demonstrating interaction design and visual craft, including examples of making sophisticated workflows easier to understand and use\nThe ability to guide decision-making with structured thinking, clearly articulated rationale, and user-centered research\nA knack for figuring out ambiguous problems in complex systems, and shaping them into simple solutions with clear goals\nExperience researching, prototyping, or building products with AI and other emerging tools to uncover new patterns for creativity and collaboration\nWhile it\u2019s not required, it\u2019s an added plus if you also have:\nExperience designing collaborative or creative tools particularly canvas-based experiences for diagramming, planning, or discovery\nExperience at both a smaller company and a more mature, late-stage or public company\nAt Figma, one of our values is Grow as you go. We believe in hiring smart, curious people who are excited to learn and develop their skills. If you\u2019re excited about this role but your past experience doesn\u2019t align perfectly with the points outlined in the job description, we encourage you to apply anyways. You may be just the right candidate for this or other roles.\nJob level and actual compensation will be decided based on factors including, but not limited to, individual qualifications objectively assessed during the interview process (including skills and prior relevant experience, potential impact, and scope of role), market demands, and specific work location.\nFigma offers equity to employees, as well as a competitive package of additional benefits, including health, dental, and vision coverage; retirement benefits with company contributions; parental leave and reproductive or family planning support; mental health and wellness benefits; and paid time off. Figma provides paid sick leave, holidays, and other leave benefits in compliance with applicable federal, state, and local laws, including the requirements of the Washington Minimum Wage Act and related regulations. Exempt employees are eligible for employer\u2011provided paid flexible PTO in addition to flexible paid sick leave. PTO is subject to ma",
+    "posted_at": "Recently",
+    "priority": 1,
+    "first_seen": "2026-12-10T17:50:20.808036-08:00",
     "status": "active",
     "applied_at": null
   }
