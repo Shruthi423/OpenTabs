@@ -1,5 +1,22 @@
 [
   {
+    "id": "8e7c344ca4ec393d329bd3d8db11c4b5",
+    "title": "Product Designer 2",
+    "company": "Garmin",
+    "location": "Louisville, CO",
+    "salary": "Not listed",
+    "url": "https://www.linkedin.com/jobs/view/4501038437",
+    "source": "Linkedin",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "nan",
+    "priority": 4,
+    "first_seen": "2026-12-11T13:45:50.575403-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
     "id": "ee2cbc35e34a9c29c9772a00fc143e2a",
     "title": "Visual Designer",
     "company": "Phyton Talent Advisors",
@@ -2495,23 +2512,6 @@
     "posted_at": "nan",
     "priority": 4,
     "first_seen": "2026-12-07T14:01:29.330149-08:00",
-    "status": "active",
-    "jd": "yes"
-  },
-  {
-    "id": "f1dcbb4ca2be6c663a6b3942eb2f7a20",
-    "title": "UX/UI Design Intern- December 2026",
-    "company": "Reingold, Inc.",
-    "location": "Alexandria, VA",
-    "salary": "Not listed",
-    "url": "https://www.linkedin.com/jobs/view/4499418869",
-    "source": "Linkedin",
-    "is_new_grad": true,
-    "is_big_tech": false,
-    "founders": [],
-    "posted_at": "None",
-    "priority": 4,
-    "first_seen": "2026-12-07T14:01:27.511618-08:00",
     "status": "active",
     "jd": "yes"
   },
@@ -13447,23 +13447,6 @@
     "jd": "yes"
   },
   {
-    "id": "4aced7de8b44018c625da15ba5aa61fe",
-    "title": "Substation Design Technologist",
-    "company": "Bartech Staffing",
-    "location": "Lake Mary, FL",
-    "salary": "Not listed",
-    "url": "https://www.linkedin.com/jobs/view/4489960162",
-    "source": "Linkedin",
-    "is_new_grad": false,
-    "is_big_tech": false,
-    "founders": [],
-    "posted_at": "None",
-    "priority": 4,
-    "first_seen": "2026-11-11T20:16:53.682040-08:00",
-    "status": "active",
-    "jd": "yes"
-  },
-  {
     "id": "c7dacbbf3ac73955605ca19ddc70b431",
     "title": "Product Design Engineer - Battery Cell",
     "company": "Apple",
@@ -13868,23 +13851,6 @@
     "posted_at": "2026-11-09",
     "priority": 4,
     "first_seen": "2026-11-10T14:18:56.546417-08:00",
-    "status": "active",
-    "jd": "yes"
-  },
-  {
-    "id": "f7f9339ae6bb565f465c7e06be635148",
-    "title": "UI/UX Designer",
-    "company": "Intellibee Inc",
-    "location": "Des Moines, IA, US",
-    "salary": "Not listed",
-    "url": "https://www.indeed.com/viewjob?jk=90f3c4a2c98fc74a",
-    "source": "Indeed",
-    "is_new_grad": false,
-    "is_big_tech": false,
-    "founders": [],
-    "posted_at": "2026-11-09",
-    "priority": 4,
-    "first_seen": "2026-11-10T13:39:00.224265-08:00",
     "status": "active",
     "jd": "yes"
   }
