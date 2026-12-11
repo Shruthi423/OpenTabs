@@ -185,7 +185,7 @@
     "first_seen": "2026-09-22T03:22:19.021719-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "15226e6da22c8bbeb8868d4a73d755be": {
@@ -2306,7 +2306,7 @@
     "first_seen": "2026-10-03T22:49:57.749488-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "860143327273372e54182a8b2c22f50b": {
@@ -2369,8 +2369,8 @@
     "first_seen": "2026-10-05T00:01:23.759932-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
+    "dead_strikes": 1
   },
   "b0e48c9b5684c5507e00d41ee374027e": {
     "id": "b0e48c9b5684c5507e00d41ee374027e",
@@ -2390,7 +2390,7 @@
     "first_seen": "2026-10-05T00:01:25.260635-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "ac71f9b11e8f76f0806cdd232f03ec17": {
@@ -2411,7 +2411,7 @@
     "first_seen": "2026-10-05T00:01:27.143654-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "e414d3db5614404cfab4ab421408e910": {
@@ -2516,7 +2516,7 @@
     "first_seen": "2026-10-05T08:59:38.912829-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "91f56950d4827dca29bf6853d018545d": {
@@ -2558,7 +2558,7 @@
     "first_seen": "2026-10-05T08:59:42.374785-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "10d58ed65aa0293a46bd949366692b51": {
@@ -2579,7 +2579,7 @@
     "first_seen": "2026-10-05T08:59:43.931941-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "9788a7c45848535ef3f8753588cfc1ee": {
@@ -2600,7 +2600,7 @@
     "first_seen": "2026-10-05T08:59:45.491665-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "b4c6ad471ee036c9880baf96ed96ad9c": {
@@ -2621,7 +2621,7 @@
     "first_seen": "2026-10-05T08:59:47.208740-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "f22d834424a32faf63ba2c036b42832c": {
@@ -2642,7 +2642,7 @@
     "first_seen": "2026-10-05T08:59:48.824863-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "d4d7d41ced439a64511d0db47e75808b": {
@@ -2663,7 +2663,7 @@
     "first_seen": "2026-10-05T08:59:50.524414-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "496c1b221e37c8f7cfb5d284d66b687a": {
@@ -2705,7 +2705,7 @@
     "first_seen": "2026-10-05T08:59:53.963797-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "6500c8e64fb9f702191c3f6e64a82c3d": {
@@ -2726,7 +2726,7 @@
     "first_seen": "2026-10-05T08:59:55.534317-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "2349a6896688dd963d350fd27595214c": {
@@ -3522,7 +3522,7 @@
     "first_seen": "2026-10-08T15:45:21.205449-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "fd6cb52fb1b2be65e05b370d1c97f060": {
@@ -3753,8 +3753,8 @@
     "first_seen": "2026-10-11T17:41:13.428107-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
+    "dead_strikes": 1
   },
   "0124364b37e61eee0057de47ca124bec": {
     "id": "0124364b37e61eee0057de47ca124bec",
@@ -4486,7 +4486,7 @@
     "first_seen": "2026-10-14T04:49:08.628527-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "88e5edf5421fac8bbc87a521f7473750": {
@@ -4507,7 +4507,7 @@
     "first_seen": "2026-10-14T04:49:10.461889-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "baaf712c6ac1906b3d740f37215809c6": {
@@ -4612,8 +4612,8 @@
     "first_seen": "2026-10-15T09:08:55.675108-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
+    "dead_strikes": 1
   },
   "05cd34841729cf600d3f054fb0be51e1": {
     "id": "05cd34841729cf600d3f054fb0be51e1",
@@ -8742,7 +8742,7 @@
     "first_seen": "2026-11-06T14:48:31.155396-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "df263b75a068f50aa75cf5bde1b39504": {
@@ -8763,7 +8763,7 @@
     "first_seen": "2026-11-06T14:48:32.874189-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "26348d2fdd659b5b88f7f98801a945bc": {
@@ -8784,7 +8784,7 @@
     "first_seen": "2026-11-06T14:48:34.635332-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "35b606389e054780c35774c63ca2968c": {
@@ -9917,7 +9917,7 @@
     "first_seen": "2026-11-11T11:05:38.638448-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00"
+    "checked_at": "2026-12-11T09:26:24.109545-08:00"
   },
   "84e6a5de97e687dd84d724a8f601b0a0": {
     "id": "84e6a5de97e687dd84d724a8f601b0a0",
@@ -9937,7 +9937,7 @@
     "first_seen": "2026-11-11T11:05:40.258123-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-28T16:45:40.550000-08:00",
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
     "dead_strikes": 0
   },
   "fa95d82a30e46e4a92c84621f2adaed1": {
@@ -14759,7 +14759,9 @@
     "priority": 4,
     "first_seen": "2026-12-08T00:24:57.224537-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-11T09:26:24.109545-08:00",
+    "dead_strikes": 0
   },
   "4f7f92221eb954756a232ecd8bde33f6": {
     "id": "4f7f92221eb954756a232ecd8bde33f6",
@@ -15645,6 +15647,44 @@
     "posted_at": "Recently",
     "priority": 1,
     "first_seen": "2026-12-10T17:50:20.808036-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "bd366b5c4761f3ed50437a1e1553cf22": {
+    "id": "bd366b5c4761f3ed50437a1e1553cf22",
+    "title": "Mid Lever User Researcher - 12 week contract",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://himalayas.app/companies/necsws/jobs/mid-lever-user-researcher-12-week-contract",
+    "source": "Himalayas",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "We are looking for an experienced Mid Level User Researcher with strong GDS experience to join the multidisciplinary team on one of our most visible programmes.",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-11T09:27:24.096635-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "a59c3c023da07f2baa78bc9d0739d665": {
+    "id": "a59c3c023da07f2baa78bc9d0739d665",
+    "title": "Product UX Designer",
+    "company": "National University",
+    "location": "Remote",
+    "salary": "$93,600 - $93,600",
+    "url": "https://uiuxjobsboard.com/job/1738026-remote-united-states-product-ux-designer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Compensation Range:\nAnnual Salary: $45.00 - $45.00 Position Summary\nThe Product UX Designer Contractor helps shape prospective student experiences across National University's digital ecosystem by designing intuitive, accessible, and engaging digital experiences that support exploration, inquiry, and enrollment. This role focuses on creating user-centered web and application experiences that improve usability, engagement, and conversion while supporting the University's enrollment and student experience goals.\nWorking closely with Web & Performance, Experience & Insights, Media, CRO, Content, Analytics, Product, and Development teams, the Product UX Designer translates user research, behavioral insights, and business requirements into effective design solutions. The role contributes throughout the design lifecycle, from discovery and ideation through prototyping, testing, implementation, and optimization. Experience leveraging data-informed design, experimentation, personalization, and emerging technologies to improve user experiences is highly desirable.\n\nEssential Functions:\nWebsite and Landing Page Design\nDesign responsive website pages and campaign landing pages that support prospective student engagement and conversion.\nCreate user flows, wireframes, high-fidelity designs, and interactive prototypes in Figma.\nOrganize complex information into clear page layouts, navigation, and interactions.\nApply NU\u2019s brand guidelines and enterprise design system consistently across desktop and mobile experiences.\nAccessibility and Design Quality\nIncorporate accessibility principles and applicable WCAG standards into layouts, navigation, forms, and interactions.\nDesign for diverse prospective students, including working adults, transfer students, military-connected learners, and students returning to education.\nUse and contribute to reusable components and patterns in partnership with the enterprise design system owner.\nCollaboration and Delivery\nPartner with Content and SEO teams to balance clarity, discoverability, and conversion goals.\nWork with developers to ensure designs are feasible and accurately implemented.\nDocument responsive behavior, interactions, and component states for development.\nReview implemented experiences before launch and help resolve design and usability issues.\nClearly explain design decisions and incorporate feedback from cross-functional partners.\nOther duties as Assigned.\nSupervisory Responsi bilities : N/A\nRequirements:\nEducation & Experience:\nBachelor\u2019s degree in design, human-computer interaction, or a related field.\nThree (3) or more years of experience in Product Design, UX Design, or UX/UI Design, with a focus on designing intuitive, user-centered web experiences, responsive websites, and digital products that drive customer engagement and business outcomes.\nProficiency in Figma, including prototyping, components, and shared design libraries.\nExperience creating user flows, wireframes, and high-fidelity interface designs.\nUnderstanding of usability principles, mobile design, and digital accessibility.\nAbility to translate research, data, and business requirements into effective designs.\nExperience collaborating with developers and cross-functional stakeholders.\nStrong portfolio demonstrating user-centered design across complex digital ecosystem.\nExperience designing for higher education, edtech, or other multi-audience environments preferred.\nCompetencies/Technical/Functional Skills:\nStrong communication, attention to detail, and ability to manage multiple design assignments.\nProficiency in Figma and experience working within structured design systems.\nFamiliarity with experimentation frameworks and data-informed design processes.\nSolid understanding of accessibility (WCAG), responsive design, and content structure.\nExcellent collaboration and communication skills across cross-functional teams.\nExposure to AI or personalization platforms, or experience designing within systems that use them.\nStrategic m",
+    "posted_at": "10h",
+    "priority": 5,
+    "first_seen": "2026-12-11T09:27:25.807134-08:00",
     "status": "active",
     "applied_at": null
   }

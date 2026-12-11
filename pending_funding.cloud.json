@@ -1,137 +1,137 @@
 [
   {
     "item": {
-      "company": "Conduct",
-      "amount": "$100.0M",
-      "stage": "Series B",
-      "investors": "Index Ventures",
+      "company": "Zoomlogi",
+      "amount": "$28.0M",
+      "stage": "Seed",
+      "investors": "Flare Capital Partners and General Catalyst",
       "location": null,
-      "blurb": "Conduct raises $100M at $1.35B valuation to speed up ERP upgrades. Developer tooling startup Conduct AI Ltd. today announced that it has raised $100 million in funding at a $1.35 billion valuation. Returning backer ICONIQ led the Series B round. It co-led Conduct\u2019s previous $60 million raise in June. Two of the other participants in that deal, Index Ventures and Creandum, also contributed to the software [&#8230;]\nThe post Conduct raises $100M at $1.35B valuation to speed up ERP upgrades appeare",
+      "blurb": "Zoomlogi Raises $28M in Funding. Zoomlogi raises $28 million in seed and Series A funding led by Flare Capital Partners and General Catalyst to expand its AI logistics platform.",
       "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/zoomlogi-raises-28m-seed-series-a/",
+      "priority": 12
+    },
+    "remind_at": "2026-12-11T09:57:47.212305-08:00"
+  },
+  {
+    "item": {
+      "company": "Astrocade",
+      "amount": "$60.0M",
+      "stage": "Series B",
+      "investors": "Sequoia",
+      "location": null,
+      "blurb": "Astrocade Raises $60M Series B-1. Astrocade raises $60M in Series B-1 funding led by Sequoia and Peak XV to scale its AI-powered game creation platform and grow its creator community.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/astrocade-raises-60m-series-b-1/",
       "priority": 10
     },
-    "remind_at": "2026-12-10T18:20:41.298109-08:00"
+    "remind_at": "2026-12-11T09:57:50.122181-08:00"
   },
   {
     "item": {
-      "company": "Nexus Additive",
-      "amount": "$4.6M",
+      "company": "Sunflower",
+      "amount": "$4.2M",
       "stage": "Seed",
-      "investors": "Empirical Ventures",
+      "investors": null,
       "location": null,
-      "blurb": "Nexus Additive Raises $4.6M Seed. Nexus Additive raises $4.6M seed round led by Empirical Ventures to accelerate its AI-powered quality assurance platform for metal 3D printing.",
+      "blurb": "Sunflower Raises $4.2M Seed. Sunflower raises $4.2M in seed funding to develop its AI-powered email application that helps users manage inboxes and respond in their own voice.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/nexus-additive-raises-4-6m-seed/",
+      "url": "https://www.thesaasnews.com/news/sunflower-raises-4-2m-seed/",
       "priority": 9
     },
-    "remind_at": "2026-12-10T18:20:47.039938-08:00"
+    "remind_at": "2026-12-11T09:57:53.108681-08:00"
   },
   {
     "item": {
-      "company": "Encore",
-      "amount": "$7.0M",
+      "company": "Logie Extends Seed Round",
+      "amount": null,
       "stage": "Seed",
-      "investors": "DIG Ventures",
+      "investors": null,
       "location": null,
-      "blurb": "Encore Raises $7M Seed Extension. Encore raises $7M in Seed+ funding led by DIG Ventures to expand its platform for safely deploying AI-generated code to production cloud environments.",
+      "blurb": "Logie Extends Seed Round. Logie Inc. is extending its seed round to accredited investors to fund the expansion of its AI platform for social commerce creators and brands.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/encore-raises-7m-seed-extension/",
+      "url": "https://www.thesaasnews.com/news/logie-extends-seed-round/",
       "priority": 9
     },
-    "remind_at": "2026-12-10T18:20:49.965864-08:00"
+    "remind_at": "2026-12-11T09:57:58.629064-08:00"
   },
   {
     "item": {
-      "company": "JISHIN",
-      "amount": "$1.5M",
+      "company": "Rive",
+      "amount": "$12.5M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Rive Raises $12.5M Seed. Rive raises $12.5M in seed funding to expand its industrial AI platform that helps enterprises streamline decision-making across manufacturing and operations.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/rive-raises-12-5m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-11T09:58:01.599495-08:00"
+  },
+  {
+    "item": {
+      "company": "ZFunds",
+      "amount": null,
       "stage": "Series A",
-      "investors": "Gravity Ventures",
-      "location": null,
-      "blurb": "JISHIN Raises $1.5M Pre-Series A. JISHIN raises $1.5M in pre-Series A funding led by Gravity Ventures to accelerate the development of its DANYA industrial AI operating system.",
+      "investors": "Elevation Capital",
+      "location": "AI",
+      "blurb": "ZFunds Raises Rs 50Cr Series A. ZFunds raises Rs 50 crore in Series A funding led by Elevation Capital to expand its AI-based wealth management platform and product offerings.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/jishin-raises-1-5m-pre-series-a/",
+      "url": "https://www.thesaasnews.com/news/zfunds-raises-rs-50cr-series-a/",
       "priority": 8
     },
-    "remind_at": "2026-12-10T18:20:56.037576-08:00"
+    "remind_at": "2026-12-11T09:58:04.707360-08:00"
   },
   {
     "item": {
-      "company": "Calyx",
-      "amount": "$10.0M",
-      "stage": "Series B",
-      "investors": null,
-      "location": null,
-      "blurb": "Calyx Raises $10M Series B. Calyx raises $10 million in a Series B round co-led by WI Harper Group and PIDC to expand its AI-driven harvest planning platform for poultry producers.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/calyx-raises-10m-series-b/",
-      "priority": 7
-    },
-    "remind_at": "2026-12-10T18:20:59.070349-08:00"
-  },
-  {
-    "item": {
-      "company": "Runlayer",
-      "amount": "$90.0M",
-      "stage": null,
-      "investors": "Iconiq, Khosla and Microsoft bigwigs appeared first on SiliconANGLE",
-      "location": null,
-      "blurb": "Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs. Artificial intelligence security startup Runlayer said today it has raised $90 million in funding in a round that saw the participation of some of the biggest names in the technology industry. The round was led by Iconiq and it was joined by Khosla Ventures, Headline and Felicis, but the biggest draw of all was the [&#8230;]\nThe post Agentic security startup Runlayer gets $90M in funding from Iconiq",
-      "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/10/agentic-security-startup-runlayer-gets-90m-in-funding-from-iconiq-khosla-and-microsoft-bigwigs/",
-      "priority": 6
-    },
-    "remind_at": "2026-12-10T18:21:02.195093-08:00"
-  },
-  {
-    "item": {
-      "company": "Slip Robotics",
-      "amount": "$60.0M",
-      "stage": "Series C",
-      "investors": "Event Horizon Capital",
-      "location": "Atlanta",
-      "blurb": "Slip Robotics raises $60M in Series C to automate heavy freight movement and eliminate forklifts. Slip Robotics, an Atlanta-based robotics startup building autonomous machines that move heavy industrial loads without forklifts, has raised $60 million in Series C funding led by Event Horizon Capital. The round brings the company&#8217;s total funding to $105 million. The [&#8230;]\nThe post Slip Robotics raises $60M in Series C to automate heavy freight movement and eliminate forklifts first appea",
-      "founders": [],
-      "source": "TechStartups",
-      "url": "https://techstartups.com/2026/12/10/slip-robotics-raises-60m-in-series-c-to-automate-heavy-freight-movement-and-eliminate-forklifts/",
-      "priority": 6
-    },
-    "remind_at": "2026-12-10T18:21:09.244833-08:00"
-  },
-  {
-    "item": {
-      "company": "Concept",
-      "amount": null,
-      "stage": null,
-      "investors": "Andreessen Horowitz To Build Company-Aligned AI Agents&nbsp",
-      "location": null,
-      "blurb": "Concept Raises $18 Mln Led By Andreessen Horowitz To Build Company-Aligned AI Agents - TradingView. Concept Raises $18 Mln Led By Andreessen Horowitz To Build Company-Aligned AI Agents&nbsp;&nbsp;TradingView",
-      "founders": [],
-      "source": "a16z (news)",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTFFhNGdCRGY3d2xJNTRhbzF0Mi14cW91VU1XZTFaWlh2X0h5TDdOME42aElYN1U0RmdCTkxtRHA0dnVpbkN5MUxIZ0ZvZFpDRDNqREhpQUgzbDkwS0sxdUVxVTJZc1ZNcTZUU0VrdnhhV3BaNnJQZmVMM0Y0SHdpMi1EYTRiYzYxUDhnQ1NIbk1OaVd4Q2hQaU9aUVdfN3ZnN3h6QUFxSEZxQmt6cFItbXdTR3d6ZEZXZnNDSENfOTY5dm5ROWFUaVd2UWdnNFhLUUFtb3BYVE43WFY5QjRVSWkwQjVDQU5M?oc=5",
-      "priority": 6
-    },
-    "remind_at": "2026-12-10T18:21:12.034592-08:00"
-  },
-  {
-    "item": {
-      "company": "Ascertain",
-      "amount": "$24.0M",
+      "company": "radEmploy",
+      "amount": "$2.0M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "Health tech startup Ascertain raises $24M to automate healthcare\u2019s administrative workflows with agentic AI. Healthcare AI startup Ascertain has raised $24 million in strategic financing to automate some of healthcare&#8217;s most time-consuming administrative tasks, from securing insurance approvals to managing patient referrals and verifying eligibility. Deerfield Management and Alive VC co-led the round, with [&#8230;]\nThe post Health tech startup Ascertain raises $24M to automate healthcare\u2019",
+      "blurb": "radEmploy Raises $2M to Connect Hospitals With 50,000 Imaging Professionals Through AI. Joel Horsford started his healthcare career as a radiologic technologist, then ran imaging operations as an executive, so he watched the same broken hiring process from both sides of the desk. Now his startup promises hospitals four qualified candidates within an hour of gaining access, a claim that sounds impossible in a field where searches usually drag on for months. Eight healthcare employers signed on in",
       "founders": [],
-      "source": "TechStartups",
-      "url": "https://techstartups.com/2026/12/10/health-tech-startup-ascertain-raises-24m-to-automate-healthcares-administrative-workflows-with-agentic-ai/",
+      "source": "AlleyWatch",
+      "url": "https://www.alleywatch.com/2026/12/rademploy-medical-imaging-professionals-workforce-radiology-staffing-platform-joel-horsford/",
       "priority": 3
     },
-    "remind_at": "2026-12-10T18:21:24.863987-08:00"
+    "remind_at": "2026-12-11T09:58:07.680699-08:00"
+  },
+  {
+    "item": {
+      "company": "Rogo",
+      "amount": "$400.0M",
+      "stage": "Series E",
+      "investors": null,
+      "location": null,
+      "blurb": "Rogo Raises $400M Series E. Rogo raises $400 million in Series E funding at a $3.75 billion valuation to expand its AI operating system for the global financial services industry.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/rogo-raises-400m-series-e/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-11T09:58:10.495978-08:00"
+  },
+  {
+    "item": {
+      "company": "ZaiNar",
+      "amount": "$190.0M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "ZaiNar Raises $190M Series A2. ZaiNar raises $190M in a Series A2 round at a $3.5B valuation to scale its network-based spatial sensor technology for physical AI applications.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/zainar-raises-190m-series-a2/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-11T09:58:13.348326-08:00"
   }
 ]
