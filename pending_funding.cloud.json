@@ -1,137 +1,17 @@
 [
   {
     "item": {
-      "company": "Zoomlogi",
-      "amount": "$28.0M",
-      "stage": "Seed",
-      "investors": "Flare Capital Partners and General Catalyst",
-      "location": null,
-      "blurb": "Zoomlogi Raises $28M in Funding. Zoomlogi raises $28 million in seed and Series A funding led by Flare Capital Partners and General Catalyst to expand its AI logistics platform.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/zoomlogi-raises-28m-seed-series-a/",
-      "priority": 12
-    },
-    "remind_at": "2026-12-11T09:57:47.212305-08:00"
-  },
-  {
-    "item": {
-      "company": "Astrocade",
-      "amount": "$60.0M",
+      "company": "Karman Industries",
+      "amount": "$320.0M",
       "stage": "Series B",
-      "investors": "Sequoia",
-      "location": null,
-      "blurb": "Astrocade Raises $60M Series B-1. Astrocade raises $60M in Series B-1 funding led by Sequoia and Peak XV to scale its AI-powered game creation platform and grow its creator community.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/astrocade-raises-60m-series-b-1/",
-      "priority": 10
-    },
-    "remind_at": "2026-12-11T09:57:50.122181-08:00"
-  },
-  {
-    "item": {
-      "company": "Sunflower",
-      "amount": "$4.2M",
-      "stage": "Seed",
       "investors": null,
       "location": null,
-      "blurb": "Sunflower Raises $4.2M Seed. Sunflower raises $4.2M in seed funding to develop its AI-powered email application that helps users manage inboxes and respond in their own voice.",
+      "blurb": "Karman Industries Raises $320M Series B at $1.6B Valuation to Cool AI Data Centers - Wowtale. Karman Industries Raises $320M Series B at $1.6B Valuation to Cool AI Data Centers&nbsp;&nbsp;Wowtale",
       "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/sunflower-raises-4-2m-seed/",
-      "priority": 9
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZEF4ZWtPZDBXR3c0NGt0NjZhNWdndktIcGhDeHk0NDZJN2dMT3hiWFZyNXE5UnpmM19pVU1XeWdiWjllWlliR2hjVGZHaTlOTzJF?oc=5",
+      "priority": 7
     },
-    "remind_at": "2026-12-11T09:57:53.108681-08:00"
-  },
-  {
-    "item": {
-      "company": "Logie Extends Seed Round",
-      "amount": null,
-      "stage": "Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "Logie Extends Seed Round. Logie Inc. is extending its seed round to accredited investors to fund the expansion of its AI platform for social commerce creators and brands.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/logie-extends-seed-round/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-11T09:57:58.629064-08:00"
-  },
-  {
-    "item": {
-      "company": "Rive",
-      "amount": "$12.5M",
-      "stage": "Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "Rive Raises $12.5M Seed. Rive raises $12.5M in seed funding to expand its industrial AI platform that helps enterprises streamline decision-making across manufacturing and operations.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/rive-raises-12-5m-seed/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-11T09:58:01.599495-08:00"
-  },
-  {
-    "item": {
-      "company": "ZFunds",
-      "amount": null,
-      "stage": "Series A",
-      "investors": "Elevation Capital",
-      "location": "AI",
-      "blurb": "ZFunds Raises Rs 50Cr Series A. ZFunds raises Rs 50 crore in Series A funding led by Elevation Capital to expand its AI-based wealth management platform and product offerings.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/zfunds-raises-rs-50cr-series-a/",
-      "priority": 8
-    },
-    "remind_at": "2026-12-11T09:58:04.707360-08:00"
-  },
-  {
-    "item": {
-      "company": "radEmploy",
-      "amount": "$2.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "radEmploy Raises $2M to Connect Hospitals With 50,000 Imaging Professionals Through AI. Joel Horsford started his healthcare career as a radiologic technologist, then ran imaging operations as an executive, so he watched the same broken hiring process from both sides of the desk. Now his startup promises hospitals four qualified candidates within an hour of gaining access, a claim that sounds impossible in a field where searches usually drag on for months. Eight healthcare employers signed on in",
-      "founders": [],
-      "source": "AlleyWatch",
-      "url": "https://www.alleywatch.com/2026/12/rademploy-medical-imaging-professionals-workforce-radiology-staffing-platform-joel-horsford/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-11T09:58:07.680699-08:00"
-  },
-  {
-    "item": {
-      "company": "Rogo",
-      "amount": "$400.0M",
-      "stage": "Series E",
-      "investors": null,
-      "location": null,
-      "blurb": "Rogo Raises $400M Series E. Rogo raises $400 million in Series E funding at a $3.75 billion valuation to expand its AI operating system for the global financial services industry.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/rogo-raises-400m-series-e/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-11T09:58:10.495978-08:00"
-  },
-  {
-    "item": {
-      "company": "ZaiNar",
-      "amount": "$190.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "ZaiNar Raises $190M Series A2. ZaiNar raises $190M in a Series A2 round at a $3.5B valuation to scale its network-based spatial sensor technology for physical AI applications.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/zainar-raises-190m-series-a2/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-11T09:58:13.348326-08:00"
+    "remind_at": "2026-12-12T01:26:07.209613-08:00"
   }
 ]
