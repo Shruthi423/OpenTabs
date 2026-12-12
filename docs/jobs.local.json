@@ -1,5 +1,22 @@
 [
   {
+    "id": "3cdb9b92f0680e98bce2471cb7cc5da1",
+    "title": "Product Designer",
+    "company": "Granted",
+    "location": "New York, NY, US",
+    "salary": "$160,000 \u2013 $210,000 / yearly",
+    "url": "https://www.indeed.com/viewjob?jk=5a7d230de4cd5f8b",
+    "source": "Indeed",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "2026-12-10",
+    "priority": 3,
+    "first_seen": "2026-12-11T17:02:36.047277-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
     "id": "032fc7f04ca3919eaee64defba24adb3",
     "title": "Product Designer",
     "company": "Ironsite",
@@ -13851,40 +13868,6 @@
     "posted_at": "None",
     "priority": 1,
     "first_seen": "2026-11-10T17:04:24.555087-08:00",
-    "status": "active",
-    "jd": "yes"
-  },
-  {
-    "id": "075682ef8b94e069c9c1c7cc9e31af9d",
-    "title": "Visual Designer",
-    "company": "52 Limited",
-    "location": "San Francisco, CA",
-    "salary": "Not listed",
-    "url": "https://www.linkedin.com/jobs/view/4487866057",
-    "source": "Linkedin",
-    "is_new_grad": false,
-    "is_big_tech": false,
-    "founders": [],
-    "posted_at": "nan",
-    "priority": 1,
-    "first_seen": "2026-11-10T16:44:43.406339-08:00",
-    "status": "active",
-    "jd": "yes"
-  },
-  {
-    "id": "86cff40d8fcb372b9284feade6ade8a4",
-    "title": "UX/UI Designer",
-    "company": "The Select Group",
-    "location": "San Mateo, CA",
-    "salary": "Not listed",
-    "url": "https://www.linkedin.com/jobs/view/4487856852",
-    "source": "Linkedin",
-    "is_new_grad": false,
-    "is_big_tech": false,
-    "founders": [],
-    "posted_at": "nan",
-    "priority": 2,
-    "first_seen": "2026-11-10T16:44:41.606658-08:00",
     "status": "active",
     "jd": "yes"
   }
