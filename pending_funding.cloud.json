@@ -1,17 +1,32 @@
 [
   {
     "item": {
-      "company": "Karman Industries",
-      "amount": "$320.0M",
-      "stage": "Series B",
-      "investors": null,
+      "company": "World Mechanics Funding",
+      "amount": "$30.0M",
+      "stage": "Pre-Seed",
+      "investors": "Andreessen Horowitz&nbsp",
       "location": null,
-      "blurb": "Karman Industries Raises $320M Series B at $1.6B Valuation to Cool AI Data Centers - Wowtale. Karman Industries Raises $320M Series B at $1.6B Valuation to Cool AI Data Centers&nbsp;&nbsp;Wowtale",
+      "blurb": "World Mechanics Funding: $30M Pre-Seed Led by Andreessen Horowitz - AI Funding Tracker. World Mechanics Funding: $30M Pre-Seed Led by Andreessen Horowitz&nbsp;&nbsp;AI Funding Tracker",
       "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZEF4ZWtPZDBXR3c0NGt0NjZhNWdndktIcGhDeHk0NDZJN2dMT3hiWFZyNXE5UnpmM19pVU1XeWdiWjllWlliR2hjVGZHaTlOTzJF?oc=5",
-      "priority": 7
+      "source": "a16z (news)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xM0k3SEg5dmVURXdBbXpTbndRaVpYb19yelJEUnhESnB3Wi1vSVhQb1pZLTdmZm8tMHdSZjhPdG9iaUxzWHBmWmZOYXMtQ3YzMThIV2d5WXZnNGtJVlZMeXRMQQ?oc=5",
+      "priority": 13
     },
-    "remind_at": "2026-12-12T01:26:07.209613-08:00"
+    "remind_at": "2026-12-12T17:18:49.686137-08:00"
+  },
+  {
+    "item": {
+      "company": "Tacit Labs Funding",
+      "amount": "$48.0M",
+      "stage": "Series A",
+      "investors": "Sequoia and Andreessen Horowitz&nbsp",
+      "location": null,
+      "blurb": "Tacit Labs Funding: $48M Series A Led by Sequoia and Andreessen Horowitz - AI Funding Tracker. Tacit Labs Funding: $48M Series A Led by Sequoia and Andreessen Horowitz&nbsp;&nbsp;AI Funding Tracker",
+      "founders": [],
+      "source": "a16z (news)",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HUHdVMmsyM1lxMFNfRkktV2hyRk9DUk9GX0RHdUJyXzFsOC1zTkpEOWdQWHdOcjZ5aUc1R3RmS016T0ZsN3Q0WDJQSjlXbVhzaFBPNU1uVEtRQzZ3?oc=5",
+      "priority": 11
+    },
+    "remind_at": "2026-12-12T17:18:55.096983-08:00"
   }
 ]

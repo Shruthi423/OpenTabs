@@ -793,7 +793,7 @@
     "first_seen": "2026-09-24T13:38:16.127427-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T09:03:33.256996-08:00",
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
     "dead_strikes": 0
   },
   "73237cd9463700cf877546641409be1d": {
@@ -5222,7 +5222,7 @@
     "first_seen": "2026-10-20T07:30:08.050974-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
     "dead_strikes": 0
   },
   "73bb8859aa6e08d14494188e2f52ff7e": {
@@ -5243,7 +5243,7 @@
     "first_seen": "2026-10-20T07:30:09.646653-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
     "dead_strikes": 0
   },
   "f022810b16a990f72098b60b0d268194": {
@@ -5264,7 +5264,7 @@
     "first_seen": "2026-10-20T07:30:11.229244-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
     "dead_strikes": 0
   },
   "8904e028dd2c3772ce1663dff14b5d0d": {
@@ -5559,7 +5559,7 @@
     "first_seen": "2026-10-22T22:43:38.639493-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
     "dead_strikes": 0
   },
   "508ed83d316134eade8d04ec9fadffb0": {
@@ -5747,7 +5747,7 @@
     "first_seen": "2026-10-25T05:17:27.422964-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
     "dead_strikes": 0
   },
   "7e8795acc196ad3be68cf32f2b627cc7": {
@@ -9958,7 +9958,7 @@
     "first_seen": "2026-11-11T11:05:42.002567-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T00:11:38.349381-08:00",
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
     "dead_strikes": 0
   },
   "103fa371fac327049236648f23181023": {
@@ -14968,10 +14968,10 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-08T21:16:20.049111-08:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 2
   },
   "68823971b93f1dc847b9a6f2fc455f9a": {
     "id": "68823971b93f1dc847b9a6f2fc455f9a",
@@ -15243,7 +15243,8 @@
     "first_seen": "2026-12-08T21:16:43.565956-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00"
   },
   "e45b00fbae164b4c9df4a282d870083a": {
     "id": "e45b00fbae164b4c9df4a282d870083a",
@@ -15262,7 +15263,9 @@
     "priority": 4,
     "first_seen": "2026-12-08T21:16:45.418192-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "56e1c2b96c913325c20d670b73809bb9": {
     "id": "56e1c2b96c913325c20d670b73809bb9",
@@ -15282,7 +15285,9 @@
     "first_seen": "2026-12-08T21:16:47.275848-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "e2e1b86f82f06b8e945340d647e76491": {
     "id": "e2e1b86f82f06b8e945340d647e76491",
@@ -15302,7 +15307,9 @@
     "first_seen": "2026-12-08T21:16:49.140128-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "b075ce50e882f5c8443d4973b3a3257f": {
     "id": "b075ce50e882f5c8443d4973b3a3257f",
@@ -15321,7 +15328,9 @@
     "priority": 5,
     "first_seen": "2026-12-08T21:16:51.004523-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 1
   },
   "7ecedeb280432d89db58a4dc91824222": {
     "id": "7ecedeb280432d89db58a4dc91824222",
@@ -15341,7 +15350,9 @@
     "first_seen": "2026-12-08T21:16:52.859739-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "6b574aabaccd9f3c38eb77afd59f2a00": {
     "id": "6b574aabaccd9f3c38eb77afd59f2a00",
@@ -15361,7 +15372,9 @@
     "first_seen": "2026-12-08T21:17:20.202257-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "c26cbe06b3871811fa0a0d6ebba87b2b": {
     "id": "c26cbe06b3871811fa0a0d6ebba87b2b",
@@ -15381,7 +15394,9 @@
     "first_seen": "2026-12-08T21:17:22.087850-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "fdd0cf2bf51d68e68b98a57034af523c": {
     "id": "fdd0cf2bf51d68e68b98a57034af523c",
@@ -15401,7 +15416,8 @@
     "first_seen": "2026-12-08T21:17:23.832272-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00"
   },
   "73bdba7b61aa0db13b4a15eedd39b0ef": {
     "id": "73bdba7b61aa0db13b4a15eedd39b0ef",
@@ -15420,7 +15436,9 @@
     "priority": 3,
     "first_seen": "2026-12-08T21:17:25.691516-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 1
   },
   "f5b198f6fbbf925c92955b80c9c2e36e": {
     "id": "f5b198f6fbbf925c92955b80c9c2e36e",
@@ -15439,7 +15457,9 @@
     "priority": 3,
     "first_seen": "2026-12-08T21:17:27.551683-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "5e61772b7d825f3627e46df366e05234": {
     "id": "5e61772b7d825f3627e46df366e05234",
@@ -15459,7 +15479,9 @@
     "first_seen": "2026-12-08T21:17:29.327386-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "62879e750a3b18a132e722e444648653": {
     "id": "62879e750a3b18a132e722e444648653",
@@ -15478,7 +15500,9 @@
     "priority": 3,
     "first_seen": "2026-12-08T21:17:31.052873-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "995dc02a56bf3fc781a3912368b63e8b": {
     "id": "995dc02a56bf3fc781a3912368b63e8b",
@@ -15498,7 +15522,9 @@
     "priority": 1,
     "first_seen": "2026-12-08T21:18:02.746968-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "da79dc62b2b0a9fa1cdad77acdfa55f8": {
     "id": "da79dc62b2b0a9fa1cdad77acdfa55f8",
@@ -15517,7 +15543,9 @@
     "priority": 4,
     "first_seen": "2026-12-09T11:14:42.730714-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "b1e10154170fb9a9c22d5d74dc909570": {
     "id": "b1e10154170fb9a9c22d5d74dc909570",
@@ -15536,7 +15564,9 @@
     "priority": 5,
     "first_seen": "2026-12-09T11:14:44.209210-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "07e9635a501d2a0f20954b45ee21167d": {
     "id": "07e9635a501d2a0f20954b45ee21167d",
@@ -15555,7 +15585,9 @@
     "priority": 5,
     "first_seen": "2026-12-09T11:14:45.783296-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "dead_strikes": 0
   },
   "5b0c84a5d65ebc8a2ade99000c983c89": {
     "id": "5b0c84a5d65ebc8a2ade99000c983c89",
@@ -15726,6 +15758,25 @@
     "posted_at": "10h",
     "priority": 5,
     "first_seen": "2026-12-11T09:27:25.807134-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "ddac09141fe78649014a113962eb0248": {
+    "id": "ddac09141fe78649014a113962eb0248",
+    "title": "Product Designer, Growth",
+    "company": "Anthropic",
+    "location": "Remote",
+    "salary": "$305,000",
+    "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+    "source": "WeWorkRemotely",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "Headquarters: New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA\n\n\nAbout Anthropic\nAnthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole.",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-12T16:48:26.913165-08:00",
     "status": "active",
     "applied_at": null
   }
