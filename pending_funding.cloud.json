@@ -1,1 +1,107 @@
-[]
+[
+  {
+    "item": {
+      "company": "Blynt",
+      "amount": "$6.0M",
+      "stage": "Pre-Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Blynt Raises $6M Pre-seed. Blynt raises $6M pre-seed round led by Daphni to scale its AI research lab and model factory for domain-specific voice technology.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/blynt-raises-6m-pre-seed/",
+      "priority": 10
+    },
+    "remind_at": "2026-12-14T15:36:11.919009-08:00"
+  },
+  {
+    "item": {
+      "company": "ClickHouse",
+      "amount": "$500.0M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "ClickHouse raises $500M at $25B valuation from Goldman Sachs. With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "founders": [],
+      "source": "TechCrunch Startups",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-14T15:36:15.079672-08:00"
+  },
+  {
+    "item": {
+      "company": "Kara",
+      "amount": "$8.2M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Kara raises $8.2M to cool AI chips with lab-grown diamonds. Cooling AI chips has become one of the industry\u2019s most stubborn and expensive bottlenecks.",
+      "founders": [],
+      "source": "TechCrunch Startups",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-14T15:36:18.078962-08:00"
+  },
+  {
+    "item": {
+      "company": "Stag",
+      "amount": "$10.2M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Stag raises $10.2M to simulate code changes before they cause outages. Change simulation startup Stag, which offers a platform that predicts the side effects of code changes before they reach production, today announced that it has raised $10.2 million in new funding. Based in Orlando, Florida, Stag is targeting the infrastructure incidents and outages that can follow an unsafe change to a cloud environment. Its platform [&#8230;]\nThe post Stag raises $10.2M to simulate code changes before they ",
+      "founders": [],
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/14/stag-raises-10-2m-to-simulate-code-changes-before-they-cause-outages/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-14T15:36:20.944972-08:00"
+  },
+  {
+    "item": {
+      "company": "House Dems",
+      "amount": "$4.0M",
+      "stage": null,
+      "investors": null,
+      "location": "New York",
+      "blurb": "Scoop: House Dems hit with early pressure for AI crackdown. An AI safety group is going straight to the home districts of powerful incoming House Democrats with ads urging them to impose a freeze on AI development, Axios has learned. Why it matters: Democrats embraced a populist message on AI in the midterms. Now Guardrails Action is turning that back on them \u2014 using warnings from Sam Altman, Elon Musk and Dario Amodei to make its case.The spot, which was first shared with Axios, features the th",
+      "founders": [],
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze",
+      "priority": 3
+    },
+    "remind_at": "2026-12-14T15:36:27.072349-08:00"
+  },
+  {
+    "item": {
+      "company": "ContextPath",
+      "amount": "$6.5M",
+      "stage": null,
+      "investors": "DIG Ventures",
+      "location": null,
+      "blurb": "ContextPath Raises $6.5M in Funding. ContextPath raises $6.5M in funding led by DIG Ventures to scale its enterprise AI workflow automation and analysis platform.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/contextpath-raises-6-5m-other/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-14T15:36:29.913263-08:00"
+  },
+  {
+    "item": {
+      "company": "Halalbooking",
+      "amount": "$2.0M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Halalbooking Raises $2M Growth Capital. Halalbooking raises $2M in growth capital from Capital Mills and angel investors to expand its AI-driven travel platform into new global markets.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/halalbooking-raises-2m-growth-capital/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-14T15:36:32.970872-08:00"
+  }
+]

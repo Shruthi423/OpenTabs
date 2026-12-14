@@ -206,8 +206,8 @@
     "first_seen": "2026-09-22T03:22:20.802879-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
+    "dead_strikes": 1
   },
   "887aef28ce44fa80a1ab1a3add2580fc": {
     "id": "887aef28ce44fa80a1ab1a3add2580fc",
@@ -311,7 +311,7 @@
     "first_seen": "2026-09-22T03:22:29.873420-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "7b6bee2ac981bf3153494d6365160faa": {
@@ -982,7 +982,7 @@
     "first_seen": "2026-09-25T16:29:08.186164-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "0b53bb078bcdfad538d6de9257c13b28": {
@@ -1254,7 +1254,7 @@
     "first_seen": "2026-09-28T07:30:18.258984-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "e76650ece293922318a5eadc9c094b26": {
@@ -1275,7 +1275,7 @@
     "first_seen": "2026-09-28T07:30:19.990583-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "6c3a52498c4ad099793ed7e06805fb0e": {
@@ -2828,10 +2828,10 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-10-05T09:00:04.083004-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
+    "dead_strikes": 2
   },
   "90187358971f9219bf46156b1f1d8acb": {
     "id": "90187358971f9219bf46156b1f1d8acb",
@@ -2914,7 +2914,7 @@
     "first_seen": "2026-10-05T09:00:39.977968-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "d6dc85cac0cb653d5b7fe56ef240f7d5": {
@@ -2935,7 +2935,7 @@
     "first_seen": "2026-10-05T09:00:41.743611-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "b37e39d5902f3b50b074509261f1d9ad": {
@@ -2956,7 +2956,7 @@
     "first_seen": "2026-10-05T09:00:43.492310-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "fe3385b653b77c1c26ee1d2e92f08f68": {
@@ -5474,7 +5474,7 @@
     "first_seen": "2026-10-21T17:54:46.881691-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "388f65e6caca8f5fd8db3f9552199750": {
@@ -5664,7 +5664,7 @@
     "first_seen": "2026-10-23T17:59:22.237669-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "139211385ce3288c9dc4583dee842789": {
@@ -5766,10 +5766,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-10-25T14:59:04.924420-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
+    "dead_strikes": 2
   },
   "71e991b485b62642178461645d53cdee": {
     "id": "71e991b485b62642178461645d53cdee",
@@ -5789,7 +5789,7 @@
     "first_seen": "2026-10-26T08:10:41.885281-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00"
+    "checked_at": "2026-12-14T15:04:34.041499-08:00"
   },
   "9ccd5a012ce8c9e17ea05b0db523c8b3": {
     "id": "9ccd5a012ce8c9e17ea05b0db523c8b3",
@@ -5809,7 +5809,7 @@
     "first_seen": "2026-10-26T08:10:43.341456-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "5296cd67050c80fdee50789e37551c8b": {
@@ -6483,7 +6483,7 @@
     "first_seen": "2026-10-28T09:37:20.570194-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T15:15:11.118013-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "1e539fe9661fdbfcc29563a84c527ed9": {
@@ -6504,7 +6504,7 @@
     "first_seen": "2026-10-28T09:37:22.125856-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T15:15:11.118013-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "4e13d58f228b116146174bc7d6a3035c": {
@@ -6881,7 +6881,7 @@
     "first_seen": "2026-10-31T05:22:31.031190-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T15:15:11.118013-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "63373989cba22aef25c735a5a0f1564f": {
@@ -6902,7 +6902,7 @@
     "first_seen": "2026-10-31T10:19:25.739165-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T15:15:11.118013-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "223c2cbb71d3560ceec48e3d2fbd0d18": {
@@ -11860,7 +11860,7 @@
     "first_seen": "2026-11-18T10:33:07.819273-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T15:15:11.118013-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "238f65a5c0fb36f393af19d6beb99582": {
@@ -11881,7 +11881,7 @@
     "first_seen": "2026-11-18T10:33:09.451795-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T15:15:11.118013-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "c2834e043a34c7a93b890f6efe28906e": {
@@ -13356,7 +13356,7 @@
     "first_seen": "2026-11-26T11:12:57.783288-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T15:15:11.118013-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "c6bd79112ee17901420fca73941feb25": {
@@ -13377,7 +13377,7 @@
     "first_seen": "2026-11-26T11:12:59.441863-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T15:15:11.118013-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "ca42d595d96270dc90f46f37b5c28d44": {
@@ -13398,7 +13398,7 @@
     "first_seen": "2026-11-26T11:13:01.369313-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T15:15:11.118013-08:00",
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
     "dead_strikes": 0
   },
   "7b099e3323ebe0a2e98e5627847d753b": {
@@ -15754,7 +15754,8 @@
     "priority": 5,
     "first_seen": "2026-12-11T09:27:24.096635-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-14T15:04:34.041499-08:00"
   },
   "a59c3c023da07f2baa78bc9d0739d665": {
     "id": "a59c3c023da07f2baa78bc9d0739d665",
@@ -15773,7 +15774,9 @@
     "priority": 5,
     "first_seen": "2026-12-11T09:27:25.807134-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-14T15:04:34.041499-08:00",
+    "dead_strikes": 0
   },
   "ddac09141fe78649014a113962eb0248": {
     "id": "ddac09141fe78649014a113962eb0248",
@@ -15863,7 +15866,7 @@
     "is_big_tech": false,
     "visa": null,
     "founders": [],
-    "description": "",
+    "description": "Highbeam is building the future of business banking and cash management.\nOur platform combines AI agents, automated financial workflows, and integrated financial products that save brands time and money.\nCustomers have generated billions in sales and include well-known brands such as Cuts , Tushy , Rocco , Sabah , Still Here , Alice Mushrooms , Original Grain , birddogs , and more.\nOur team includes alumni of Shopify, Square, Toast, Rippling, and McKinsey.\nWe\u2019ve raised $42M in equity from Acrew, FirstMark, Mayfield, and Two Sigma Ventures.\nAbout this role\nWe're hiring a brand and motion designer to build Highbeam's visual identity from the ground up \u2014 and make it move. You'll work closely product and GTM and work alongside our founders on how the company presents itself. This is a full-stack brand role. Identity, campaigns, motion, illustration: you define them, systematize them, and ship them yourself. Since we've never hired for this role before we're hoping this to be a contract to start engagement with the hopes of it converting to full time. Which also means we're open to remote candidates as well but would prefer in person.\nWhat you'll work on\nThe brand. Highbeam is a serious financial platform that doesn't yet look like one. You'll help build and maintain the identity from the foundations \u2014 type, color, logo, illustration, the visual expression of our voice and turn it into guidelines and kits the rest of the team can actually use without asking you first.\n\nMarketing surfaces . highbeam.co , launch campaigns, lifecycle email, social, paid creative, sales and event collateral. You'll take concepts from idea to shipped, and bring in external partners when the work is bigger than one person.\n\nMotion. Launch films and social video on the marketing side; transitions, empty states, onboarding, and Luma's thinking states on the product side. You'll define how Highbeam moves and hand production-ready assets to engineering.\n\nIllustration and 3D. Cash flow, working capital, ad spend, an AI analyst reasoning about someone's money \u2014 abstract concepts that need a visual language before they're understandable. You'll build the system that explains them.\n\nWho you are\n4+ years in brand design, graphic design, or art direction, ideally on consumer or modern tech brands. We're open to a wide range of experiences and seniority for the right talent.\n\nA portfolio with exceptional visual execution across surfaces \u2014 web, mobile, social, email, print. A portfolio is required; applications without one won't be reviewed.\n\nObsessive about fundamentals: type, layout, color, composition, hierarchy \u2014 and able to apply them across disciplines rather than only the one you trained in.\n\nReal motion chops. After Effects, Cavalry, Rive, or equivalent, with comfort shipping to an engineering team and responding to format, sizing, and performance requirements.\n\nYou'll thrive at Highbeam if...\nYou love working in-person with a high-performing team\n\nYou enjoy working in an idea-meritocratic, low-ego environment\n\nYou are proactive and self-directed, and you excel in ambiguous, fast moving environments\n\nYou care about delivering a polished customer experience\n\nBonus: You have experience working in fintech, AI or early-stage startups",
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-13T21:12:36.334459-08:00",
@@ -15882,7 +15885,7 @@
     "is_big_tech": true,
     "visa": null,
     "founders": [],
-    "description": "",
+    "description": "-Define end-to-end design solutions through detailed user flows, information architecture, wireframes, user interface, and interaction design.\n-Collaborate with cross-functional teams to translate business requirements into technical design solutions.\n-Work with user research to validate solutions iteratively and address feedback.\n-Develop storyboards, wireframes, mockups, and prototypes that effectively communicate interaction and design intent.\n-Deliver high-fidelity visual designs with precise specifications, ensuring consistency in spacing, typography, and layout.\nRequirements\nQualifications\nMust have a Master's degree or foreign equivalent degree in Design (any), Arts, User Experience, Information Technology, Human-Computer Interaction or a related field, and 1 year of related work experience; OR a Bachelor's degree or foreign equivalent degree in Design (any), Arts, User Experience, Information Technology, Human-Computer Interaction or a related field, and 3 years of related work experience.\nOf the required experience, must have 1 year of experience in each of the following:\n-Performing product refinement by designing and conducting usability research and consolidating results into actionable insights;\n-Defining product requirements and optimizing product user experience (UX) by collecting user pain points, reviewing competitor analysis, and analyzing user needs;\n-Using Figma throughout all stages of product design, including creating user flows, high-fidelity user interfaces, and interactive prototypes; and\n-Facilitating design guidelines to improve product consistency and increase product brand awareness.\nTikTok is committed to creating an inclusive space where employees are valued for their skills, experiences, and unique perspectives. Our platform connects people from across the globe and so does our workplace. At TikTok, our mission is to inspire creativity and bring joy. To achieve that goal, we are committed to celebrating our diverse voices and to creating an environment that reflects the many communities we reach. We are passionate about this and hope you are too.\nTikTok is committed to providing reasonable accommodations in our recruitment processes for candidates with disabilities, pregnancy, sincerely held religious beliefs or other reasons protected by applicable laws. If you need assistance or a reasonable accommodation, please reach out to us at https://tinyurl.com/RA-request\n\u3010For Pay Transparency\u3011Compensation Description (Annually)\nThe base salary range for this position in the selected city is $102600 - $143640 annually. \u200b\nCompensation may vary outside of this range depending on a number of factors, including a candidate\u2019s qualifications, skills, competencies and experience, and location. Base pay is one part of the Total Package that is provided to compensate and recognize employees for their work, and this role may be eligible for additional discretionary bonuses/incentives, and restricted stock units. \u200b\nBenefits may vary depending on the nature of employment and the country work location. Employees have day one access to medical, dental, and vision insurance, a 401(k) savings plan with company match, paid parental leave, short-term and long-term disability coverage, life insurance, wellbeing benefits, among others. Employees also receive 10 paid holidays per year, 10 paid sick days per year and 17 days of Paid Personal Time (prorated upon hire with increasing accruals by tenure). \u200b\nThe Company reserves the right to modify or change these benefits programs at any time, with or without notice. \u200b\nFor Los Angeles County (unincorporated) Candidates: \u200b\nQualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws including the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Our company believes that criminal history may have a direct, adverse and negative relationship on the following ",
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-12-13T21:12:38.080623-08:00",
@@ -15901,7 +15904,7 @@
     "is_big_tech": true,
     "visa": null,
     "founders": [],
-    "description": "",
+    "description": "share Share UX Researcher, Accounts and Ecosystem\nX Note: By applying to this position you will have an opportunity to share your preferred working location from the following: Mountain View, CA, USA; New York, NY, USA .\nMinimum qualifications:\nBachelor's degree or equivalent practical experience.\n6 years of experience of experience in an applied research setting (e.g., product or academic), or similar.\nExperience with research methods (e.g., usability, studies, contextual inquires, 1:1 interviews, unmoderated research studies).\nExperience conducting end-to-end product research across foundational, iterative, and evaluative phases.\nExperience delivering research insights to cross-functional product, design, or engineering teams.\nPreferred qualifications:\nMaster's degree or PhD in Human-Computer Interaction, Cognitive Science, Statistics, Psychology, Anthropology, or related field.\n5 years of experience conducting UX research on products and working with executive leadership (e.g., Director level and above).\n3 years of experience managing projects, and working in a large, matrixed organization.\nExperience conducting UX research on enterprise, B2B, or educational technology (EdTech) platforms with K\u201312 or higher education institutions.\nExperience evaluating generative AI products using large-scale surveys and mixed-methods evaluation frameworks.\nAt Google, we \"Focus on the user and all else will follow.\" As a User Experience Researcher (UXR), you make this possible. You will join our multi-disciplinary UX team, collaborating with Engineering and Product Management, to gather insights and create industry-leading products.\nYou\u2019ll play a critical role in helping your team understand user needs and will drive impact at all stages of product development, ensuring products are useful, usable, and helpful. You will explore user behaviors and motivations by conducting primary research, including: field studies, interviews, diary studies, ethnography, surveys, usability testing, and logs analysis. You will also grow within a supportive UXR community offering mentorship, regular meetups, and exclusive internal tools.\nAs a Senior UX Researcher for Google for Education, you will lead strategic, foundational, and evaluative research across Google Workspace for Education, serving more than 170 million students, educators, and administrators in K\u201312 and higher education worldwide. Working in a complex, dynamic environment, you will drive research across two core pillars: reinforcing institutional trust, including IT administration, privacy, compliance, student safety, cross-account management, and educator and administrator AI controls; and enabling seamless teaching and learning integrations across Gemini, Workspace, Search, NotebookLM, Learning Management Systems (LMS), student information systems, and third-party tools. You will apply qualitative and quantitative methodologies to translate user evidence into actionable product strategies in partnership with UX Design, Product Management, Engineering, Data Science, Legal, Privacy, Trust and Safety, and partner teams across Google.\nGoogle plays an important role in education around the world \u2013 with hundreds of millions of students using Google Classroom, Google Workspace, Chromebooks, YouTube, and more. In addition to powering these core products, we\u2019re experimenting with new tools to advance the boundaries of how education leaders understand and guide their schools, staff, and students.\nFor more information, see the Google for Education site .\nIndividual pay is determined by factors including job-related skills, experience, and relevant education or training.\nUS: $159000 - $230000 (USD) + 15% bonus target + equity + benefits\nDesign and execute foundational, iterative, and evaluative mixed-methods studies (e.g., interviews, field research, surveys, usability tests) with IT administrators, educators, and students.\nUncover user needs and constraints across K\u201312 and higher education for AI contr",
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-12-13T21:12:39.861828-08:00",
@@ -15983,7 +15986,7 @@
     "first_seen": "2026-12-13T21:12:47.044028-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "21b0434d31ee000645bf26423605ceee": {
     "id": "21b0434d31ee000645bf26423605ceee",
@@ -16022,7 +16025,7 @@
     "first_seen": "2026-12-13T21:12:50.693550-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "ed3fd2c1b51479823d0f5c79d163dfb4": {
     "id": "ed3fd2c1b51479823d0f5c79d163dfb4",
@@ -16042,7 +16045,7 @@
     "first_seen": "2026-12-13T21:12:52.591414-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "d2fde618398ed827f1e33f9d5c809778": {
     "id": "d2fde618398ed827f1e33f9d5c809778",
@@ -16100,7 +16103,7 @@
     "first_seen": "2026-12-13T21:12:58.192970-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "b5a20ac77f5de2617e25be764137d1c2": {
     "id": "b5a20ac77f5de2617e25be764137d1c2",
@@ -16139,7 +16142,7 @@
     "first_seen": "2026-12-13T21:13:01.820480-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "b803827e2a9df57e69adcad06d4d5490": {
     "id": "b803827e2a9df57e69adcad06d4d5490",
@@ -16159,7 +16162,7 @@
     "first_seen": "2026-12-13T21:13:03.693397-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "d08bc184d4a7c4f6779a99ffacff2edd": {
     "id": "d08bc184d4a7c4f6779a99ffacff2edd",
@@ -16217,7 +16220,7 @@
     "first_seen": "2026-12-13T21:13:09.464231-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "fb8e1c81429855f0cd57406206a44b14": {
     "id": "fb8e1c81429855f0cd57406206a44b14",
@@ -16294,6 +16297,348 @@
     "first_seen": "2026-12-13T21:13:41.414560-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
+  },
+  "8e2f0ffe902df842751d1524ee1839f8": {
+    "id": "8e2f0ffe902df842751d1524ee1839f8",
+    "title": "Product Designer 1",
+    "company": "Garmin International, Inc.",
+    "location": "Olathe, United States",
+    "salary": "Not listed",
+    "url": "https://careers.garmin.com/jobs/19863?",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "OverviewWe are seeking a full-time Product Designer 1 at Garmin's U.S. headquarters in the Greater Kansas City area. In this role, you will be responsible for understanding fundamental usability and user centered design principals to guide software user interface development for various products wit",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-14T15:05:21.320342-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "5008b1714d9e8dba65c664fbc407e87f": {
+    "id": "5008b1714d9e8dba65c664fbc407e87f",
+    "title": "Forward Deployed UX Designer",
+    "company": "Air AI",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://job-boards.greenhouse.io/air/jobs/4472587009",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Job DescriptionAs a Forward Deployed UX Designer, you will embed directly with our customers in the field to understand in detail their mission and how they evaluate continuous readiness. You will do that through a deep understanding of the end-user's jobs, problems, needs, and friction to achieve t",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-14T15:05:22.865404-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "15483d31d0c173225f4f95231951fde3": {
+    "id": "15483d31d0c173225f4f95231951fde3",
+    "title": "UI/UX Designer I",
+    "company": "Clearwater Analytics",
+    "location": "New York, United States",
+    "salary": "Not listed",
+    "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/en-US/Clearwater_Analytics_Careers/job/UI-UX-Designer-I_R12671",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Clearwater Analytics is a leading provider of web-based investment reporting and analytics solutions for institutional investors. We empower our clients with innovative technology to effectively manage their investment portfolios and make informed financial decisions. Our design team is committed to",
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-14T15:05:24.632239-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "0ef501c79fa6364f0e3e71a63781927c": {
+    "id": "0ef501c79fa6364f0e3e71a63781927c",
+    "title": "Product Designer",
+    "company": "Q2",
+    "location": "Austin / Charlotte / Cary /, United States",
+    "salary": "Not listed",
+    "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Product-Designer_REQ-13162",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "As passionate about our people as we are about our mission.Why Join Q2?Q2 is a leading provider of digital banking and lending solutions to banks, credit unions, alternative finance companies, and fintechs in the U.S. and internationally. Our mission is simple: build strong and diverse communities t",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-14T15:05:26.359286-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "63586445d2c0c76146ee847578ccf131": {
+    "id": "63586445d2c0c76146ee847578ccf131",
+    "title": "User Experience Engineer Intern, PhD, Summer 2027",
+    "company": "Google",
+    "location": "Multiple, United States",
+    "salary": "Not listed",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/117572151191446214-user-experience-engineer-intern",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "Minimum qualifications:Currently pursuing a PhD degree in Computer Science, HCI, Design, or related technical field.Experience with JavaScript, HTML, and CSS.Experience in designing and implementing user interfaces (UIs).Preferred qualifications:Currently attending a degree program in the US and ava",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-14T15:05:27.978156-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "53f3cb2fa8e05ad90c67dd540181ac5a": {
+    "id": "53f3cb2fa8e05ad90c67dd540181ac5a",
+    "title": "UX/UI Designer",
+    "company": "Allego",
+    "location": "Waltham, United States",
+    "salary": "Not listed",
+    "url": "https://job-boards.greenhouse.io/allego/jobs/4547447009",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Allego is a rapidly growing SaaS technology company in the Boston area and creator of the market-leading Revenue Enablement Platform. Our technology helps Go-To-Market teams build the skills and access the knowledge they need to succeed in every selling situation.Allego has been named a Leader for 2",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-14T15:05:29.572752-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "66a086d07d349a93cd0274964c9dc04a": {
+    "id": "66a086d07d349a93cd0274964c9dc04a",
+    "title": "UX / Vehicle HMI / Human Factors Intern",
+    "company": "International Motors, LLC",
+    "location": "Lisle, United States",
+    "salary": "Not listed",
+    "url": "https://careers.international.com/jobs/62114?lang=en-us",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "International\u2019s HMI &amp; Ergonomics team has an integral role in the design and development of International\u2019s entire commercial vehicle portfolio. Focused on delivering industry-leading user experiences, designing highly usable and efficient physical &amp; digital user interfaces, and designing to",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-14T15:05:31.186416-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "4a8a8d78ab78552620a3312e48416a1f": {
+    "id": "4a8a8d78ab78552620a3312e48416a1f",
+    "title": "Product Designer",
+    "company": "nbound",
+    "location": "Remote (Atlanta)",
+    "salary": "Not listed",
+    "url": "https://nbound.io/careers/product-designer",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Make complex operational work feel clear. You will design the experiences used by owners, office teams, dispatchers, and technicians who need to make good decisions quickly.The opportunityOwn meaningful work for a product people rely on every day.Location: Remote / in Atlanta01 / The roleWork on pro",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-14T15:05:32.912492-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "51c6e2922b51d56c3a5e3acfb51ab356": {
+    "id": "51c6e2922b51d56c3a5e3acfb51ab356",
+    "title": "Product Designer/Product Experience Designer",
+    "company": "State Farm",
+    "location": "Bloomington, United States",
+    "salary": "Not listed",
+    "url": "https://jobs.statefarm.com/main/jobs/55864/job",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "OverviewBeing good neighbors \u2013 helping people, investing in our communities, and making the world a better place \u2013 is who we are at State Farm. It is at the core of how we operate and the reason for our success. We're moving with urgency to become a Next Gen Good Neighbor, with technology that stren",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-14T15:05:34.654022-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "ce899c895c9f0fc22fe474aa02f7a040": {
+    "id": "ce899c895c9f0fc22fe474aa02f7a040",
+    "title": "UX Designer - Guest",
+    "company": "Target",
+    "location": "Minneapolis, United States",
+    "salary": "Not listed",
+    "url": "https://corporate.target.com/jobs/w16/80/ux-designer-guest",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "The pay range is $75,400.00 - $135,700.00Pay is based on several factors which vary based on position. These include labor markets and in some instances may include education, work experience and certifications. In addition to your pay, Target cares about and invests in you as a team member, so that",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-14T15:05:36.239763-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "b89ee618090cd600b42552cd463cee7a": {
+    "id": "b89ee618090cd600b42552cd463cee7a",
+    "title": "Associate Product Designer",
+    "company": "Vcheck",
+    "location": "New York, United States",
+    "salary": "Not listed",
+    "url": "https://ats.rippling.com/vcheck/jobs/56d86966-8b12-4fc5-8464-e9f46096f401",
+    "source": "OpenDoors",
+    "is_new_grad": true,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About the roleWe are looking for an Associate Product Designer to join Vcheck\u2019s product team in New York City and help design the platforms our clients and internal teams use for background checks, due diligence, and investigations. This is an entry-level role for someone with internship experience",
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-14T15:05:37.981528-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "6987f24018c1e5998287df2a919dfa70": {
+    "id": "6987f24018c1e5998287df2a919dfa70",
+    "title": "Product Designer, New Grad",
+    "company": "Palantir Technologies",
+    "location": "London, United Kingdom",
+    "salary": "Not listed",
+    "url": "https://jobs.lever.co/palantir/76161763-bafa-4ebb-a2ce-2a25e315b7d7",
+    "source": "OpenDoors",
+    "is_new_grad": true,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "A World-Changing CompanyPalantir builds the world\u2019s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.Th",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-14T15:05:39.713407-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "e159c28ba7316228f8d5f5c7c00f1fae": {
+    "id": "e159c28ba7316228f8d5f5c7c00f1fae",
+    "title": "Activision 2027 Summer Internships - UI/UX Tech Design",
+    "company": "Raven Software",
+    "location": "Middleton, United States",
+    "salary": "Not listed",
+    "url": "https://careers.ravensoftware.com/job/RASOUSR028072EXTERNAL/Activision-2027-Summer-Internships-UI-UX-Tech-Design",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Activision is looking for talented and innovative students to join our teams for summer 2027. All interns will receive a meaningful project and an unparalleled experience. We\u2019ll provide the tools and resources you need to learn. The challenging and creative work you do throughout your internship wil",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-14T15:05:41.475295-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "15f22d0d23def56b675d0932b5846c5b": {
+    "id": "15f22d0d23def56b675d0932b5846c5b",
+    "title": "Product Design Intern, Human Interface",
+    "company": "Meta",
+    "location": "Seattle / Burlingame, United States",
+    "salary": "Not listed",
+    "url": "https://www.metacareers.com/profile/job_details/975658808735541",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "At Meta, we're shaping innovative experiences in service of giving people the power to build community and bring the world closer together. Our multidisciplinary design teams are creating new ways to help people connect, find communities and grow businesses.As a product design intern at Meta, you'll",
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-14T15:05:43.068508-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "b1ab60ca2f21361a5f034b890c8cbdd0": {
+    "id": "b1ab60ca2f21361a5f034b890c8cbdd0",
+    "title": "Praktikant User Experience Design & User Research (m/w/d)",
+    "company": "Thieme",
+    "location": "Remote (Erlangen)",
+    "salary": "Not listed",
+    "url": "https://jobs.thieme.com/Praktikant-User-Experience-Design-User-Research-mwd-de-j2142.html",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Deine Rolle &amp; Dein ImpactGemeinsam mit unseren UX-Designer*innen, Product Manager und Engineers bist du Teil eines crossfunktionalen Produktteams und unterst\u00fctzt dabei, Thieme Translate von einer fr\u00fchen Produktphase zu einer skalierbaren, nutzerzentrierten L\u00f6sung weiterzuentwickeln.Du gestaltest",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-14T15:05:44.816918-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "c5ab5c59d7addd0f25714f12341beec0": {
+    "id": "c5ab5c59d7addd0f25714f12341beec0",
+    "title": "UI/UX Designer, AI Agents and Platform",
+    "company": "See posting",
+    "location": "San Francisco Bay Area, CA",
+    "salary": "Not listed",
+    "url": "https://www.builtinsf.com/job/ui-ux-designer-ai-agents-and-platform/13342268",
+    "source": "BuiltIn SF",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Own the user experience for AI agents and an enterprise industrial platform, including conversational workflows, human-in-the-loop recommendations, dashboards, and design systems. Translate product concepts into production-ready designs, conduct research with technical users, and lead interaction an",
+    "posted_at": "Recently",
+    "priority": 1,
+    "first_seen": "2026-12-14T15:05:46.448314-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "444f42d350822a4a2633b3431e33cb07": {
+    "id": "444f42d350822a4a2633b3431e33cb07",
+    "title": "UX Designer II",
+    "company": "Expeditors",
+    "location": "Seattle, WA",
+    "salary": "$94,000 - $140,000",
+    "url": "https://uiuxjobsboard.com/job/1744726-ux-designer-ii-seattle-wa-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Company Description\n\u201cWe\u2019re not in the shipping business; we\u2019re in the information business\u201d -Peter Rose, Expeditors Founder\nGlobal supply chain management is what we do, but at the heart of Expeditors you will find professionalism, leadership, and a friendly environment, all of which foster an innovative, customer service-based approach to logistics.\n18,000 trained professionals\n350+ locations worldwide across 60+ countries\nFortune 500\nGlobally unified systems\nJob Description\nWhy This Role Matters\nAs a UX Designer II within Expeditors Global Technology, you will design user-centered experiences across digital products, platforms, and services. You will independently own end-to-end design for features and initiatives of moderate scope, from discovery and problem definition through design delivery and implementation support.\nYou will apply user research, interaction design, accessibility, and systems thinking to improve user experiences and business outcomes while identifying opportunities to improve usability within your product area.\nTeam and Technology\nYou will work closely with Technical Product Managers, engineers, business stakeholders, and other designers to define requirements, solve user problems, and deliver scalable solutions. As part of the UX team, you will contribute to design quality and team practices through design critique, mentoring, and pair designing. You will use modern design and prototyping tools, including Figma, and collaborate with engineering to deliver production-ready design artifacts.\nWhat Success Looks Like\nIndependently deliver user-centered designs for features and initiatives of moderate scope.\nImprove usability, accessibility, and consistency across digital experiences.\nTranslate user research and stakeholder input into actionable design improvements.\nDeliver scalable solutions aligned with user needs and business objectives.\nContribute to design quality, team practices, and successful implementation.\nKey Areas of Impact\nUser Research and Insights\nPlan and execute appropriately scoped research for moderately ambiguous problems.\nSynthesize research findings into actionable insights that inform design decisions.\nInteraction Design and Information Architecture\nOwn end-to-end interaction design for features of moderate scope within a product area.\nDesign workflows, wireframes, prototypes, and system states that reduce ambiguity and support implementation.\nVisual Design, UI Design, and Accessibility\nDeliver polished, production-ready designs aligned with design system standards and brand guidelines.\nApply accessibility best practices to create clear, usable, and consistent experiences.\nProduct Thinking and Strategy\nTranslate product goals and user needs into effective user experiences with minimal guidance.\nBalance user needs, business objectives, accessibility requirements, and technical constraints when making design decisions.\nCollaboration and Communication\nPartner with TPMs, engineers, stakeholders, and designers throughout the product lifecycle.\nCommunicate design decisions, requirements, and feedback while supporting implementation through timely clarification and iteration.\nSystems Thinking and Design Architecture\nUtilize the design system as the default approach when solving design problems.\nIdentify design system gaps and contribute to improvements that promote consistency through reusable patterns and components.\nTooling and Technical Fluency\nProduce implementation-ready artifacts, including specifications, annotations, and interaction behaviors.\nApply foundational front-end development knowledge and approved AI-enabled tools to improve design feasibility and productivity.\nLeadership and Influence\nProvide constructive feedback and share knowledge, lessons learned, and best practices with teammates.\nDemonstrate ownership, reliability, and accountability while contributing to improved team processes and design practices.\nLogistics Domain Knowledge and Data Literacy\nBuild working knowledge ",
+    "posted_at": "15h",
+    "priority": 3,
+    "first_seen": "2026-12-14T15:05:49.056673-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "40c0e599a073067583da652beee5c41f": {
+    "id": "40c0e599a073067583da652beee5c41f",
+    "title": "Technical UX Designer",
+    "company": "Electric Square",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1743326-remote-united-kingdom-technical-ux-designer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "At Electric Square, we understand that the worlds we build are pivotal to the success of our games and the enjoyment of our players. With our diverse portfolio, which includes acclaimed titles such as Tomb Raiders: Legacy of Atlantis, Diablo 4, Lords of the Fallen, Battlefield 2042, and several other exciting AAA console games currently in progress, we strive to deliver unforgettable gaming experiences.\nWe foster a unique studio culture that empowers and inspires our teams, ensuring that everyone feels motivated to bring their best ideas to life.\nWe can offer you an award-winning working environment. At Electric Square, we don't just accept difference, we celebrate it, we support it, and we thrive on it for the benefit of our employees, our products, and our community. Electric Square is proud to be an equal opportunity workplace.\nElectric Square is looking for an accomplished, enthusiastic, and self-motivated Technical UX Designer to join our Brighton-based team working on an exciting, critically acclaimed franchise. Applicants will need to be within 2 hours of the GMT time zone for this role.\nThe Role\nCandidates must have games experience\nWe are looking for a Technical UX Designer to join our team and help bring game features to life through a combination of UX design and hands-on in-engine implementation.\nThis is a hybrid design role for someone who enjoys working at the intersection of design and technology. You will have a strong understanding of user experience and a passion for implementing and refining features directly within the game engine.\nWhile this is not an engineering role, you will be comfortable working with visual scripting, data connections and in-engine tools, with no traditional coding requirements. You'll often be the final person to work on a feature before it reaches the player, ensuring it feels polished, intuitive and works as intended.\nKey Responsibilities\nDesign and implement engaging, intuitive user experiences within the game engine.\nSpend the majority of your time working directly in-engine, bringing UX designs and features to life.\nUse visual scripting and data connections to implement and refine gameplay and UI features.\nWork closely with UX Designers, UI Artists and Engineers to deliver high-quality player experiences.\nIdentify opportunities to improve game feel, usability, accessibility and overall player experience.\nDevelop creative solutions to complex design and implementation challenges.\nTake ownership of the final implementation and polish of features before they reach players.\nContribute to the wider UX design process, from initial concepts through to final implementation.\nWork as part of a collaborative UX pod, focusing on specific areas of the game's design.\nSkills and Experience\nExperience working in a UX Design role within the games industry.\nA good understanding of player experience, interaction design and usability.\nExperience working directly within a game engine, implementing and refining features.\nConfidence using visual scripting tools and working with data connections.\nAn interest in the technical side of game development and how design translates into the engine.\nStrong problem-solving skills and the ability to find creative solutions to design challenges.\nComfortable collaborating with multidisciplinary teams, particularly UX Designers, UI Artists and Engineers.\nA keen eye for detail and a passion for delivering polished player experiences.\nRole Information: EN\nStudio: Electric Square\nLocation: Europe, United Kingdom\nArea of Work: Art Services\nService Line: Create\nEmployment Type: Fixed Term Contract\nWorking Pattern: Remote",
+    "posted_at": "16h",
+    "priority": 5,
+    "first_seen": "2026-12-14T15:05:50.778420-08:00",
+    "status": "active",
+    "applied_at": null
   }
 }
