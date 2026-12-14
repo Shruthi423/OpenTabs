@@ -1,53 +1,393 @@
 [
   {
     "job": {
-      "title": "Product Designer at hyperexponential",
-      "company": "Unknown",
+      "title": "Highbeam is hiring for a position of Brand Designer in New York City, NY",
+      "company": "Highbeam",
       "location": "Remote",
-      "url": "https://remotefirstjobs.com/companies/hyperexponential/jobs/product-designer-898794",
+      "url": "https://dribbble.com/jobs/312221-Brand-Designer?source=feed",
       "salary": "See posting",
-      "description": "About hyperexponential (hx) At hyperexponential, we\u2019re building the AI-powered platform that enables the world\u2019s most critical decisions in a \u00a37 trillion industry, which risks to take, and how to price them. These are the decisions that shape real-world outcomes: whether rockets successfully launch\u2026",
+      "description": "",
       "posted_at": "Recently",
-      "source": "JobsCollider",
+      "source": "Dribbble",
       "relevant": true,
       "is_new_grad": false,
       "is_big_tech": false,
       "visa": null
     },
-    "remind_at": "2026-12-13T06:31:43.792642-08:00"
+    "remind_at": "2026-12-13T21:42:36.988520-08:00"
   },
   {
     "job": {
-      "title": "Brand Designer",
-      "company": "Quartermaster",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/quartermaster/8d6919a8-e89b-4a5f-bd2b-267cfe5d021a",
-      "salary": "Not listed",
-      "description": "ABOUT US: \n\nQuartermaster is building the world's most comprehensive maritime intelligence platform. Our SmartMast\u2122 system transforms commercial and civilian vessels into a persistent, distributed sensing network\u2014combining HD video, AI, radar, RF sensing, and AIS to deliver real-time maritime domain",
+      "title": "UX Designer (Multiple Positions)",
+      "company": "TikTok",
+      "location": "Seattle, WA",
+      "url": "https://lifeattiktok.com/search/7716689938318428421",
+      "salary": "See posting",
+      "description": "",
       "posted_at": "Recently",
-      "source": "Startups.Gallery",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": true,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:42:38.861414-08:00"
+  },
+  {
+    "job": {
+      "title": "UX Researcher, Accounts and Ecosystem",
+      "company": "Google",
+      "location": "New York City, NY",
+      "url": "https://google.com/about/careers/applications/jobs/results/125801809699578566?e=72477625",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": true,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:42:40.606908-08:00"
+  },
+  {
+    "job": {
+      "title": "Product Designer, Design AI",
+      "company": "Stripe",
+      "location": "United States",
+      "url": "https://stripe.com/jobs/search?gh_jid=8464591",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": true,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:42:42.352448-08:00"
+  },
+  {
+    "job": {
+      "title": "Product Designer, Revenue",
+      "company": "Stripe",
+      "location": "United States",
+      "url": "https://stripe.com/jobs/search?gh_jid=8448104",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": true,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:42:44.108224-08:00"
+  },
+  {
+    "job": {
+      "title": "UX Designer, Billing",
+      "company": "Google",
+      "location": "Mountain View, CA",
+      "url": "https://google.com/about/careers/applications/jobs/results/78542394756080326-ux-designer-billing",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": true,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:42:46.043636-08:00"
+  },
+  {
+    "job": {
+      "title": "UX Designer - Guest",
+      "company": "Target",
+      "location": "Minneapolis, MN",
+      "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Guest_R0000481680",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
       "relevant": true,
       "is_new_grad": false,
       "is_big_tech": false,
       "visa": null
     },
-    "remind_at": "2026-12-13T06:31:45.693001-08:00"
+    "remind_at": "2026-12-13T21:42:47.797957-08:00"
+  },
+  {
+    "job": {
+      "title": "UX Designer III",
+      "company": "Amazon",
+      "location": "Austin, TX",
+      "url": "https://amazon.jobs/en/jobs/10621979/ux-designer-iii-amz8698-15",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": true,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:42:49.693136-08:00"
+  },
+  {
+    "job": {
+      "title": "UX Designer",
+      "company": "Accenture",
+      "location": "New York City, NY",
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-One-Manhattan-West-Corp/UX-Designer_R00373254",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:42:51.591019-08:00"
+  },
+  {
+    "job": {
+      "title": "UX/UI Designer \u2013 Scientific Software",
+      "company": "Agilent",
+      "location": "Santa Clara, CA",
+      "url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/UX-UI-Designer---Scientific-Software_4040197",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:42:53.528207-08:00"
+  },
+  {
+    "job": {
+      "title": "UX Researcher II",
+      "company": "Amazon",
+      "location": "Sunnyvale, CA",
+      "url": "https://amazon.jobs/en/jobs/10620938/ux-researcher-ii-amz27151-5",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": true,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:42:55.424879-08:00"
+  },
+  {
+    "job": {
+      "title": "Visual Designer",
+      "company": "Verkada",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5317478007",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:42:57.192352-08:00"
+  },
+  {
+    "job": {
+      "title": "Visual Designer",
+      "company": "EF Education First",
+      "location": "Boston, MA",
+      "url": "https://fa-evad-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4126",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:42:59.073569-08:00"
+  },
+  {
+    "job": {
+      "title": "Early Career UX/ UI Designer",
+      "company": "TP-Link",
+      "location": "Irvine, CA",
+      "url": "https://tplink.wd503.myworkdayjobs.com/External/job/Irvine-California/Early-Career-UX--UI-Designer_R26_0000000183-7",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": true,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:43:00.819949-08:00"
+  },
+  {
+    "job": {
+      "title": "UI/UX Designer I",
+      "company": "Clearwater Analytics",
+      "location": "New York City, NY",
+      "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/UI-UX-Designer-I_R12671",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:43:02.692881-08:00"
+  },
+  {
+    "job": {
+      "title": "UX Designer - Design Systems & Accessibility - Federal Civilian",
+      "company": "Unisys",
+      "location": "Remote",
+      "url": "https://unisys.wd5.myworkdayjobs.com/External/job/Remote-PA-United-States-of-America/UX-Designer---Design-Systems---Accessibility---Federal-Civilian_REQ577586-1",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:43:04.654507-08:00"
   },
   {
     "job": {
       "title": "Product Designer",
-      "company": "Mem0",
-      "location": "San Francisco Bay Area",
-      "url": "https://jobs.ashbyhq.com/mem0/454425e5-17aa-450f-ac3d-b7ebae8d8e5b",
-      "salary": "Not listed",
-      "description": "ABOUT MEM0\n\nMost AI forgets you the moment the conversation ends. Mem0 is the memory layer that fixes that. Long-term memory that lets an agent remember what was said, learn from it, and build real context over time. It is the difference between a chatbot and something that actually knows you.\n\nMore",
+      "company": "Tools for Humanity",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/tools%20for%20humanity/6af9c2c6-1ab3-47a2-a9f5-d02eb70975c9",
+      "salary": "See posting",
+      "description": "",
       "posted_at": "Recently",
-      "source": "Startups.Gallery",
+      "source": "UX Jobs (Substack)",
       "relevant": true,
       "is_new_grad": false,
       "is_big_tech": false,
       "visa": null
     },
-    "remind_at": "2026-12-13T06:31:47.439927-08:00"
+    "remind_at": "2026-12-13T21:43:06.541663-08:00"
+  },
+  {
+    "job": {
+      "title": "UX Designer II, Global Technology",
+      "company": "Expeditors",
+      "location": "Seattle, WA",
+      "url": "https://jobs.smartrecruiters.com/Expeditors/744000166083019",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:43:08.463675-08:00"
+  },
+  {
+    "job": {
+      "title": "Product Designer",
+      "company": "Q2",
+      "location": "Austin, TX",
+      "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Product-Designer_REQ-13162",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:43:10.389033-08:00"
+  },
+  {
+    "job": {
+      "title": "Brand Designer",
+      "company": "Vizcom",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/vizcom/476a3300-f0e8-4ad2-b722-72c33c8fa564",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:43:12.272965-08:00"
+  },
+  {
+    "job": {
+      "title": "Brand Designer",
+      "company": "Pulley",
+      "location": "New York City, NY",
+      "url": "https://jobs.ashbyhq.com/withpulley/21de7914-a1d8-4497-9552-d3369165ed44",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:43:38.651164-08:00"
+  },
+  {
+    "job": {
+      "title": "Associate UI/UX Designer",
+      "company": "Konrad",
+      "location": "New York City, NY",
+      "url": "https://konrad.com/careers/job/associate-ui-ux-designer_8227184003",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": true,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:43:40.414180-08:00"
+  },
+  {
+    "job": {
+      "title": "Brand Designer II/III",
+      "company": "OU Health",
+      "location": "Oklahoma City, OK",
+      "url": "https://oumedicine.wd5.myworkdayjobs.com/OUHealthCareers/job/Oklahoma-City/Brand-Designer_R0070965",
+      "salary": "See posting",
+      "description": "",
+      "posted_at": "Recently",
+      "source": "UX Jobs (Substack)",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-13T21:43:42.326869-08:00"
   }
 ]
