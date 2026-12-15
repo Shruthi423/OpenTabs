@@ -204,10 +204,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-09-22T03:22:20.802879-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-14T15:04:34.041499-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
+    "dead_strikes": 2
   },
   "887aef28ce44fa80a1ab1a3add2580fc": {
     "id": "887aef28ce44fa80a1ab1a3add2580fc",
@@ -332,7 +332,7 @@
     "first_seen": "2026-09-22T08:06:15.879288-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T07:56:04.501544-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "fa820d51c5a65e0ea834ce6669bb3543": {
@@ -353,7 +353,7 @@
     "first_seen": "2026-09-22T08:06:17.569451-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T07:56:04.501544-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "fe6321fc181e5be2bf77cd3a37c33b97": {
@@ -374,7 +374,7 @@
     "first_seen": "2026-09-22T08:06:19.160001-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T07:56:04.501544-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "10f8ad78623cfa0a4596ebd90a2efde2": {
@@ -395,7 +395,7 @@
     "first_seen": "2026-09-22T08:06:21.361538-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T07:56:04.501544-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "0423a63376758c2fbb85b86765a34695": {
@@ -1296,7 +1296,7 @@
     "first_seen": "2026-09-28T07:30:21.885321-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T07:56:04.501544-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "0edd26887dd7afeebb35a77c1642e622": {
@@ -1338,7 +1338,7 @@
     "first_seen": "2026-09-28T07:30:27.260693-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T07:56:04.501544-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "57567fa3eddf0987857bb972b5e1bbe8": {
@@ -1359,7 +1359,7 @@
     "first_seen": "2026-09-28T07:30:29.169716-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T07:56:04.501544-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "77a87c4f375af3b9080eaa27fe93ddf0": {
@@ -2977,7 +2977,7 @@
     "first_seen": "2026-10-05T09:00:45.382936-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T07:56:04.501544-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "7a8815a727eb4ec7c0bd98a91ceb521e": {
@@ -3123,7 +3123,7 @@
     "first_seen": "2026-10-06T08:57:07.806601-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T07:56:04.501544-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "b2a4ea9a7c95f5fcf8390dd0ea93d17e": {
@@ -3144,7 +3144,7 @@
     "first_seen": "2026-10-06T08:57:09.597537-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T07:56:04.501544-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "c04435f2b60249b8547190b392c4aea6": {
@@ -3438,7 +3438,7 @@
     "first_seen": "2026-10-07T21:00:43.121369-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T07:56:04.501544-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "ca861399d7d29ce5287a6adc986a1c49": {
@@ -5830,7 +5830,7 @@
     "first_seen": "2026-10-26T08:10:45.003409-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "968f91f91690a3c1b760c3856fa85416": {
@@ -5851,7 +5851,7 @@
     "first_seen": "2026-10-26T08:10:46.566924-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "f3f9e039f96bfc65a334e5483c67e66b": {
@@ -5872,7 +5872,7 @@
     "first_seen": "2026-10-26T08:10:48.096346-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "b5f3d29a9827c46e7f197cf812a07b7c": {
@@ -5914,7 +5914,7 @@
     "first_seen": "2026-10-26T08:10:52.572360-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "b300d802e5f79098f03b978fc152d66f": {
@@ -5935,7 +5935,7 @@
     "first_seen": "2026-10-26T08:10:54.257462-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "695f8f2b87d9d6cdd6a98db456c2b66f": {
@@ -5956,7 +5956,7 @@
     "first_seen": "2026-10-26T08:10:55.985407-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "518bd5ab38d7078c6b886573e46fbafb": {
@@ -5977,7 +5977,7 @@
     "first_seen": "2026-10-26T08:10:58.867565-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "69283fabee27decd9ff5e9948c2b8099": {
@@ -5998,7 +5998,7 @@
     "first_seen": "2026-10-26T08:11:00.396169-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "da257ed935184e4b55d2a6f702288dc3": {
@@ -9979,7 +9979,7 @@
     "first_seen": "2026-11-12T09:41:27.370470-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "2ca8c70852977c73d7dd026aef14604b": {
@@ -10000,7 +10000,7 @@
     "first_seen": "2026-11-12T09:41:28.878748-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "c34a7c63316c8f7e8bc5a04822b3f158": {
@@ -11902,7 +11902,7 @@
     "first_seen": "2026-11-18T16:53:39.611581-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "475819f517e0fa4b6f258d7a456fd87b": {
@@ -11923,8 +11923,8 @@
     "first_seen": "2026-11-18T16:53:41.092845-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
+    "dead_strikes": 1
   },
   "7e50ff74d22eb28c97db1efd4738da89": {
     "id": "7e50ff74d22eb28c97db1efd4738da89",
@@ -11945,7 +11945,7 @@
     "first_seen": "2026-11-18T16:54:01.378968-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-29T20:24:00.637941-08:00",
+    "checked_at": "2026-12-15T08:54:56.648445-08:00",
     "dead_strikes": 0
   },
   "8331a0ee4b09adf4633e6698f605b7e9": {
@@ -15986,7 +15986,7 @@
     "first_seen": "2026-12-13T21:12:47.044028-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "21b0434d31ee000645bf26423605ceee": {
     "id": "21b0434d31ee000645bf26423605ceee",
@@ -16025,7 +16025,7 @@
     "first_seen": "2026-12-13T21:12:50.693550-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "ed3fd2c1b51479823d0f5c79d163dfb4": {
     "id": "ed3fd2c1b51479823d0f5c79d163dfb4",
@@ -16045,7 +16045,7 @@
     "first_seen": "2026-12-13T21:12:52.591414-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "d2fde618398ed827f1e33f9d5c809778": {
     "id": "d2fde618398ed827f1e33f9d5c809778",
@@ -16103,7 +16103,7 @@
     "first_seen": "2026-12-13T21:12:58.192970-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "b5a20ac77f5de2617e25be764137d1c2": {
     "id": "b5a20ac77f5de2617e25be764137d1c2",
@@ -16142,7 +16142,7 @@
     "first_seen": "2026-12-13T21:13:01.820480-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "b803827e2a9df57e69adcad06d4d5490": {
     "id": "b803827e2a9df57e69adcad06d4d5490",
@@ -16162,7 +16162,7 @@
     "first_seen": "2026-12-13T21:13:03.693397-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "d08bc184d4a7c4f6779a99ffacff2edd": {
     "id": "d08bc184d4a7c4f6779a99ffacff2edd",
@@ -16220,7 +16220,7 @@
     "first_seen": "2026-12-13T21:13:09.464231-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "fb8e1c81429855f0cd57406206a44b14": {
     "id": "fb8e1c81429855f0cd57406206a44b14",
@@ -16297,7 +16297,7 @@
     "first_seen": "2026-12-13T21:13:41.414560-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "8e2f0ffe902df842751d1524ee1839f8": {
     "id": "8e2f0ffe902df842751d1524ee1839f8",
@@ -16638,6 +16638,139 @@
     "posted_at": "16h",
     "priority": 5,
     "first_seen": "2026-12-14T15:05:50.778420-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "4c7ebb56a4f05425cf949c277c8a2e7b": {
+    "id": "4c7ebb56a4f05425cf949c277c8a2e7b",
+    "title": "Product Designer",
+    "company": "Zable",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1747626-product-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Zable\nZable (formerly Lendable) is on a mission to build the world's best technology to help people get credit and save money .\nFounded in 2014, profitable since 2017, unicorn since 2021\n\nThe number one issuer of new credit cards and loans in the UK\n\nBacked by Balderton Capital and Ontario Teachers' Pension Plan\n\nLoved by customers & our team with top reviews on Glassdoor and Trustpilot\n\nZable was founded on the belief that smarter technology is the solution to lower cost, more transparent consumer finance. Our proprietary foundation models analyse thousands of data points in seconds, drawing a more complete picture of individual financial behaviour. This means we can make better risk decisions, widening access and lowering prices.\nThe Zable credit card harnesses this technology to deliver better borrowing for three million people. Through our superapp, Zable connects this card to a single platform which makes it effortless to manage credit, get a loan, refinance existing borrowing, switch utilities, get a mobile plan and save more.\nZable is now the number one issuer of new credit cards and personal loans in the UK, but we\u2019ve barely got started. Next, we\u2019re taking our approach to some of the biggest markets in the world - the US and Mexico - where hundreds of millions of people are underserved by outdated bank processes.\nJoin us if you want to\nTake ownership across a broad remit - you are trusted to make decisions that drive a material impact on the direction and success of Zable from day one\n\nWork in small teams of exceptional people - who are relentlessly resourceful to solve problems and find smarter solutions than the status quo\n\nBuild the best technology in-house - using new data sources, machine learning and AI to make machines do the heavy lifting\n\nAbout the role\nWe're looking for an experienced and proactive Product Designer to join our Product Design team at Zable (formerly Lendable). You'll join a team of 5 product designers and report to the VP of Product & Design.\nYou'll work mainly on the Zable app, our financial SuperApp with 2M+ monthly active users. It brings together credit cards, loans, memberships, mobile and more in one place. You'll own complex product areas end-to-end, from discovery and research through to polished, production-ready design. You'll set design direction alongside PMs and Engineering, mentor other designers, and help raise the bar for craft and outcomes across the team.\nThe ideal candidate\nHas 3+ years of Product Design experience on D2C mobile apps, ideally at a fintech or startup where you needed both breadth and depth\n\nExplores several directions before converging, and puts the unconventional option on the table, not just the safe pattern\n\nIs customer-centric and asks the right questions before jumping to solutions\n\nUses AI tools daily as a normal part of how you work\n\nTreats accessibility (WCAG AA) and fair customer outcomes as part of good design, not compliance\n\nGives and takes feedback well, and wants to help build a growing design team\n\nBonus: experience with UX writing\n\nWhat you'll be doing\nShape problems in discovery with your PM and engineers, and state the user need clearly\n\nRun user research and usability tests, and turn findings into clear themes\n\nUse funnel and analytics data to spot confusing flows, unclear value propositions and customer harm, and to back up your design decisions\n\nCreate wireframes, prototypes and user flows, and design edge cases and error states on purpose\n\nApply the design system and Zable's brand guidelines, and flag inconsistencies as you go\n\nTalk to engineers about constraints while you design, not at handoff, and write specs that cover every state\n\nUse AI to speed up research, analysis and production, including raising PRs to ship design changes yourself\n\nKeep Figma files accurate and well documented so engineers and AI coding tools can rely on them\n\nInterview Process\nCV screening\n\nAn introductory call with someone from the Talent Team and/or h",
+    "posted_at": "7h",
+    "priority": 4,
+    "first_seen": "2026-12-15T08:55:49.249280-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "c23cdc3e2f564edc6b71d413741b9a45": {
+    "id": "c23cdc3e2f564edc6b71d413741b9a45",
+    "title": "UX Researcher Intern",
+    "company": "Zoox",
+    "location": "Foster City, CA",
+    "salary": "$66,000 - $90,000",
+    "url": "https://uiuxjobsboard.com/job/1748826-ux-researcher-intern-foster-city-ca-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Our Internship Program\nZoox's internship program offers hands-on experience with cutting-edge technology, mentorship from some of the industry's brightest minds, and the opportunity to make meaningful contributions to real projects. We seek interns who demonstrate strong academic performance, engagement beyond the classroom, intellectual curiosity, and a genuine interest in Zoox's mission.\n\nJob Description\nThe Experience Team collaborates across Zoox to define and champion the \u201cHuman Experience\u201d. We embrace a human-centered design process that is collaborative, data driven, and iterative. We are growing a team of exceptional people to help invent and design unique solutions, and to address new challenges around AI and autonomous mobility.\n\nWe are looking for a UX Research Intern to join our Rider Experience Research workstream. Before we open service in a new city, we need to know which rider experience risks to expect, how confident we are, and what to fix first. You will own a study that answers those questions for upcoming launch markets. You will read and code rider and tester feedback, validate the themes through field research, and turn them into a ranked, evidence-based launch-risk report. Along the way you will help calibrate our feedback analytics tooling against your own human coding, so the team can repeat the process for every new city.\n\nThe ideal candidate is a curious, rigorous mixed-methods researcher who enjoys reading real customer voices, can find the pattern in messy qualitative data, and wants to see their work change a launch.\nIn this Role, You Will...\n\nWork closely with researchers, designers, engineers, product managers and operations partners to identify launch-readiness research needs and shape the study plan\n\nCollect and hand-code pre-launch rider feedback (tester rides, surveys, support and operations logs) to build a city-by-city theme map that separates shared issues from local ones\n\nPlan and run field research in target cities, including ride-alongs, intercepts and competitor ride benchmarks, to add context that text feedback cannot give\n\nCompare human coding with our automated feedback tagging, document where it breaks on new cities, and recommend corrections to the taxonomy and tooling together with engineers\n\nRank risks per city by likelihood, severity and confidence, and communicate findings and recommendations clearly to key stakeholders\n\nInternship Requirements\n\nCurrently pursuing a Master\u2019s or Ph.D. in Human Computer Interaction (HCI), Human Factors, Human-Centered Computing, Information Science, Psychology, Sociology, Statistics or a related field\n\nExpected to graduate between Fall 2027 and Summer 2028, and enrolled at an accredited college or university throughout the internship\n\nAble to commit to a full-time, 12-week internship beginning in May/June 2027\n\nAbility to relocate to the Bay Area, California, for the duration of the internship\n\nInterns at Zoox may not use any proprietary information they are working on as part of their thesis, any published work with their university, or to be distributed to anyone outside of Zoox\n\nQualifications\n\nExperience with qualitative methods such as field observation, interviews, thematic analysis and open coding, and with developing or applying a codebook\n\nExperience with quantitative methods such as surveys and basic statistics, and comfort working with data (for example SQL, Python or R)\n\nAbility to synthesize large volumes of unstructured feedback into clear, prioritized recommendations\n\nStrong written and verbal communication skills, including presenting to cross-functional stakeholders\n\nPassion for exploring emerging technologies and making a positive impact on customers\u2019 lives through your work\n\nExperience evaluating or validating LLM-assisted text analysis or tagging\n\nBonus Qualifications\n\nExperience in the Automotive or AV industries, or in a TNC (Transportation Network Company) or other service-experience setting\n\nExperience with Voice ",
+    "posted_at": "7h",
+    "priority": 4,
+    "first_seen": "2026-12-15T08:55:50.920296-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "4b60257a8b987502753d603d03a0d202": {
+    "id": "4b60257a8b987502753d603d03a0d202",
+    "title": "Product Designer",
+    "company": "Opal",
+    "location": "San Francisco, CA",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1749126-product-designer-san-francisco-ca-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Opal Security:\nAt Opal, we're building modern identity governance for the AI era\u2014intelligent access management that empowers enterprises to move fast while staying secure. Our mission is to bring clarity, control, and confidence to complex enterprise environments, helping teams govern access without slowing down innovation.\nThe Role:\nIdentity governance is having a moment. Every company is deploying agents, spinning up service accounts, and realizing their IAM stack can't keep up. We're building AI-native security that scales with this chaos and companies like Databricks, Cloudflare, and Notion are betting on us to get it right.\nYou will shape how security and engineering teams experience our product. You'll organize content, make the key message front and center, and design the interactions that tie it together. You'll work hand in hand with our product and engineering team, with day-to-day guidance from our Director of Engineering, Product Manager, and report to our Chief Product Officer.\nThis is a part-time contract role: up to 20 hours a week for up to three months, with the possibility of extension. It's built for a new grad or master's student who wants to ship real work on a technical product, not just a portfolio piece.\nRequires availability for up to 20 hours a week, including about 2 days a week in our San Francisco office @ 25 Kearny st.\nYour Responsibilities:\nOrganize the content: turn dense, text-heavy screens into a clear structure with the right grouping, labels, and hierarchy for an admin product with lots of settings.\n\nOwn the visual design: make sure the key message on the landing experience is front and center, and the rest of the page supports it.\n\nDesign the interactions: map the flows and states that connect it all, and hand off front-end-ready designs that engineers can build.\n\nMove fast with AI: use tools like Claude to go from idea to prototype quickly, then iterate based on feedback from the team.\n\nOur Ideal Candidate Loves to:\nDesign for technical products: You\u2019ve worked on something more complex than a consumer app or marketing site, and you get excited about making it simple.\n\nLearn the domain: You want to understand concepts like access, permissions, and MCP servers well enough to follow the conversation. No identity background needed.\n\nTake feedback and run with it: You\u2019re low ego, iterate quickly, and care more about the right answer than your first answer.\n\nTalk to engineers: You\u2019re comfortable working with the people building the product and understanding how a web app fits together.\n\nWhat You Bring:\nNew grad, master's student, or recent graduate in interaction design, product design, HCI, or a related field.\n\nA portfolio that includes at least one technical product design project.\n\nFamiliarity with front-end code or designing in code\n\nStrong information architecture and visual design skills, and fluency in Figma.\n\nAI Native; fluent in Claude Design, Grok, etc.\n\nAvailability for up to 20 hours a week, including about 2 days a week in our San Francisco office (25 Kearny).\n\nNice to Have:\nExperience with B2B, admin, developer, or security tooling\n\nInterest in growing toward product management\n\nExplore a passion or curiosity in IAM/security.",
+    "posted_at": "9h",
+    "priority": 1,
+    "first_seen": "2026-12-15T08:55:52.629103-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "a998806347717082846d82d4eaf00b72": {
+    "id": "a998806347717082846d82d4eaf00b72",
+    "title": "Product Designer",
+    "company": "Synthesia",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1747526-product-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Synthesia is the world\u2019s leading AI video platform for business, used by over 90% of the Fortune 100. Founded in 2017, the company is headquartered in London, with offices and teams across Europe and the US.\nAs AI continues to shape the way we live and work, Synthesia develops products to enhance visual communication and enterprise skill development, helping people work better and stay at the center of successful organizations.\nFollowing our recent Series E funding round, where we raised $200 million, our valuation stands at $4 billion. Our total funding exceeds $530 million from premier investors including Accel, NVentures (Nvidia's VC arm), Kleiner Perkins, GV, and Evantic Capital, alongside the founders and operators of Stripe, Datadog, Miro, and Webflow.\nAbout the role\nOur largest customers run thousands of creators across dozens of markets, languages and compliance regimes. What decides whether those accounts expand or stall isn't another avatar. It's whether admins, legal teams and programme owners can stay in control.\nEnterprise capabilities like identity, permissions, governance, content lifecycle and analytics aren't a corner of our product. They're the foundation much of the platform is built on. The decisions made here shape what every other team can ship, and they're what turn a proof of concept into a seven-figure renewal.\nWe're looking for a Product Designer (Staff/Principal level) to own this foundation end-to-end. Problems won't arrive scoped. You'll work across product and design: framing the problems, setting direction, making the case for what gets built, and leading the cross-team efforts to ship it.\nWhat you'll own\nThe direction. Define the vision and roadmap for enterprise capabilities with Product and Engineering leadership. You'll decide what matters and in what order, not just how it looks.\n\nThe problem framing. Go to customers, admins, Sales, Customer Success and Engineering to understand what's really broken. Turn that into crisp problem statements and a case for investment that leadership can act on.\n\nThe cross-team work. Many of these problems span multiple teams. You'll lead initiatives that span several of them, align people who don't report to you, and make the calls that keep work moving.\n\nThe coherence of the platform. Other product areas build on the models you define for roles, workspaces and permissions. You'll keep that mental model consistent as the platform grows, and push back when it starts to fragment.\n\nThe engineering partnership. You'll work closely with engineers on APIs, integrations and backend constraints. You'll understand what the architecture makes possible and shape it, not just design around it.\n\nThe outcomes. Scope ruthlessly, build prototypes to get early signal, ship, measure and iterate with enterprise customers. Success is whether deployments work and accounts grow, not how many screens you produce.\n\nThe problems you'll take on\nThese are some of the questions on the table today. None of them has a settled answer.\nControl at scale. How do roles, permissions and workspace structures hold up across thousands of creators and dozens of business units, without collapsing into chaos or locking everyone out?\n\nAccountability people can trust. How do legal and compliance teams understand what happened, who did it and why, in a form that stands up to an audit and makes sense to a human?\n\nFitting real enterprise infrastructure. How does Synthesia slot into the identity and provisioning systems customers already run, such as SSO and SCIM, so setup is fast and stays correct as people join, move and leave?\n\nThe content lifecycle. How does a video move from draft to review, approval, publication and retirement in organisations with strict brand and compliance rules?\n\nLicences and billing admins can reason about. How do seats, plans and usage stay understandable and manageable when a deployment spans regions and budgets?\n\nKnowing whether it's working. What do admins and programme owner",
+    "posted_at": "10h",
+    "priority": 4,
+    "first_seen": "2026-12-15T08:55:54.515283-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "7876f93b4450117acdfdcaf74cf30086": {
+    "id": "7876f93b4450117acdfdcaf74cf30086",
+    "title": "Product Designer",
+    "company": "AcuityMD",
+    "location": "Remote",
+    "salary": "$160,000 - $200,000",
+    "url": "https://uiuxjobsboard.com/job/1749026-remote-united-states-product-designer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Product Designer\n\nAcuityMD is the AI platform for MedTech trusted by over 500 MedTech companies \u2013 including 16 of the top 20. Commercial leaders use AcuityMD to identify target markets, surface top opportunities, and grow their business. By combining real-world healthcare data with AI-powered insights, AcuityMD enables companies from pre-commercial to enterprise to understand where and how to sell faster to accelerate the adoption of medical technology. AcuityMD ranked No. 316 on the 2026 Inc. 5000 list of the fastest-growing private companies in America and was named to Forbes\u2019 2025 \u201cNext Billion-Dollar Startups\u201d list \u2013 an elite group of 25 venture-backed U.S. companies identified as most likely to reach a $1 billion valuation.\u200d AcuityMD is backed by Stepstone Group, Benchmark, Redpoint Ventures, ICONIQ, and Atreides Management. **\n\nIn this role, you will close the gap between what MedTech sales teams need and what a standard product experience gives them. You'll work directly with customers, turn their real workflows into designs and working prototypes within days, and polish the experience directly in code alongside Engineering on a forward-deployed team, so customers see value quickly and what you learn makes the core product better.\n\nTeam Mission\n\nWe\u2019re building a world-class product design team focused on the people behind MedTech\u2014sales reps, managers, and ops teams doing critical work to get life-saving devices where they\u2019ll have the most impact. Our job is to make their workflows faster, clearer, and less painful. We make sure what we build matches what our customers actually need\u2014working with product and engineering to turn real problems into useful tools. If you\u2019re a designer who likes digging into real problems, cares about how people actually work, and finds joy in untangling complexity\u2014this is your kind of team.\n\nResponsibilities\n\nWork directly with customers, on calls and on-site, to understand how their sales reps, managers, and ops teams do their jobs today.\n\nLead workshops and demos with customer leaders and ops teams to align on what to build and show progress.\n\nTurn those workflows into designs and working prototypes in Figma, AI tools, or code that customers can react to within days, not months.\n\nDesign clear, usable experiences on top of complex healthcare and sales data.\n\nPartner with Engineering to ship customer-specific solutions, polishing and refining the UX directly in code, and stay involved from first concept through launch.\n\nTest what you design with real users and refine it based on what you see.\n\nJudge which customer-specific solutions should stay one-offs and which should become core product, and bring what you learn in the field back to Product and Design so it improves the platform for every user.\n\nYour Profile\n\n5+ years designing B2B or workflow-heavy software, with shipped work you can walk us through end to end.\n\nHas worked directly with customers or users and can run discovery without much structure.\n\nCan move from a rough concept to high-fidelity design to something a customer can click through, fast, and is comfortable iterating live with customer feedback.\n\nExperience designing data-dense products such as analytics, dashboards, or complex record views.\n\nStrongly preferred: hands-on prototyping with AI coding tools and refining UX/UI directly in code.\n\nExplains design trade-offs clearly to engineers, salespeople, and customers.\n\nWorks across Product, Engineering, Customer Success, and Sales to keep customer work moving and expectations clear.\n\nTakes ownership of a problem from the first conversation through launch.\n\nComfortable working with ambiguity and changing priorities as customer needs evolve.\n\nAble to travel for occasional on-site customer visits.\n\nNice to Haves\n\nExperience in MedTech, healthcare, or enterprise SaaS.\n\nPast forward deployed, solutions, or customer-embedded design work.\n\nAcuityMD is committed to providing highly competitive cash compensation, equity, and benefits. ",
+    "posted_at": "12h",
+    "priority": 5,
+    "first_seen": "2026-12-15T08:55:56.508027-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "4802369b460ad6bc91b8e5095d633004": {
+    "id": "4802369b460ad6bc91b8e5095d633004",
+    "title": "UX Designer",
+    "company": "Zeal Network",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1748226-ux-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "ZEAL Network SE is a leading international provider of online lottery and prize draw products, operating for over 20 years with brands like LOTTO24 and Tipp24. As Germany\u2019s largest digital lottery operator and a trusted partner of Spain\u2019s ONCE, we are passionate about creating exciting and innovative ways for people to win.\n\n7days Performance is one of the newest brands to join the ZEAL Group and a well-established name in the UK prize competition market. The brand gives customers the chance to win high-value prizes, with a strong focus on performance and luxury cars, alongside cash and other exciting prizes.\n\nNow part of ZEAL, 7days Performance is entering an exciting new chapter, combining its strong UK brand and community with ZEAL\u2019s experience, technology and ambition for growth. It\u2019s an exciting time to join the team and play a part in shaping what comes next for the brand.\nWhere you\u2019d be based\nYour week is split three ways: two days in the London office near Liverpool Street station, two days in the Besthorpe (Norfolk) office (paid for travel), and one day working from home.\nThe role:\nOwn and continuously improve the end-to-end e-commerce experience of a new business, creating seamless, engaging and user-centric journeys across all digital touchpoints. Deeply understand customer needs and motivations, translate insights into impactful design solutions and drive measurable improvements in user experience and business performance.\nYour responsibilities\nOwn and optimize key customer journeys across web and app, from discovery and purchase through to onboarding, engagement and retention.\n\nUnderstand user needs, motivations and pain points to identify opportunities and develop hypothesis-driven design solutions.\n\nCreate intuitive, engaging and visually compelling experiences that balance customer needs with business goals.\n\nDefine and monitor relevant UX KPIs, using product data, customer insights and research to continuously improve the experience.\n\nDevelop, visualize, prototype and communicate design concepts, from early ideas through to final implementation.\n\nPlan and conduct usability testing, validate design hypotheses and iterate based on customer feedback and research findings.\n\nCollaborate closely with Product, Engineering, Research and other stakeholders to drive a human-centred design process.\n\nShape and promote UX best practices, design standards and processes within the team and ZEAL's UX Community of Practice.\n\nWhat you offer us:\n5+ years of experience in product design within a digital-first business, with a strong portfolio demonstrating end-to-end ownership and measurable business impact.\n\nStrong experience designing and optimizing e-commerce experiences, ideally within a fast-growing or scaling business.\n\nExpertise in responsive, mobile-first web and app design, ideally including native iOS and Android applications.\n\nStrong UX and UI skills, with the ability to create high-quality designs, wireframes and prototypes across different levels of fidelity.\n\nExperience creating immersive storytelling experiences and compelling visual narratives that drive customer engagement and conversion.\n\nHands-on experience conducting user research and usability testing, with strong analytical skills to translate data and insights into design decisions.\n\nExperience building, maintaining and scaling design systems, with a deep understanding of UX/UI principles, methodologies and best practices.\n\nFamiliarity with AI-assisted design and prototyping tools to accelerate ideation, experimentation and validation.\n\nExcellent communication and stakeholder management skills, with the ability to advocate for users, challenge assumptions and guide cross-functional teams through the design process.\n\nWhat we offer you:\nA modern, dynamic culture grounded in the success of a leading-edge e-commerce company.\n\nA talented team of ambitious, like-minded colleagues where your knowledge and ideas truly make an impact.\n\nPension scheme with employer m",
+    "posted_at": "12h",
+    "priority": 4,
+    "first_seen": "2026-12-15T08:55:58.399465-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "9a89ef7156c72206c27e5ed7a7c46b5c": {
+    "id": "9a89ef7156c72206c27e5ed7a7c46b5c",
+    "title": "Product Designer - Design Systems",
+    "company": "Speak",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/speak/7b9af9f1-0f5a-49e2-aa76-a8322525314f",
+    "source": "Startups.Gallery",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "ABOUT US\n\nOur mission is to reinvent the way people learn, starting with language.\n\nLearning a language can change a life by opening doors to new cultures, careers, and communities. Two billion people around the world are actively trying to learn a language, but the best way to learn (one-on-one tut",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-15T08:56:00.161165-08:00",
     "status": "active",
     "applied_at": null
   }

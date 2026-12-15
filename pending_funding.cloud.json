@@ -1,107 +1,212 @@
 [
   {
     "item": {
-      "company": "Blynt",
-      "amount": "$6.0M",
+      "company": "Amorphous",
+      "amount": "$2.3M",
       "stage": "Pre-Seed",
-      "investors": null,
+      "investors": "Storm Ventures",
       "location": null,
-      "blurb": "Blynt Raises $6M Pre-seed. Blynt raises $6M pre-seed round led by Daphni to scale its AI research lab and model factory for domain-specific voice technology.",
+      "blurb": "Amorphous Raises $2.3M Pre-seed. Amorphous raises $2.3M pre-seed round led by Specialist VC and Calm/Storm Ventures to scale its AI platform for analysing hospital patient data.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/blynt-raises-6m-pre-seed/",
+      "url": "https://www.thesaasnews.com/news/amorphous-raises-2-3m-pre-seed/",
       "priority": 10
     },
-    "remind_at": "2026-12-14T15:36:11.919009-08:00"
+    "remind_at": "2026-12-15T09:26:24.679032-08:00"
   },
   {
     "item": {
-      "company": "ClickHouse",
+      "company": "TrueEngage",
+      "amount": "$1.5M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "TrueEngage Raises $1.5M Seed. TrueEngage raises $1.5 million in seed funding to expand its customer service communication platform internationally and develop new enterprise integrations.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/trueengage-raises-1-5m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-15T09:26:27.616959-08:00"
+  },
+  {
+    "item": {
+      "company": "OliveLabs",
+      "amount": null,
+      "stage": "Seed",
+      "investors": "Kakao Ventures, Bass Ventures",
+      "location": null,
+      "blurb": "OliveLabs Raises Seed Round. OliveLabs, a logistics AI startup, has secured seed funding from Kakao Ventures and Bass Ventures to expand its international shipping automation platform.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/logistics-ai-startup-olivelabs-raises-seed-funding-from-kakao-ventures-and-bass/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-15T09:26:30.554999-08:00"
+  },
+  {
+    "item": {
+      "company": "Lumier",
+      "amount": "$4.6M",
+      "stage": "Seed",
+      "investors": "Version One Ventures",
+      "location": null,
+      "blurb": "Lumier Raises $4.6M Seed. Lumier raises $4.6 million in seed funding led by Version One Ventures to launch its AI video studio platform with editable layers for creators.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/lumier-raises-4-6m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-15T09:26:33.998177-08:00"
+  },
+  {
+    "item": {
+      "company": "Delightful AI",
+      "amount": "$12.5M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Delightful AI Raises $12.5M Seed. Delightful AI raises $12.5M in Seed funding to scale its AI data and verification infrastructure platform for the science and healthcare sectors.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/delightful-ai-raises-12-5m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-15T09:26:37.065412-08:00"
+  },
+  {
+    "item": {
+      "company": "Defendify",
+      "amount": "$8.0M",
+      "stage": "Series B",
+      "investors": "Advantage Capital",
+      "location": null,
+      "blurb": "Defendify Raises $8M Series B. Defendify raises $8 million in Series B funding led by Advantage Capital to expand its AI-powered cybersecurity platform and grow its engineering team.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/defendify-raises-8m-series-b/",
+      "priority": 7
+    },
+    "remind_at": "2026-12-15T09:26:39.985201-08:00"
+  },
+  {
+    "item": {
+      "company": "Aurascape",
+      "amount": "$55.0M",
+      "stage": "Series B",
+      "investors": null,
+      "location": null,
+      "blurb": "Exclusive: Aurascape raises $55 million Series B to do what cybersecurity giants can\u2019t - Fortune. Exclusive: Aurascape raises $55 million Series B to do what cybersecurity giants can\u2019t&nbsp;&nbsp;Fortune",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY09RNVVBczY1eDBYdDZnd251U1BjSFZvM3ItNGxkUlZXODlqY1dkQ0Q1WmI2VDdWeHN1dVVfay1YMEVSTG9jUGp4QkI2WHpRQkRDck9pZzJYUlVTa2Z1ajcwN2M4MUFiQjNzb2FZSFRrZ3I0V2VuQVNxc09OQjNFQzBSaVg0X2t2eEZZMTFGb01CU3Y5dmx0d0toN1JiSXo3R0dDeldHTzc2b2ZSYjh4X0ttVjVxUQ?oc=5",
+      "priority": 7
+    },
+    "remind_at": "2026-12-15T09:26:43.494847-08:00"
+  },
+  {
+    "item": {
+      "company": "Freebuff",
+      "amount": "$15.0M",
+      "stage": null,
+      "investors": "Y Combinator",
+      "location": null,
+      "blurb": "Freebuff raises $15M as it bets ads can pay for free AI tools. The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "founders": [],
+      "source": "TechCrunch Startups",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "priority": 6
+    },
+    "remind_at": "2026-12-15T09:26:48.179878-08:00"
+  },
+  {
+    "item": {
+      "company": "NetBox Labs",
+      "amount": "$85.0M",
+      "stage": "Series C",
+      "investors": "Lead Edge Capital",
+      "location": null,
+      "blurb": "Network visibility startup NetBox Labs nabs $85M investment backed by tech giants. NetBox Labs Inc., a provider of open-source software for managing data center networks, today disclosed that it has raised $85 million in funding. Databricks Inc. investor Lead Edge Capital led the Series C round. It was joined by a consortium that included the venture capital arms of Cisco Systems Inc., IBM Corp., Grafana Labs Inc. [&#8230;]\nThe post Network visibility startup NetBox Labs nabs $85M investment bac",
+      "founders": [],
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+      "priority": 6
+    },
+    "remind_at": "2026-12-15T09:26:51.056888-08:00"
+  },
+  {
+    "item": {
+      "company": "Spectral Labs",
+      "amount": "$27.0M",
+      "stage": null,
+      "investors": "Khosla, Khosla Ventures",
+      "location": "San Francisco",
+      "blurb": "Spectral Labs emerges from stealth with $27M to automate engineering design with AI agents. Backed by Khosla Ventures, the physical AI startup launches Quartz, an engineering AI agent that autonomously passed all three segments of the Certified SOLIDWORKS Professional exam. AI agents have changed how developers write software. Now, a San Francisco startup wants [&#8230;]\nThe post Spectral Labs emerges from stealth with $27M to automate engineering design with AI agents first appeared on Tech Sta",
+      "founders": [],
+      "source": "TechStartups",
+      "url": "https://techstartups.com/2026/12/15/spectral-labs-emerges-from-stealth-with-27m-to-automate-engineering-design-with-ai-agents/",
+      "priority": 6
+    },
+    "remind_at": "2026-12-15T09:26:54.000734-08:00"
+  },
+  {
+    "item": {
+      "company": "Neuralwatt",
+      "amount": "$7.0M",
+      "stage": null,
+      "investors": null,
+      "location": "Seattle",
+      "blurb": "Seattle startup Neuralwatt lands $7M to help data centers squeeze more AI out of the power they already have. Data centers often run at about half the power they've already lined up, and Seattle's Neuralwatt wants to put that slack to work. The five-person startup launched by Microsoft vets just raised $7 million for software that lets AI run on less electricity. Read More",
+      "founders": [],
+      "source": "GeekWire Funding",
+      "url": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-15T09:26:56.739885-08:00"
+  },
+  {
+    "item": {
+      "company": "Aesona",
+      "amount": "$6.2M",
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn\u2019t exist. Ask Ian Huang, the co-founder and chief executive of AI startup Aesona, what the biggest problem with artificial intelligence is today and he does not mince his words. It\u2019s crushing the diversity of human thought, and that\u2019s not a good direction to go in. To reverse this trend, Aesona has just closed on a $6.2 [&#8230;]\nThe post AI startup Aesona raises $6.2M to try to prevent a world where disagreement do",
+      "founders": [],
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-15T09:26:59.793088-08:00"
+  },
+  {
+    "item": {
+      "company": "Funding News Today",
       "amount": "$500.0M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "ClickHouse raises $500M at $25B valuation from Goldman Sachs. With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "blurb": "Startup Funding News Today, December 15, 2026: ClickHouse, Antares, assemblean, Zinco, QuamCore & More. Venture investors are putting substantial capital behind the systems that make AI and other advanced technologies practical. ClickHouse raised $500 million at a $25 billion valuation to extend its enterprise data platform, while nuclear startup Antares announced $465 million in [&#8230;]\nThe post Startup Funding News Today, December 15, 2026: ClickHouse, Antares, assemblean, Zinco, QuamCore & ",
       "founders": [],
-      "source": "TechCrunch Startups",
-      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "source": "TechStartups",
+      "url": "https://techstartups.com/2026/12/15/startup-funding-news-today-december-15-2026-clickhouse-antares-assemblean-zinco-quamcore-more/",
       "priority": 3
     },
-    "remind_at": "2026-12-14T15:36:15.079672-08:00"
+    "remind_at": "2026-12-15T09:27:05.204833-08:00"
   },
   {
     "item": {
-      "company": "Kara",
-      "amount": "$8.2M",
+      "company": "All Purpose",
+      "amount": "$180.0M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "Kara raises $8.2M to cool AI chips with lab-grown diamonds. Cooling AI chips has become one of the industry\u2019s most stubborn and expensive bottlenecks.",
+      "blurb": "All Purpose Raises $180M Early-Stage Funding to Build AI Agent Teams - Unite.AI. All Purpose Raises $180M Early-Stage Funding to Build AI Agent Teams&nbsp;&nbsp;Unite.AI",
       "founders": [],
-      "source": "TechCrunch Startups",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "First Round (news)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0pPT005cVBmQl9ibENOUzBRTTBRNHBJbHlKZDNiUWRkNG5NN1J6VEQwWmRfVDl4QkdyMFI3akV5WUtoMmtiX2ZoVnlUdWdyRlBKR0hFX1Y2OEVYT2stTS1QSk14SEZScDkyaC1tOXBrQnVUTEpOZkdWSXA5NHF2RzJkQXEtSjlwS2xGbU9saWMzRWM?oc=5",
       "priority": 3
     },
-    "remind_at": "2026-12-14T15:36:18.078962-08:00"
-  },
-  {
-    "item": {
-      "company": "Stag",
-      "amount": "$10.2M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Stag raises $10.2M to simulate code changes before they cause outages. Change simulation startup Stag, which offers a platform that predicts the side effects of code changes before they reach production, today announced that it has raised $10.2 million in new funding. Based in Orlando, Florida, Stag is targeting the infrastructure incidents and outages that can follow an unsafe change to a cloud environment. Its platform [&#8230;]\nThe post Stag raises $10.2M to simulate code changes before they ",
-      "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/14/stag-raises-10-2m-to-simulate-code-changes-before-they-cause-outages/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-14T15:36:20.944972-08:00"
-  },
-  {
-    "item": {
-      "company": "House Dems",
-      "amount": "$4.0M",
-      "stage": null,
-      "investors": null,
-      "location": "New York",
-      "blurb": "Scoop: House Dems hit with early pressure for AI crackdown. An AI safety group is going straight to the home districts of powerful incoming House Democrats with ads urging them to impose a freeze on AI development, Axios has learned. Why it matters: Democrats embraced a populist message on AI in the midterms. Now Guardrails Action is turning that back on them \u2014 using warnings from Sam Altman, Elon Musk and Dario Amodei to make its case.The spot, which was first shared with Axios, features the th",
-      "founders": [],
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze",
-      "priority": 3
-    },
-    "remind_at": "2026-12-14T15:36:27.072349-08:00"
-  },
-  {
-    "item": {
-      "company": "ContextPath",
-      "amount": "$6.5M",
-      "stage": null,
-      "investors": "DIG Ventures",
-      "location": null,
-      "blurb": "ContextPath Raises $6.5M in Funding. ContextPath raises $6.5M in funding led by DIG Ventures to scale its enterprise AI workflow automation and analysis platform.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/contextpath-raises-6-5m-other/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-14T15:36:29.913263-08:00"
-  },
-  {
-    "item": {
-      "company": "Halalbooking",
-      "amount": "$2.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Halalbooking Raises $2M Growth Capital. Halalbooking raises $2M in growth capital from Capital Mills and angel investors to expand its AI-driven travel platform into new global markets.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/halalbooking-raises-2m-growth-capital/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-14T15:36:32.970872-08:00"
+    "remind_at": "2026-12-15T09:27:10.419771-08:00"
   }
 ]
