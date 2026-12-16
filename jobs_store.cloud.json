@@ -1001,10 +1001,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-09-25T23:58:26.843452-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-15T23:50:11.775668-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
+    "dead_strikes": 2
   },
   "a27e55f022a665878d9168005b7f8929": {
     "id": "a27e55f022a665878d9168005b7f8929",
@@ -3816,7 +3816,7 @@
     "first_seen": "2026-10-12T09:07:57.238374-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "1d7ee3b6d8dc838a6071203599d1bb22": {
@@ -3837,7 +3837,7 @@
     "first_seen": "2026-10-12T09:07:58.787375-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "fd1cb3da55c17849acadde868a0733f4": {
@@ -3858,7 +3858,7 @@
     "first_seen": "2026-10-12T09:08:00.527382-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "a652307fcf52042bbeb1d96cfdbd9e91": {
@@ -3879,7 +3879,7 @@
     "first_seen": "2026-10-12T09:08:02.850048-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-01T19:16:28.356460-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "d41099e81ee258d8830d700370a5f0d4": {
@@ -3900,7 +3900,7 @@
     "first_seen": "2026-10-12T09:08:04.457421-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-01T19:16:28.356460-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "591a4e353b2d00257c0410deca87d94d": {
@@ -3921,7 +3921,7 @@
     "first_seen": "2026-10-12T09:08:06.006188-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-01T19:16:28.356460-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "268dfb37b047f41982882e35a7b37f9c": {
@@ -3942,7 +3942,7 @@
     "first_seen": "2026-10-12T09:08:07.709664-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-01T19:16:28.356460-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "1402ec01f80c06c4d30796de37a84ede": {
@@ -3963,7 +3963,7 @@
     "first_seen": "2026-10-12T09:08:09.403082-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-01T19:16:28.356460-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "e2b2121e7ca4ae4cff1fcdb8122330d1": {
@@ -6166,7 +6166,7 @@
     "first_seen": "2026-10-26T08:11:14.401272-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "047ea51f4435d8e59ce160828c04778c": {
@@ -6187,7 +6187,7 @@
     "first_seen": "2026-10-26T08:11:16.074021-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "8fe0b6f2687feb30b801900710f8bfce": {
@@ -6208,7 +6208,7 @@
     "first_seen": "2026-10-26T08:11:17.754013-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "ee147121208c0f356ffd14856ebf2a75": {
@@ -6229,7 +6229,7 @@
     "first_seen": "2026-10-26T08:11:44.826306-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "b478e7f71706a5a56425940ef8770746": {
@@ -6250,7 +6250,7 @@
     "first_seen": "2026-10-26T08:11:46.661891-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "4d173559f5268fc7633dc9e6325bcfd9": {
@@ -6271,7 +6271,7 @@
     "first_seen": "2026-10-26T08:11:48.323769-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "0bd42e635aacecd0ff0c23a3d956ff5d": {
@@ -6292,7 +6292,7 @@
     "first_seen": "2026-10-26T08:11:49.981183-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "f09164c60377a79d4fa64a7840beecb0": {
@@ -6923,7 +6923,7 @@
     "first_seen": "2026-10-31T19:39:07.651070-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00"
+    "checked_at": "2026-12-16T10:34:26.269636-08:00"
   },
   "3f0701b8c21d3107d5b536babc297f8c": {
     "id": "3f0701b8c21d3107d5b536babc297f8c",
@@ -8506,7 +8506,7 @@
     "first_seen": "2026-11-03T19:06:14.192102-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "9ff73b3fad8245d60b633be2eb0a88e3": {
@@ -10105,7 +10105,7 @@
     "first_seen": "2026-11-12T15:02:58.433556-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "f836017793882ebeb885e2af0e0c73be": {
@@ -10126,7 +10126,7 @@
     "first_seen": "2026-11-12T15:03:00.284968-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "c0c8089bb64c3ab5503cf4be5bd1dc34": {
@@ -11966,7 +11966,7 @@
     "first_seen": "2026-11-19T09:31:08.368545-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "bf9f049499dee97f3ff8b25ab8b2ae91": {
@@ -13440,7 +13440,7 @@
     "first_seen": "2026-11-27T12:08:26.014668-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-11-30T22:22:50.561531-08:00",
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
     "dead_strikes": 0
   },
   "9be35d8e16a88e7a0e2b4030258fac3b": {
@@ -15816,7 +15816,9 @@
     "priority": 5,
     "first_seen": "2026-12-13T06:01:43.109817-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
+    "dead_strikes": 0
   },
   "4210a5e4014ae8abee8673b12539d74f": {
     "id": "4210a5e4014ae8abee8673b12539d74f",
@@ -15835,7 +15837,9 @@
     "priority": 5,
     "first_seen": "2026-12-13T06:01:44.827452-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
+    "dead_strikes": 0
   },
   "ac59e93743e7608727318e264504ef43": {
     "id": "ac59e93743e7608727318e264504ef43",
@@ -15854,7 +15858,9 @@
     "priority": 1,
     "first_seen": "2026-12-13T06:01:46.693866-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T10:34:26.269636-08:00",
+    "dead_strikes": 0
   },
   "c0bca79b393fcb3acc65da6408464bc7": {
     "id": "c0bca79b393fcb3acc65da6408464bc7",
@@ -16776,25 +16782,6 @@
     "status": "active",
     "applied_at": null
   },
-  "c3cf14f509af757f9561c36e7596e97e": {
-    "id": "c3cf14f509af757f9561c36e7596e97e",
-    "title": "Event Marketing Specialist (Part-Time) - B2B Events -CDMX Only at DaCodes.",
-    "company": "Unknown",
-    "location": "Remote",
-    "salary": "See posting",
-    "url": "https://remotefirstjobs.com/companies/dacodes/jobs/event-marketing-specialist-parttime-b2b-events-cdmx-only-900231",
-    "source": "JobsCollider-Product",
-    "is_new_grad": false,
-    "is_big_tech": false,
-    "visa": null,
-    "founders": [],
-    "description": "\u00a1Trabaja en DaCodes! Somos una firma de expertos en software y transformaci\u00f3n digital de alto impacto. Durante 10 a\u00f1os hemos creado soluciones enfocadas en la tecnolog\u00eda e innovaci\u00f3n gracias a nuestro equipo de +220 talentosos #DaCoders, Desarrolladores, arquitectos, Dise\u00f1adores UX/UI, PMs, QA\u2026",
-    "posted_at": "Recently",
-    "priority": 5,
-    "first_seen": "2026-12-15T23:51:04.247577-08:00",
-    "status": "active",
-    "applied_at": null
-  },
   "c5302048d3b1f3d2b749d006885b65a9": {
     "id": "c5302048d3b1f3d2b749d006885b65a9",
     "title": "Product Designer",
@@ -16811,6 +16798,44 @@
     "posted_at": "Recently",
     "priority": 1,
     "first_seen": "2026-12-15T23:51:05.857780-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "90c035265acfb8dfa8b07081db4d5f6a": {
+    "id": "90c035265acfb8dfa8b07081db4d5f6a",
+    "title": "Brand Designer",
+    "company": "Quartermaster",
+    "location": "Arlington, VA",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1749726-brand-designer-arlington-va-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Us :\nQuartermaster is building the world's most comprehensive maritime intelligence platform. Our SmartMast\u2122 system transforms commercial and civilian vessels into a persistent, distributed sensing network\u2014combining HD video, AI, radar, RF sensing, and AIS to deliver real-time maritime domain awareness at global scale. With 650+ sensors deployed across 25+ countries and more than 400,000 vessels identified outside of AIS, we are setting a new standard for what ocean surveillance and safety can look like. We are a mission-driven, high-velocity team building dual-use technology for defense agencies, coast guards, and commercial maritime operators.\nJob Description:\nWe are seeking a Brand Designer to join Quartermaster and elevate our visual identity, design systems, and marketing collateral across all brand touchpoints. Reporting directly to the Head of Brand & Marketing, you will own and evolve Quartermaster\u2019s brand visual identity, craft polished presentation decks, shape commercial marketing materials, and design campaign assets for key events and digital platforms. The ideal candidate thrives in a fast-paced environment, possesses strong design software expertise, and has a proven track record of distilling complex technical or operational narratives into clean, high-impact visual stories. You will partner closely with key internal stakeholders, executive leadership, and external partners to ensure brand consistency and excellence worldwide. This is a hands-on role.\nKey Responsibilities\nOwn, evolve, and govern Quartermaster\u2019s visual identity system, brand guidelines, logo usage, typography, color palettes, and graphic assets across all channels.\n\nDesign, customize, and maintain core presentation deck templates and high-stakes pitch decks for investor, government, and commercial fleet opportunities.\n\nProduce digital and print marketing collateral, including product one-pagers, case studies, event graphics, booth designs, and trade show assets.\n\nCollaborate with internal communications, demand generation, and digital marketing teams to design compelling social media assets, ad creatives, and website graphics.\n\nOversee swag design, office branding touchpoints, and art direction for photo/video content in alignment with visual standards.\n\nTurn recurring design work into repeatable, AI-assisted workflows, particularly in Claude. Build templates, tools, and generators that let other teams across the company produce on-brand work without you in the room.\n\nQualifications (Preferred)\nBachelor\u2019s degree in Graphic Design, Visual Communications, Fine Arts, or a related field (or equivalent practical experience).\n\n4\u201310 years of progressive brand design experience at a top-tier brand agency or within a high-growth tech/hardware company.\n\nExpert mastery of Figma, Flora, Adobe Creative Cloud (Illustrator, Photoshop, InDesign), presentation platforms (Canva, PowerPoint, Keynote), and prototyping tools.\n\nCompelling, recent examples of how you design for an organization that is actively using Claude\n\nA portfolio that shows both brand system work and shipped campaigns. Bonus if it includes tools or workflows you have built.\n\nA systems mindset: you naturally turn one-off tasks into reusable processes and think about how creative work scales\n\nSelf-directed, fast, and energized by variety and ambiguity\n\nMotion sensibility, enough to design with motion in mind and direct motion designers\n\nExperience or background in motion design, video editing, or working with maritime, defense, or hardware technology brands is a plus.\n\nWork Environment\nCollaborative team environment with cross-functional alignment across Growth, Launch, Operations, Engineering, and Executive Leadership.\n\nOnsite presence in Arlington, VA, working closely with the Head of Brand & Marketing.\n\nHigh-impact creative opportunity to shape the visual identity of a rapidly scaling company with clear pathways for professional growth.",
+    "posted_at": "10h",
+    "priority": 4,
+    "first_seen": "2026-12-16T10:35:41.799202-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "bb04995818d26e4e43b952fadff878cb": {
+    "id": "bb04995818d26e4e43b952fadff878cb",
+    "title": "Motion Designer",
+    "company": "Ogilvy",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1750026-motion-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Ogilvy\n\nOgilvy has been creating impact for brands through iconic, culture-changing, value-driving ideas since the company was founded by David Ogilvy more than 75 years ago. It builds on that rich legacy through Borderless Creativity\u2014innovating at the intersection of intelligence, imagination and influence, with experts across advertising, sports & entertainment, PR & social, consulting, and health collaborating seamlessly across more than 120 offices spanning 90 countries. Ogilvy was named Network of the Year at the 2026 Cannes Lions International Festival of Creativity and \u00a0 ranks \u00a0 as the #1 global agency network for creative excellence and effectiveness by WARC for the fourth consecutive year, signifying its ability to deliver creative solutions that drive unreasonable impact for clients and communities. Ogilvy is part of WPP, the trusted growth partner for the world's leading brands. Powered by exceptional talent and our agentic marketing platform WPP Open, WPP unites cutting-edge media intelligence and data solutions, creativity, production, enterprise solutions and expert strategic counsel. \u00a0 For more information, visit\u202f Ogilvy.com , and follow us on \u00a0 LinkedIn ,\u202f X , \u202fInstagram , and Facebook.\n\nAbout WPP\n\nWPP is the trusted growth partner for the world\u2019s leading brands. We unite\u00a0cutting-edge media intelligence and data solutions, world-class creativity, next-generation production, transformative enterprise solutions and expert strategic counsel\u00a0in a single company \u2013\u00a0powered by exceptional talent and our agentic marketing platform, WPP Open,\u00a0to help our clients navigate change, capture opportunity and deliver transformational growth. For more information, visit\u00a0 WPP.com .\n\nAbout Ogilvy\n\nOgilvy UK has been creating iconic ideas that deliver impact at scale for clients ever since David Ogilvy founded the company in 1948. Ogilvy UK specialises in bringing together brand advertising, customer experience marketing, PR, influence and consulting, all fuelled by Behavioural Science. Our world-class award-winning creative campaigns deliver solutions for clients including Sainsbury\u2019s, Argos, , Mondel\u0113z International, Unilever, TK Maxx and Pernod Ricard.\n\nIn 2023, Ogilvy UK celebrated their\u00a075th\u00a0anniversary and was the most awarded agency in Europe. Ogilvy is home to the largest influencer marketing practice globally, and hosts the world\u2019s biggest festival of behavioural science and creativity,\u00a0Nudgestock\u00a0\u2013 now in its\u00a012th\u00a0year .\n\nAbout the Role\n\nTranslate big ideas into captivating moving images that deliver high visual impact across client campaigns and presentations\n\nFocus primarily on 2D motion graphics and animation, with welcome opportunities to explore and integrate 3D techniques\n\nBring a conceptual mindset to motion, understanding narrative flow, pacing, and visual storytelling rather than just mechanical animation\n\nCollaborate closely with designers, art directors, and strategists to elevate client work, campaign assets, and pitch presentations\n\nPlay a vital role in bringing brand identities, campaigns, and dynamic narratives to life across digital, social, and broadcast platforms\n\nWhat You\u2019ll Do\n\nCollaborate with creative teams to conceptualise, storyboard, and animate compelling motion graphics for client campaigns and pitches\n\nCreate dynamic 2D animations, title sequences, UI motion, kinetic typography, and social-first video content\n\nDesign and animate high-impact motion assets for client presentation decks, bringing strategic narratives and concepts to life\n\nDevelop style frames, motion tests, and animatics to help clients and internal teams visualise the final creative direction\n\nBring 3D elements or animations into projects where relevant to add depth and visual polish to the work\n\nPrepare and output animation assets cleanly across various technical formats, aspect ratios, and digital platforms\n\nPartner with producers and creative leads to ensure motion deliverables meet project briefs, timelines, and techni",
+    "posted_at": "13h",
+    "priority": 4,
+    "first_seen": "2026-12-16T10:35:43.351518-08:00",
     "status": "active",
     "applied_at": null
   }
