@@ -1,5 +1,22 @@
 [
   {
+    "id": "317a30c7943df5d966e65bb0bda0ca29",
+    "title": "Product Designer, People Innovation Labs",
+    "company": "OpenAI",
+    "location": "New York, NY",
+    "salary": "Not listed",
+    "url": "https://www.linkedin.com/jobs/view/4502196959",
+    "source": "Linkedin",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "founders": [],
+    "posted_at": "nan",
+    "priority": 3,
+    "first_seen": "2026-12-16T21:08:32.955980-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
     "id": "1df169557b5906c8325c2a7d946daf6a",
     "title": "Assoc UI/UX Designer Intern",
     "company": "ServiceNow",
@@ -81,23 +98,6 @@
     "posted_at": "2026-12-15",
     "priority": 4,
     "first_seen": "2026-12-16T20:44:12.380354-08:00",
-    "status": "active",
-    "jd": "yes"
-  },
-  {
-    "id": "6fd683db567e9d27e3b0628724fb1511",
-    "title": "Product Engineer",
-    "company": "JTEKT Column Systems North America",
-    "location": "Hopkinsville, KY, US",
-    "salary": "Not listed",
-    "url": "https://www.indeed.com/viewjob?jk=7da4c5daf2c755cd",
-    "source": "Indeed",
-    "is_new_grad": false,
-    "is_big_tech": false,
-    "founders": [],
-    "posted_at": "2026-12-15",
-    "priority": 4,
-    "first_seen": "2026-12-16T20:44:09.968569-08:00",
     "status": "active",
     "jd": "yes"
   },
