@@ -20779,5 +20779,32 @@
     "roles": [],
     "first_seen": "2026-12-17T10:48:04.527728-08:00",
     "status": "active"
+  },
+  "9f1319daff837a685f2ff42b95226a5b": {
+    "id": "9f1319daff837a685f2ff42b95226a5b",
+    "company": "Anthropic",
+    "amount": "$100.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+    "priority": 3,
+    "blurb": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants. Artificial intelligence model developer Anthropic PBC today launched Claude Conjectures, an open catalog of potential biology discoveries found by Claude AI agents, alongside up to $100 million in grants for scientists to test them. The catalog comes out of two months of work in which Anthropic&#8217;s molecular biology team ran thousands of Claude agents across [&#8230;]\nThe post Anthropic launches Claude Conjectu",
+    "founders": [],
+    "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+    "roles": [
+      {
+        "title": "Product Designer",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5152817008",
+        "location": "San Francisco, CA | New York City, NY | Seattle, WA"
+      },
+      {
+        "title": "Product Designer, Growth",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446776008",
+        "location": "New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA"
+      }
+    ],
+    "first_seen": "2026-12-17T14:39:27.132845-08:00",
+    "status": "active"
   }
 }
