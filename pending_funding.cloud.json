@@ -1,242 +1,47 @@
 [
   {
     "item": {
-      "company": "Copley",
-      "amount": "$5.0M",
-      "stage": "Seed",
-      "investors": "Tectonic Ventures, Asymmetric Capital Partners",
+      "company": "vFunction\u2019s Amir Rapson",
+      "amount": null,
+      "stage": null,
+      "investors": null,
       "location": null,
-      "blurb": "Copley raises $5M to let B2B marketers control the performance of their campaign efforts. Copley Software Inc., an artificial intelligence-enabled software platform for business marketers, today announced a $5 million oversubscribed seed round led by Flybridge to launch its new ABM Agent, which provides demand-driven marketing solutions. Founder Collective and Tectonic Ventures also joined the round alongside existing pre-seed investors Asymmetric Capital Partners and Underscore VC, bringing tot",
+      "blurb": "vFunction\u2019s Amir Rapson on why AI can\u2019t modernize what it can\u2019t see. In the latest episode of the AppDevANGLE podcast, I spoke with Amir Rapson, founder and chief technology officer of vFunction Inc., about one of the most persistent and underestimated problems in enterprise software: the gap between AI-powered application modernization ambition and the architectural reality that makes it so difficult to execute. Vendor marketing around AI-driven [&#8230;]\nThe post vFunction&#8217;s Amir Rapson ",
       "founders": [],
       "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/16/copley-raises-5m-to-let-b2b-marketers-control-the-performance-of-their-campaign-efforts/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-16T11:06:04.797115-08:00"
-  },
-  {
-    "item": {
-      "company": "Rapidflare",
-      "amount": "$5.7M",
-      "stage": "Seed",
-      "investors": "Mucker Capital",
-      "location": null,
-      "blurb": "Rapidflare Raises $5.7M Seed. Rapidflare raises $5.7 million in seed funding led by Mucker Capital to scale its AI agents for electronics manufacturers and distributors.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/rapidflare-raises-5-7m-seed/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-16T11:06:07.838760-08:00"
-  },
-  {
-    "item": {
-      "company": "Parachute",
-      "amount": "$4.65M",
-      "stage": "Seed",
-      "investors": "Tidal Ventures",
-      "location": null,
-      "blurb": "Parachute Raises $4.65M Seed. Parachute raises $4.65M in seed funding led by Tidal Ventures to expand its AI-powered workflow platform for law firms.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/parachute-raises-4-65m-seed/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-16T11:06:10.814440-08:00"
-  },
-  {
-    "item": {
-      "company": "Surepoint",
-      "amount": null,
-      "stage": "Series A",
-      "investors": null,
-      "location": null,
-      "blurb": "Physical AI Industrial Safety Startup Surepoint Raises Series A From XPLOR Investment - Wowtale. Physical AI Industrial Safety Startup Surepoint Raises Series A From XPLOR Investment&nbsp;&nbsp;Wowtale",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42TG8tWDhpdUNUc2x3WndLMTQ2MVRYNEtuNklUc0wyMnJkQ1hYYWk0REpUT21OSjZXcFZyMWFnc1A5eDNnUW1zRndJQlM3aGJaOVd3?oc=5",
-      "priority": 8
-    },
-    "remind_at": "2026-12-16T11:06:14.322607-08:00"
-  },
-  {
-    "item": {
-      "company": "JJ&Companies",
-      "amount": null,
-      "stage": "Series A",
-      "investors": null,
-      "location": null,
-      "blurb": "Ship Automation Startup JJ&Companies Raises Series A to Expand into U.S. Maritime Market - Wowtale. Ship Automation Startup JJ&amp;Companies Raises Series A to Expand into U.S. Maritime Market&nbsp;&nbsp;Wowtale",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EMlVQQ05UQnJIczJhRkxXN2o4VzNDR3lSUUg5NnNoWmNoc0tXOGdfMDJNTEd4X2t3NGpNTDV6OFVBdVRJYjE3M1hkbGdQMklUbFFB?oc=5",
-      "priority": 8
-    },
-    "remind_at": "2026-12-16T11:06:17.233522-08:00"
-  },
-  {
-    "item": {
-      "company": "Almighty Campus",
-      "amount": null,
-      "stage": "Series A",
-      "investors": "From CRIT Ventures",
-      "location": null,
-      "blurb": "AI Math Education Startup Almighty Campus Raises Series A From CRIT Ventures - Wowtale. AI Math Education Startup Almighty Campus Raises Series A From CRIT Ventures&nbsp;&nbsp;Wowtale",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pN04zWXV1dTB5dmVqWVF4aXhldy1JR1lyNmk1TkVKdWM1WTJpQlZCSDNURGxEeklTbTJTRkk2cFBvaTZiX0k1QkRMRmZ6MzFqbHc0?oc=5",
-      "priority": 8
-    },
-    "remind_at": "2026-12-16T11:06:23.281815-08:00"
-  },
-  {
-    "item": {
-      "company": "SuperDial",
-      "amount": "$38.5M",
-      "stage": "Series B",
-      "investors": null,
-      "location": null,
-      "blurb": "SuperDial bags $38.5M to automate communications between healthcare providers and insurers. SuperDial Inc., an artificial intelligence startup that\u2019s trying to automate the Byzantine administrative hurdles of the U.S. healthcare system, said today it has raised $38.5 million in Series B funding to have a real crack at it. Today\u2019s round was led by N47 and saw participation from existing backers including SignalFire and a new debt [&#8230;]\nThe post SuperDial bags $38.5M to automate communications",
-      "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/",
-      "priority": 7
-    },
-    "remind_at": "2026-12-16T11:06:26.332552-08:00"
-  },
-  {
-    "item": {
-      "company": "Converge",
-      "amount": "$25.0M",
-      "stage": "Series B",
-      "investors": "QBE Ventures, Forgepoint Capital",
-      "location": null,
-      "blurb": "Converge Raises $25M Series B. Converge raises $25M in Series B funding from QBE Ventures and Forgepoint Capital to advance its AI-driven cyber insurance underwriting platform.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/converge-raises-25m-series-b/",
-      "priority": 7
-    },
-    "remind_at": "2026-12-16T11:06:29.168815-08:00"
-  },
-  {
-    "item": {
-      "company": "Google",
-      "amount": "$1.0B",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Google is paying $1 billion in the largest-ever children\u2019s privacy settlement\u2014and handing parents and schools an off switch for AI. The FTC settlement resolves claims that Google rolled out its Gemini chatbot to kids under 13 without parental consent\u2014and gives parents and schools a way to turn off AI in Search.",
-      "founders": [],
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+      "url": "https://siliconangle.com/2026/12/16/vfunctions-amir-rapson-on-why-ai-cant-modernize-what-it-cant-see/",
       "priority": 3
     },
-    "remind_at": "2026-12-16T11:06:32.142371-08:00"
+    "remind_at": "2026-12-16T17:13:11.700398-08:00"
   },
   {
     "item": {
-      "company": "AmericanFortress",
-      "amount": "$10.35M",
+      "company": "AI-Enabled Brain Implant",
+      "amount": "$265.0M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "AmericanFortress raises $10.35M in funding to prevent quantum attacks on bitcoin. It has been a rough few weeks for the cryptocurrency industry, which has been rocked by fears that future quantum computers may soon be able to crack the complex encryption protocols it\u2019s built on, but a startup called AmericanFortress is coming to the rescue after raising fresh funding at a $150 million valuation. All told, [&#8230;]\nThe post AmericanFortress raises $10.35M in funding to prevent quantum attacks on",
-      "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/16/americanfortress-raises-10-35m-in-funding-to-prevent-quantum-attacks-on-bitcoin/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-16T11:06:35.079557-08:00"
-  },
-  {
-    "item": {
-      "company": "Teamworks",
-      "amount": "$390.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Teamworks raises $390M at over $2.1B valuation, acquires Synergy Sports to build AI infrastructure for sports. Professional sports teams have no shortage of data. The problem is that much of it sits across disconnected systems, making it difficult for coaches and analysts to get a complete picture of an athlete. Teamworks is betting that solving this [&#8230;]\nThe post Teamworks raises $390M at over $2.1B valuation, acquires Synergy Sports to build AI infrastructure for sports first appeared on ",
-      "founders": [],
-      "source": "TechStartups",
-      "url": "https://techstartups.com/2026/12/16/teamworks-raises-390m-at-over-2-1b-valuation-acquires-synergy-sports-to-build-ai-infrastructure-for-sports/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-16T11:06:38.081451-08:00"
-  },
-  {
-    "item": {
-      "company": "Funding News Today",
-      "amount": "$605.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Startup Funding News Today, December 16, 2026: Axis, Aurascape, Halter, Goodfire, Freebuff, Irregular & More. Venture investors committed $605 million to four companies addressing the risks associated with increasingly capable artificial intelligence. Goodfire and Irregular each announced $200 million rounds to study and secure advanced models. Doppel secured $150 million to combat digital impersonation, and [&#8230;]\nThe post Startup Funding News Today, December 16, 2026: Axis, Aurascape, Halte",
-      "founders": [],
-      "source": "TechStartups",
-      "url": "https://techstartups.com/2026/12/16/startup-funding-news-today-december-16-2026-axis-aurascape-halter-goodfire-freebuff-irregular-more/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-16T11:06:53.384829-08:00"
-  },
-  {
-    "item": {
-      "company": "QI Tech",
-      "amount": "$34.5M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "QI Tech Raises $34.5M in Financing. QI Tech raises $34.5M in financing from BNDES to expand its insurance business and integrate AI into its financial product platform.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/qi-tech-raises-34-5m-other/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-16T11:06:58.980326-08:00"
-  },
-  {
-    "item": {
-      "company": "Databricks",
-      "amount": "$4.0B",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Databricks Raises $4 Billion at $236 Billion Valuation as AI Demand Surges - BigGo Finance. Databricks Raises $4 Billion at $236 Billion Valuation as AI Demand Surges&nbsp;&nbsp;BigGo Finance",
+      "blurb": "AI-Enabled Brain Implant Raises $265 Million, Challenging Musk and Altman - BigGo Finance. AI-Enabled Brain Implant Raises $265 Million, Challenging Musk and Altman&nbsp;&nbsp;BigGo Finance",
       "founders": [],
       "source": "a16z (news)",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93aVNJMkNEYmxPcF85eXZfdmkzNFRXb3hDU09GMnotb2stbEpGS0FveWdaSXZBR19MUHF3eVdaZUh3THBxU2tra0QwYkV6UWZYYXZEZ2RILVNFLUh5RG40VzhRekhLOWR2QUJNVFpnZk8ta2Z5RlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02RXRablZOS29MWTVCdURDYkp6S2sydXU3OGFVQkx6b2xULWhDMjNpVkNtQVY5Y2F5VXJKOVhtdC05ZWU4WU94dFFTc2Juak4yVU9BS2t1NGhKeC1iTjByNDJKUFEyNmluenRpUE84c05wcDc5cnc?oc=5",
       "priority": 3
     },
-    "remind_at": "2026-12-16T11:07:01.971434-08:00"
+    "remind_at": "2026-12-16T17:13:17.776744-08:00"
   },
   {
     "item": {
-      "company": "Doppel",
-      "amount": "$150.0M",
-      "stage": null,
+      "company": "Finance AI Platform Rogo",
+      "amount": "$400.0M",
+      "stage": "Series E",
       "investors": null,
       "location": null,
-      "blurb": "Doppel raises $150 million at a $1.25 billion valuation - MLQ.ai. Doppel raises $150 million at a $1.25 billion valuation&nbsp;&nbsp;MLQ.ai",
+      "blurb": "Finance AI Platform Rogo Raises $400M Series E at $3.75B Valuation - Wowtale. Finance AI Platform Rogo Raises $400M Series E at $3.75B Valuation&nbsp;&nbsp;Wowtale",
       "founders": [],
-      "source": "a16z (news)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM2wyMmNyMzJMVWdDWnN3QWd1U2hySUdySUJna0IzcHRmb2V5TGdOeHNqRlVjajZkMnVZdXJpd2pnTHllUTVUdFBjWml0OS1ESmh2QWlWUmsxU2VXVjJFLURaNWZaQ1p4QTFUdXVmSWJGZDM0dG1wSGJidW5jT1hvV2NQaHBwdFlwZEJpT1E4YUZ2ZnhjTVY3REFka3I?oc=5",
+      "source": "Sequoia (news)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tRi1CUHRYUnpBRDdMX0cyU3MtMUNNSU9ISVEtejBxTDZTSXN4Q1RTc29nb1doa0xDeTdnaWFCMHVWM3Vxa2x5dHNLZl80amxTcXpF?oc=5",
       "priority": 3
     },
-    "remind_at": "2026-12-16T11:07:04.839787-08:00"
-  },
-  {
-    "item": {
-      "company": "Polyphron",
-      "amount": "$82.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Exclusive: Polyphron raises $82M to build AI bio\u2019s \u2018verification layer\u2019 - Endpoints News. Exclusive: Polyphron raises $82M to build AI bio\u2019s \u2018verification layer\u2019&nbsp;&nbsp;Endpoints News",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRXpKVlpEdXhRcVVxbEloa1BEZi03N2hDelg3V3hGUGx0ems4a1hvRWo5a252XzdiMzVOVUZCZG5CelBUUVR4WGRFQnVIaVJVOG5xbUNrRDRXdUdkSVVFWmlwZ3FlUlZpTDZQbHhySGpGeGV6UEJkODlFVmpkZHNqNjNOMUgyalVOSXltel9sQ21KUU5tdUJjR1RCVWw?oc=5",
-      "priority": 3
-    },
-    "remind_at": "2026-12-16T11:07:07.681241-08:00"
+    "remind_at": "2026-12-16T17:13:23.546305-08:00"
   }
 ]
