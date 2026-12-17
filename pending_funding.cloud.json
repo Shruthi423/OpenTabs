@@ -1,47 +1,92 @@
 [
   {
     "item": {
-      "company": "vFunction\u2019s Amir Rapson",
-      "amount": null,
-      "stage": null,
+      "company": "PhiWorks",
+      "amount": "$2.0M",
+      "stage": "Pre-Seed",
       "investors": null,
       "location": null,
-      "blurb": "vFunction\u2019s Amir Rapson on why AI can\u2019t modernize what it can\u2019t see. In the latest episode of the AppDevANGLE podcast, I spoke with Amir Rapson, founder and chief technology officer of vFunction Inc., about one of the most persistent and underestimated problems in enterprise software: the gap between AI-powered application modernization ambition and the architectural reality that makes it so difficult to execute. Vendor marketing around AI-driven [&#8230;]\nThe post vFunction&#8217;s Amir Rapson ",
+      "blurb": "PhiWorks Raises $2 Million USD in Pre-Seed Round - The Quantum Insider. PhiWorks Raises $2 Million USD in Pre-Seed Round&nbsp;&nbsp;The Quantum Insider",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdDVXN3BoNWR6bXNjZVJaTm1hZGtaeFY5NE9zMmJZa2thQzhKMElSTHFwdWREcFFRVHV1Mm12clFxQTR0cy1ibTB4T3JaZEtGV08wMzRpanVQSElwQnlFbEhIdGxSNC1Ic3hCRGlUUFg0aTJZajFwZTVVdWxOcEFyX0ZXUFNvVFp2bGxQWUloU21xY2M?oc=5",
+      "priority": 10
+    },
+    "remind_at": "2026-12-16T23:19:41.049048-08:00"
+  },
+  {
+    "item": {
+      "company": "Koyal",
+      "amount": "$3.35M",
+      "stage": "Seed",
+      "investors": null,
+      "location": "The San Francisco",
+      "blurb": "AI filmmaking startup Koyal bags $3.35M in seed funding to turn scripts into feature-length films. Most filmmakers will scoff at the idea of using artificial intelligence tools to bring their ideas to life, but if a startup called Koyal.ai Inc. has its way, that perception will soon start to change. The San Francisco-based firm has just raised $3.35 million in funding to coincide with the launch of its new AI [&#8230;]\nThe post AI filmmaking startup Koyal bags $3.35M in seed funding to turn scri",
       "founders": [],
       "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/16/vfunctions-amir-rapson-on-why-ai-cant-modernize-what-it-cant-see/",
-      "priority": 3
+      "url": "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/",
+      "priority": 9
     },
-    "remind_at": "2026-12-16T17:13:11.700398-08:00"
+    "remind_at": "2026-12-16T23:19:43.961508-08:00"
   },
   {
     "item": {
-      "company": "AI-Enabled Brain Implant",
-      "amount": "$265.0M",
+      "company": "Flexxbotics",
+      "amount": "$6.0M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Flexxbotics Raises $6M Seed. Flexxbotics raises $6M seed round led by Momenta to accelerate its autonomous manufacturing software platform and expand Industrial AI capabilities.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/flexxbotics-raises-6m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-16T23:19:47.001115-08:00"
+  },
+  {
+    "item": {
+      "company": "Launchpoint",
+      "amount": "$45.0M",
+      "stage": "Series A",
+      "investors": null,
+      "location": null,
+      "blurb": "Launchpoint Raises $45M Series A. Launchpoint raises $45M in Series A funding led by Goodwater and GV to scale its AI-powered creator marketing and advertising platform.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/launchpoint-raises-45m-series-a/",
+      "priority": 8
+    },
+    "remind_at": "2026-12-16T23:19:50.040002-08:00"
+  },
+  {
+    "item": {
+      "company": "Cyera",
+      "amount": "$1.0B",
+      "stage": null,
+      "investors": "Accel, Coatue, Sequoia",
+      "location": null,
+      "blurb": "Cyera closes $1B investment to enhance its AI cybersecurity capabilities. Cyera Ltd., a provider of software that helps enterprises secure their data and artificial intelligence agents, has closed a $1 billion funding round. The company stated today that Cyberstarts led the Series H transaction. It was joined by Accel, Blackstone, Coatue, Goldman Sachs, MSIM, Sequoia, Temasek and all of Cyera\u2019s existing backers. The software maker [&#8230;]\nThe post Cyera closes $1B investment to enhance its AI ",
+      "founders": [],
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/16/cyera-closes-1b-investment-to-enhance-its-ai-cybersecurity-capabilities/",
+      "priority": 6
+    },
+    "remind_at": "2026-12-16T23:19:53.056731-08:00"
+  },
+  {
+    "item": {
+      "company": "Vaani AI",
+      "amount": "$1.0M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "AI-Enabled Brain Implant Raises $265 Million, Challenging Musk and Altman - BigGo Finance. AI-Enabled Brain Implant Raises $265 Million, Challenging Musk and Altman&nbsp;&nbsp;BigGo Finance",
+      "blurb": "Vaani AI Raises $1M in Funding. Vaani AI raises $1M from Bajaj Finance to advance its multilingual speech technology and enterprise voice AI infrastructure platform.",
       "founders": [],
-      "source": "a16z (news)",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02RXRablZOS29MWTVCdURDYkp6S2sydXU3OGFVQkx6b2xULWhDMjNpVkNtQVY5Y2F5VXJKOVhtdC05ZWU4WU94dFFTc2Juak4yVU9BS2t1NGhKeC1iTjByNDJKUFEyNmluenRpUE84c05wcDc5cnc?oc=5",
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/vaani-ai-raises-1m-other/",
       "priority": 3
     },
-    "remind_at": "2026-12-16T17:13:17.776744-08:00"
-  },
-  {
-    "item": {
-      "company": "Finance AI Platform Rogo",
-      "amount": "$400.0M",
-      "stage": "Series E",
-      "investors": null,
-      "location": null,
-      "blurb": "Finance AI Platform Rogo Raises $400M Series E at $3.75B Valuation - Wowtale. Finance AI Platform Rogo Raises $400M Series E at $3.75B Valuation&nbsp;&nbsp;Wowtale",
-      "founders": [],
-      "source": "Sequoia (news)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tRi1CUHRYUnpBRDdMX0cyU3MtMUNNSU9ISVEtejBxTDZTSXN4Q1RTc29nb1doa0xDeTdnaWFCMHVWM3Vxa2x5dHNLZl80amxTcXpF?oc=5",
-      "priority": 3
-    },
-    "remind_at": "2026-12-16T17:13:23.546305-08:00"
+    "remind_at": "2026-12-16T23:19:55.937556-08:00"
   }
 ]

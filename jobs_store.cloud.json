@@ -5285,7 +5285,7 @@
     "first_seen": "2026-10-20T17:20:12.443372-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-02T18:50:47.242667-08:00",
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
     "dead_strikes": 0
   },
   "6d8753d0f8b47342b2e1e9b8d0ce9c09": {
@@ -8570,10 +8570,10 @@
     "posted_at": "Recently",
     "priority": 2,
     "first_seen": "2026-11-03T19:06:45.383011-08:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-16T16:41:59.165448-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 2
   },
   "5fd56047f3b34aa47af52de4b04c3d3f": {
     "id": "5fd56047f3b34aa47af52de4b04c3d3f",
@@ -15879,7 +15879,9 @@
     "priority": 5,
     "first_seen": "2026-12-13T21:12:36.334459-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "07f7da846085ac6e024b4ee9b8a650fc": {
     "id": "07f7da846085ac6e024b4ee9b8a650fc",
@@ -15898,7 +15900,9 @@
     "priority": 3,
     "first_seen": "2026-12-13T21:12:38.080623-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "9ef43be01b74d69c653780281e90adc9": {
     "id": "9ef43be01b74d69c653780281e90adc9",
@@ -15917,7 +15921,9 @@
     "priority": 3,
     "first_seen": "2026-12-13T21:12:39.861828-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "a64a2719522092716393899b2e7374c2": {
     "id": "a64a2719522092716393899b2e7374c2",
@@ -15936,7 +15942,9 @@
     "priority": 4,
     "first_seen": "2026-12-13T21:12:41.607424-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "41f847d8e0cb3515a8e1999c98c452d7": {
     "id": "41f847d8e0cb3515a8e1999c98c452d7",
@@ -15955,7 +15963,9 @@
     "priority": 4,
     "first_seen": "2026-12-13T21:12:43.352871-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "1dffddc3e1ee271dee958ea9839e8aed": {
     "id": "1dffddc3e1ee271dee958ea9839e8aed",
@@ -15974,7 +15984,9 @@
     "priority": 2,
     "first_seen": "2026-12-13T21:12:45.108605-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "6e925a25b85fc6307cf6b047f4f287c9": {
     "id": "6e925a25b85fc6307cf6b047f4f287c9",
@@ -15994,7 +16006,9 @@
     "first_seen": "2026-12-13T21:12:47.044028-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "21b0434d31ee000645bf26423605ceee": {
     "id": "21b0434d31ee000645bf26423605ceee",
@@ -16013,7 +16027,9 @@
     "priority": 4,
     "first_seen": "2026-12-13T21:12:48.798499-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "9627b41300acccf017f16e2e93f7463a": {
     "id": "9627b41300acccf017f16e2e93f7463a",
@@ -16033,7 +16049,8 @@
     "first_seen": "2026-12-13T21:12:50.693550-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00"
   },
   "ed3fd2c1b51479823d0f5c79d163dfb4": {
     "id": "ed3fd2c1b51479823d0f5c79d163dfb4",
@@ -16053,7 +16070,9 @@
     "first_seen": "2026-12-13T21:12:52.591414-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "d2fde618398ed827f1e33f9d5c809778": {
     "id": "d2fde618398ed827f1e33f9d5c809778",
@@ -16072,7 +16091,9 @@
     "priority": 2,
     "first_seen": "2026-12-13T21:12:54.528577-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "6c55c2a5ced871bf87ab760754df919b": {
     "id": "6c55c2a5ced871bf87ab760754df919b",
@@ -16091,7 +16112,9 @@
     "priority": 2,
     "first_seen": "2026-12-13T21:12:56.425260-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "1a9bef0ecf350db967f76f6ec99497c2": {
     "id": "1a9bef0ecf350db967f76f6ec99497c2",
@@ -16111,7 +16134,8 @@
     "first_seen": "2026-12-13T21:12:58.192970-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00"
   },
   "b5a20ac77f5de2617e25be764137d1c2": {
     "id": "b5a20ac77f5de2617e25be764137d1c2",
@@ -16130,7 +16154,9 @@
     "priority": 4,
     "first_seen": "2026-12-13T21:13:00.074030-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "e3144cf424d38d4151eeec4171e46c9d": {
     "id": "e3144cf424d38d4151eeec4171e46c9d",
@@ -16150,7 +16176,8 @@
     "first_seen": "2026-12-13T21:13:01.820480-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00"
   },
   "b803827e2a9df57e69adcad06d4d5490": {
     "id": "b803827e2a9df57e69adcad06d4d5490",
@@ -16170,7 +16197,8 @@
     "first_seen": "2026-12-13T21:13:03.693397-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00"
   },
   "d08bc184d4a7c4f6779a99ffacff2edd": {
     "id": "d08bc184d4a7c4f6779a99ffacff2edd",
@@ -16189,7 +16217,9 @@
     "priority": 1,
     "first_seen": "2026-12-13T21:13:05.654926-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "0e828d54b93f111abfdf9ab0ff3319c2": {
     "id": "0e828d54b93f111abfdf9ab0ff3319c2",
@@ -16208,7 +16238,9 @@
     "priority": 3,
     "first_seen": "2026-12-13T21:13:07.542075-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "0fd4562b3aef7b5121b04f1ac9f331ba": {
     "id": "0fd4562b3aef7b5121b04f1ac9f331ba",
@@ -16228,7 +16260,8 @@
     "first_seen": "2026-12-13T21:13:09.464231-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00"
   },
   "fb8e1c81429855f0cd57406206a44b14": {
     "id": "fb8e1c81429855f0cd57406206a44b14",
@@ -16247,7 +16280,9 @@
     "priority": 1,
     "first_seen": "2026-12-13T21:13:11.389501-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "6ff53c650704ce44db42f8c34e79eaa9": {
     "id": "6ff53c650704ce44db42f8c34e79eaa9",
@@ -16266,7 +16301,9 @@
     "priority": 3,
     "first_seen": "2026-12-13T21:13:13.273349-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 0
   },
   "b9060ae0125c71a5a253a6d2b3d6487c": {
     "id": "b9060ae0125c71a5a253a6d2b3d6487c",
@@ -16285,7 +16322,9 @@
     "priority": 3,
     "first_seen": "2026-12-13T21:13:39.651569-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "dead_strikes": 1
   },
   "8e23433a7468443756d3e7c1b4257210": {
     "id": "8e23433a7468443756d3e7c1b4257210",
@@ -16305,7 +16344,8 @@
     "first_seen": "2026-12-13T21:13:41.414560-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 3
+    "jd_failed": 3,
+    "checked_at": "2026-12-16T22:48:10.108016-08:00"
   },
   "8e2f0ffe902df842751d1524ee1839f8": {
     "id": "8e2f0ffe902df842751d1524ee1839f8",
@@ -16874,6 +16914,25 @@
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-12-16T16:42:49.434425-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "9c6b6637de084f95dba73e318f34d37e": {
+    "id": "9c6b6637de084f95dba73e318f34d37e",
+    "title": "Product Designer, Aperture",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://himalayas.app/companies/tailscale/jobs/product-designer-aperture",
+    "source": "Himalayas",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Thank you for considering Tailscale.  If this job description resonates with you, please apply.",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-16T22:49:18.713507-08:00",
     "status": "active",
     "applied_at": null
   }
