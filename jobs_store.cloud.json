@@ -122,7 +122,7 @@
     "first_seen": "2026-09-22T03:22:13.749514-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "39a0c51ba0ef2d9bf145dd5fac84a850": {
@@ -479,7 +479,7 @@
     "first_seen": "2026-09-22T16:52:20.429134-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "3ccc9b1637be19693d4ea7c207929192": {
@@ -1779,7 +1779,7 @@
     "first_seen": "2026-09-29T11:25:59.052967-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "dd92cd2909c03f2a931048852dab284f": {
@@ -1800,7 +1800,7 @@
     "first_seen": "2026-09-29T11:26:00.714691-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "7fabaae9eec26e42d9eb8a373da349a1": {
@@ -1970,7 +1970,7 @@
     "first_seen": "2026-10-01T00:50:14.587166-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "68920079b4b2d7fb27ba94006d6f5e3b": {
@@ -1991,7 +1991,7 @@
     "first_seen": "2026-10-01T08:01:23.821079-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "2f5a373663b46c566dc196331aae89ce": {
@@ -2012,7 +2012,7 @@
     "first_seen": "2026-10-01T08:01:25.566330-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "6ed007abee9b78861858fd5b2e4bb4a6": {
@@ -2033,7 +2033,7 @@
     "first_seen": "2026-10-01T08:01:27.379592-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "fd152848cdf98d2338b734f7bf2db81b": {
@@ -4654,8 +4654,8 @@
     "first_seen": "2026-10-16T11:34:49.021338-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T12:45:43.341492-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "dead_strikes": 1
   },
   "a6ceb84113050f16043911cec89b64b4": {
     "id": "a6ceb84113050f16043911cec89b64b4",
@@ -4696,7 +4696,7 @@
     "first_seen": "2026-10-17T23:16:07.892002-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T12:45:43.341492-08:00"
+    "checked_at": "2026-12-18T14:57:27.884591-08:00"
   },
   "34df14fd6183f543a64d86ba7a3d94ce": {
     "id": "34df14fd6183f543a64d86ba7a3d94ce",
@@ -5159,8 +5159,8 @@
     "first_seen": "2026-10-19T13:50:48.062426-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "dead_strikes": 1
   },
   "575801b5bf1f18fe4180d7ac13c741e7": {
     "id": "575801b5bf1f18fe4180d7ac13c741e7",
@@ -5180,7 +5180,7 @@
     "first_seen": "2026-10-19T13:50:49.732807-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "8839f33ba4d5d47ddf3fe35785e23d89": {
@@ -6798,7 +6798,7 @@
     "first_seen": "2026-10-29T19:58:24.475848-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00"
+    "checked_at": "2026-12-18T14:57:27.884591-08:00"
   },
   "40ea1f3297841e3116fc406ef7b05982": {
     "id": "40ea1f3297841e3116fc406ef7b05982",
@@ -7552,7 +7552,7 @@
     "first_seen": "2026-11-03T02:36:40.240540-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T12:45:43.341492-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "b49bf66a5cc246265fb931a70d4904a5": {
@@ -7573,7 +7573,7 @@
     "first_seen": "2026-11-03T02:36:42.186812-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T12:45:43.341492-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "4e947e6955b7fc0a46f03fefe4c7e46c": {
@@ -7594,7 +7594,7 @@
     "first_seen": "2026-11-03T10:03:21.282611-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T12:45:43.341492-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "8cd1e140f14a253d3a258a279cbb4ccd": {
@@ -7615,7 +7615,7 @@
     "first_seen": "2026-11-03T10:03:24.518588-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T12:45:43.341492-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "1afd83b6e833e985429459696a4c59a4": {
@@ -7637,7 +7637,7 @@
     "first_seen": "2026-11-03T10:03:51.472940-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T12:45:43.341492-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "b526d929f03a6f70c028a2f7a9b2a7b5": {
@@ -7679,7 +7679,7 @@
     "first_seen": "2026-11-03T15:19:18.821725-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "67b29e68c850954dc196043b4377541e": {
@@ -7701,7 +7701,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-05T17:59:21.966285-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "4bc972a8c6b746b30a8766034c5d5a1d": {
@@ -9392,7 +9392,7 @@
     "first_seen": "2026-11-09T12:34:05.403424-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T12:45:43.341492-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "a990729930ad64f3d350a4e9420f065e": {
@@ -9413,7 +9413,7 @@
     "first_seen": "2026-11-09T12:34:07.161478-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T12:45:43.341492-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "8d7e49d756e3f7957f43ec025d31f93c": {
@@ -9434,7 +9434,7 @@
     "first_seen": "2026-11-09T19:06:58.936077-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T12:45:43.341492-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "a20fc30f5a629cc7344593b62fd3382e": {
@@ -12092,7 +12092,7 @@
     "first_seen": "2026-11-21T18:47:17.343508-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T12:45:43.341492-08:00"
+    "checked_at": "2026-12-18T14:57:27.884591-08:00"
   },
   "2f63f4920d2c68db0125b3b25958c815": {
     "id": "2f63f4920d2c68db0125b3b25958c815",
@@ -12112,7 +12112,7 @@
     "first_seen": "2026-11-21T18:47:18.979928-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-05T12:45:43.341492-08:00",
+    "checked_at": "2026-12-18T14:57:27.884591-08:00",
     "dead_strikes": 0
   },
   "2265d583890c4085ff129552b68a75b2": {
@@ -17357,6 +17357,25 @@
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-12-18T11:25:28.444711-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "6d4ce1c4c3f12be99da0259e4db30590": {
+    "id": "6d4ce1c4c3f12be99da0259e4db30590",
+    "title": "Brand Designer",
+    "company": "Phantom",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/phantom/e9b7f265-ea29-40f9-91df-f38950d64526",
+    "source": "Startups.Gallery",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Phantom https://phantom.com is on a mission to connect the world to the freedom of open markets. Tens of millions of people all over the world use Phantom to access global markets that never close, including perpetuals, prediction markets, tokenized assets, stablecoins and memes. Phantom users are a",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-18T14:58:23.348861-08:00",
     "status": "active",
     "applied_at": null
   }
