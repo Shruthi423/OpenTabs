@@ -1,77 +1,107 @@
 [
   {
     "item": {
-      "company": "Plumber",
+      "company": "Arul Health",
+      "amount": "$2.1M",
+      "stage": "Pre-Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Arul Health Raises $2.1M Pre-seed. Arul Health raises $2.1M in a pre-seed round led by Redesign Health to scale its AI-powered care navigation platform for patients via text and phone.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/arul-health-raises-2-1m-pre-seed/",
+      "priority": 10
+    },
+    "remind_at": "2026-12-18T07:04:48.127139-08:00"
+  },
+  {
+    "item": {
+      "company": "brightplace",
       "amount": "$2.0M",
-      "stage": "Seed",
-      "investors": "OVNI Capital",
+      "stage": "Pre-Seed",
+      "investors": null,
       "location": null,
-      "blurb": "Plumber Raises $2M Seed. Plumber raises $2M in a seed round led by OVNI Capital to scale its CI/CD security platform and automate vulnerability remediation for code pipelines.",
+      "blurb": "brightplace Raises $2M Pre-seed. brightplace raises $2M pre-seed funding to expand its AI-native rental platform and improve the housing search experience for renters and operators.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/plumber-raises-2m-seed/",
+      "url": "https://www.thesaasnews.com/news/brightplace-raises-2m-pre-seed/",
+      "priority": 10
+    },
+    "remind_at": "2026-12-18T07:04:51.591657-08:00"
+  },
+  {
+    "item": {
+      "company": "Effective AI",
+      "amount": "$10.0M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Effective AI Raises $10M Seed. Effective AI raises $10M in seed funding to build a governed AI platform for insurance carriers that integrates with existing core systems.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/effective-ai-raises-10m-seed/",
       "priority": 9
     },
-    "remind_at": "2026-12-18T00:06:15.063259-08:00"
+    "remind_at": "2026-12-18T07:04:55.353223-08:00"
   },
   {
     "item": {
-      "company": "Meadowport",
-      "amount": "$3.5M",
+      "company": "KIME",
+      "amount": "$6.2M",
+      "stage": "Seed",
+      "investors": "Seed Capital",
+      "location": null,
+      "blurb": "KIME Raises $6.2M Seed. KIME raises $6.2M in seed funding led by Seed Capital to scale its agentic operating system for AI search and autonomous marketing execution.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/kime-raises-6-2m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-18T07:04:58.294217-08:00"
+  },
+  {
+    "item": {
+      "company": "Plutas.ai",
+      "amount": "$1.36M",
       "stage": "Seed",
       "investors": null,
       "location": null,
-      "blurb": "Meadowport Raises $3.5M Seed. Meadowport raises $3.5M in seed funding to accelerate its NetSuite implementation platform Loam and grow its engineering and product teams.",
+      "blurb": "Plutas.ai Raises $1.36M in Seed Funding - FinSMEs. Plutas.ai Raises $1.36M in Seed Funding&nbsp;&nbsp;FinSMEs",
       "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/meadowport-raises-3-5m-seed/",
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdThpb2JVWng5bGV2dW5RZnpGTTBuNmFWM1dybHpWMHlKNURtZFpVVEdfZ2l6NFZCVnZ3RWlZc2w3ZzZNeFJUMVAybktsQTRrUXZsOVQxRkQxcGNNNVJzcW14aFkwS25MVG9tSllVREp4QTVKQ2kyZlBnTlZtX05KcA?oc=5",
       "priority": 9
     },
-    "remind_at": "2026-12-18T00:06:18.067188-08:00"
+    "remind_at": "2026-12-18T07:05:01.140787-08:00"
   },
   {
     "item": {
-      "company": "Edgecom Energy",
-      "amount": "$5.6M",
-      "stage": "Series A",
-      "investors": "BDC Sustainability Venture Fund",
+      "company": "Ramp",
+      "amount": "$3.0B",
+      "stage": null,
+      "investors": "Coatue",
       "location": null,
-      "blurb": "Edgecom Energy Raises $5.6M Series A. Edgecom Energy raises $5.6M Series A round led by BDC Sustainability Venture Fund to expand its AI-driven demand flexibility platform.",
+      "blurb": "Ramp Raises $3B at $78B Valuation. Ramp raises $3 billion at a $78 billion valuation led by Coatue to further develop its AI tools and expand its business banking services globally.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/edgecom-energy-raises-5-6m-series-a/",
-      "priority": 8
+      "url": "https://www.thesaasnews.com/news/ramp-raises-3b-growth-capital/",
+      "priority": 6
     },
-    "remind_at": "2026-12-18T00:06:33.946679-08:00"
+    "remind_at": "2026-12-18T07:05:03.961471-08:00"
   },
   {
     "item": {
-      "company": "InCore Semiconductors",
-      "amount": null,
-      "stage": "Series A",
+      "company": "Savitar Enterprises",
+      "amount": "$45.0M",
+      "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "InCore Semiconductors raises Series A funding to expand RISC-V and AI chip IP portfolio - TechGig. InCore Semiconductors raises Series A funding to expand RISC-V and AI chip IP portfolio&nbsp;&nbsp;TechGig",
+      "blurb": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities. Critical infrastructure management company Savitar Enterprises today announced that it has raised $45 million in new funding to accelerate the international expansion of its artificial intelligence operating system for energy and utilities. Savitar offers what it calls an AI-native operating system for energy and utility operators, covering how critical infrastructure is inspected, maintained and protected. [&#",
       "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUWlCRHZ2eVBSRnFiYnNkUkY1WUNDcVNEWmZuR25VN00wVmhPQTNkTmY3TWlVRHlXQWVGNHRBXzlSdVNZSlFxQjZWSEpVaHlaUnVVbkFBdWFzRlUzVVBLSG5MWXMxek5JVFViZTBQNV9TQ3p6Uy1KTWNDVjlwd21YYml3RkxKWE81c3VGZ080b0pZR1BPTjRPMVdzOWw3ZEtaamRmaUhVbjM3WTRoa21kdnBtWUd0SlVaUUxUc050UGNvdTdUQ08wNnE2em5maU4zVHJVY1kwRFZmYnlEVEgyS0NXdkdLUHdZaU1PUUdINjZYclJURFZ4ckttYzhSQ25fbTQ5bkpJT0NFOFZkVnfSAdcBQVVfeXFMT1ZNejBlM1Z1bWR5QXlHTUtCRUhHY2EtRElxTWpaM2pGQlN4OEk2TUdjcGJZTzVDMTQxNEdlekFBODlmWUphYzdvdGpLZC05dkpRLVJSZWlrSEh2X2drZF9Gdl9QRXJNb2dpeWZSZ2hqSWxRc0pKUkUteTdlOThMeWtTWEtHNnBBSFRDTjhZYjE5eHBncF9LbFpLZjQ0eGJWWjcyTmc5bF9xTm9hSEp0OUFPZmhtQzdYcHFIakQzOXVsZWRkdS0yZ1JzanItNDVOR2g2Znk4R1U?oc=5",
-      "priority": 8
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+      "priority": 3
     },
-    "remind_at": "2026-12-18T00:06:39.400930-08:00"
-  },
-  {
-    "item": {
-      "company": "Ellipsis Health",
-      "amount": "$70.0M",
-      "stage": "Series B",
-      "investors": null,
-      "location": null,
-      "blurb": "Ellipsis Health Raises $70M Series B for Its AI Care Manager Sage - Wowtale. Ellipsis Health Raises $70M Series B for Its AI Care Manager Sage&nbsp;&nbsp;Wowtale",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UWWFJLV8xQ2xjSHFUb2dHZnA5bUlXMXdNdWZoc3prdDZGMERuOHpWcjdXUk81T2l2Q1h2bDY1b0V6dzctSU9kaHYzRFNJNEdtejRV?oc=5",
-      "priority": 7
-    },
-    "remind_at": "2026-12-18T00:06:49.890601-08:00"
+    "remind_at": "2026-12-18T07:05:13.096047-08:00"
   }
 ]
