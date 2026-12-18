@@ -1,17 +1,77 @@
 [
   {
     "item": {
-      "company": "Crux",
-      "amount": "$100.0M",
-      "stage": "Series C",
+      "company": "Plumber",
+      "amount": "$2.0M",
+      "stage": "Seed",
+      "investors": "OVNI Capital",
+      "location": null,
+      "blurb": "Plumber Raises $2M Seed. Plumber raises $2M in a seed round led by OVNI Capital to scale its CI/CD security platform and automate vulnerability remediation for code pipelines.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/plumber-raises-2m-seed/",
+      "priority": 9
+    },
+    "remind_at": "2026-12-18T00:06:15.063259-08:00"
+  },
+  {
+    "item": {
+      "company": "Meadowport",
+      "amount": "$3.5M",
+      "stage": "Seed",
       "investors": null,
       "location": null,
-      "blurb": "Crux Raises $100M Series C to Finance AI Energy Buildout - AI Weekly. Crux Raises $100M Series C to Finance AI Energy Buildout&nbsp;&nbsp;AI Weekly",
+      "blurb": "Meadowport Raises $3.5M Seed. Meadowport raises $3.5M in seed funding to accelerate its NetSuite implementation platform Loam and grow its engineering and product teams.",
       "founders": [],
-      "source": "a16z (news)",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOGw2emhqVlBySnIydEhpcWJ6bXhWOUNlMUdrQmE2alRKeWVVcDAtaUlWTl9Gd1RhaS12bEVoTEhqQjBNMUhJOVM0WUZEeDU0bFJYczZJU05ZRWhaSElKVWtxc0Ixam1pYURHaUZGNS1ONlQ2czVVOWpySS1IYkNKdTVGV2lTNkdPX1E?oc=5",
-      "priority": 6
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/meadowport-raises-3-5m-seed/",
+      "priority": 9
     },
-    "remind_at": "2026-12-17T18:25:58.007132-08:00"
+    "remind_at": "2026-12-18T00:06:18.067188-08:00"
+  },
+  {
+    "item": {
+      "company": "Edgecom Energy",
+      "amount": "$5.6M",
+      "stage": "Series A",
+      "investors": "BDC Sustainability Venture Fund",
+      "location": null,
+      "blurb": "Edgecom Energy Raises $5.6M Series A. Edgecom Energy raises $5.6M Series A round led by BDC Sustainability Venture Fund to expand its AI-driven demand flexibility platform.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/edgecom-energy-raises-5-6m-series-a/",
+      "priority": 8
+    },
+    "remind_at": "2026-12-18T00:06:33.946679-08:00"
+  },
+  {
+    "item": {
+      "company": "InCore Semiconductors",
+      "amount": null,
+      "stage": "Series A",
+      "investors": null,
+      "location": null,
+      "blurb": "InCore Semiconductors raises Series A funding to expand RISC-V and AI chip IP portfolio - TechGig. InCore Semiconductors raises Series A funding to expand RISC-V and AI chip IP portfolio&nbsp;&nbsp;TechGig",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUWlCRHZ2eVBSRnFiYnNkUkY1WUNDcVNEWmZuR25VN00wVmhPQTNkTmY3TWlVRHlXQWVGNHRBXzlSdVNZSlFxQjZWSEpVaHlaUnVVbkFBdWFzRlUzVVBLSG5MWXMxek5JVFViZTBQNV9TQ3p6Uy1KTWNDVjlwd21YYml3RkxKWE81c3VGZ080b0pZR1BPTjRPMVdzOWw3ZEtaamRmaUhVbjM3WTRoa21kdnBtWUd0SlVaUUxUc050UGNvdTdUQ08wNnE2em5maU4zVHJVY1kwRFZmYnlEVEgyS0NXdkdLUHdZaU1PUUdINjZYclJURFZ4ckttYzhSQ25fbTQ5bkpJT0NFOFZkVnfSAdcBQVVfeXFMT1ZNejBlM1Z1bWR5QXlHTUtCRUhHY2EtRElxTWpaM2pGQlN4OEk2TUdjcGJZTzVDMTQxNEdlekFBODlmWUphYzdvdGpLZC05dkpRLVJSZWlrSEh2X2drZF9Gdl9QRXJNb2dpeWZSZ2hqSWxRc0pKUkUteTdlOThMeWtTWEtHNnBBSFRDTjhZYjE5eHBncF9LbFpLZjQ0eGJWWjcyTmc5bF9xTm9hSEp0OUFPZmhtQzdYcHFIakQzOXVsZWRkdS0yZ1JzanItNDVOR2g2Znk4R1U?oc=5",
+      "priority": 8
+    },
+    "remind_at": "2026-12-18T00:06:39.400930-08:00"
+  },
+  {
+    "item": {
+      "company": "Ellipsis Health",
+      "amount": "$70.0M",
+      "stage": "Series B",
+      "investors": null,
+      "location": null,
+      "blurb": "Ellipsis Health Raises $70M Series B for Its AI Care Manager Sage - Wowtale. Ellipsis Health Raises $70M Series B for Its AI Care Manager Sage&nbsp;&nbsp;Wowtale",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UWWFJLV8xQ2xjSHFUb2dHZnA5bUlXMXdNdWZoc3prdDZGMERuOHpWcjdXUk81T2l2Q1h2bDY1b0V6dzctSU9kaHYzRFNJNEdtejRV?oc=5",
+      "priority": 7
+    },
+    "remind_at": "2026-12-18T00:06:49.890601-08:00"
   }
 ]
