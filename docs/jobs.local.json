@@ -1,5 +1,22 @@
 [
   {
+    "id": "2fccb05a75a9e18abad50145d44fd7ee",
+    "title": "Product Designer",
+    "company": "ektello",
+    "location": "San Francisco, CA",
+    "salary": "Not listed",
+    "url": "https://www.linkedin.com/jobs/view/4503904438",
+    "source": "Linkedin",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "nan",
+    "priority": 1,
+    "first_seen": "2026-12-17T16:45:51.091857-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
     "id": "f3884c847766bcb4683d0fca78b2b295",
     "title": "Digital Product Designer",
     "company": "Above",
@@ -13749,23 +13766,6 @@
     "posted_at": "nan",
     "priority": 4,
     "first_seen": "2026-11-16T16:51:46.573911-08:00",
-    "status": "active",
-    "jd": "yes"
-  },
-  {
-    "id": "ad9c1d943aefe31970414ecdaf8b21b0",
-    "title": "UI/UX Product Designer - PIU Based compensation only",
-    "company": "Fact Finders Pro",
-    "location": "Remote, US",
-    "salary": "Not listed",
-    "url": "https://www.indeed.com/viewjob?jk=4b7d442263fb2bf7",
-    "source": "Indeed",
-    "is_new_grad": false,
-    "is_big_tech": false,
-    "founders": [],
-    "posted_at": "2026-11-16",
-    "priority": 4,
-    "first_seen": "2026-11-16T16:32:12.487116-08:00",
     "status": "active",
     "jd": "yes"
   }
