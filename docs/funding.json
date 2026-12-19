@@ -6135,37 +6135,5 @@
     "roles": [],
     "first_seen": "2026-11-18T01:33:29.998498-08:00",
     "status": "active"
-  },
-  {
-    "id": "483eecd4ade78fca82524432fd88827e",
-    "company": "Scammers",
-    "amount": "Undisclosed",
-    "stage": "?",
-    "investors": "Undisclosed",
-    "source": "Axios",
-    "url": "https://www.axios.com/2026/11/17/nvidia-investment-phishing-emails",
-    "priority": 3,
-    "founders": [
-      "Jensen Huang"
-    ],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-17T17:50:39.205854-08:00",
-    "status": "active"
-  },
-  {
-    "id": "bb9babeeefb5b28748cdd034bbc72c54",
-    "company": "Microsoft Veterans' Edelbyte",
-    "amount": "$70.0M",
-    "stage": "Seed",
-    "investors": "Sequoia",
-    "source": "Sequoia (news)",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DN1A0Mm1ubFNaSi1SMUN2cWJsLUpoc1BDWjlBZ1NUUUNrbGo5aFRsTTA5RzBGY3JLWlFwNzRLQ1ItM1dYUFpQVXZpUmpKWng4dkln?oc=5",
-    "priority": 12,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-17T17:50:34.801091-08:00",
-    "status": "active"
   }
 ]
