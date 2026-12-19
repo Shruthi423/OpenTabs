@@ -143,8 +143,8 @@
     "first_seen": "2026-09-22T03:22:15.496251-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T16:49:43.990418-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
+    "dead_strikes": 1
   },
   "4d314eccce618ca81ff6869f45f7d0d7": {
     "id": "4d314eccce618ca81ff6869f45f7d0d7",
@@ -248,7 +248,7 @@
     "first_seen": "2026-09-22T03:22:24.224681-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T16:49:43.990418-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "1edd106a29675674d38ab47075da871c": {
@@ -2264,7 +2264,7 @@
     "first_seen": "2026-10-03T03:31:25.391232-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T16:49:43.990418-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "5f476c4e977329d4eb7a012d38aa34f6": {
@@ -8101,10 +8101,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-11-03T15:20:20.342928-08:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-18T23:17:03.723469-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
+    "dead_strikes": 2
   },
   "aa25dbb7446bd019f9456395139806b8": {
     "id": "aa25dbb7446bd019f9456395139806b8",
@@ -9664,8 +9664,8 @@
     "first_seen": "2026-11-10T15:51:40.858813-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T16:49:43.990418-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
+    "dead_strikes": 1
   },
   "b52db774ac34162007b8af031ff74a7e": {
     "id": "b52db774ac34162007b8af031ff74a7e",
@@ -9685,7 +9685,7 @@
     "first_seen": "2026-11-10T15:51:42.509692-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T16:49:43.990418-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "89961d6c2131b83e42437c27e016de8b": {
@@ -9706,7 +9706,7 @@
     "first_seen": "2026-11-10T15:51:44.143304-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T16:49:43.990418-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "8ec747aa91fe6b16bd391c42e4d712e5": {
@@ -9727,7 +9727,7 @@
     "first_seen": "2026-11-10T15:51:45.970489-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T16:49:43.990418-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "f28d8e8b1a41a4d7aa15b38c6b710e81": {
@@ -10295,7 +10295,7 @@
     "first_seen": "2026-11-16T00:13:27.388646-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T16:49:43.990418-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "d0d160561b80bb331541163db87216f6": {
@@ -12282,10 +12282,10 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-11-22T20:59:19.397743-08:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-18T23:17:03.723469-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
+    "dead_strikes": 2
   },
   "832dde424ae3f7aad79dfa4bd8925cc2": {
     "id": "832dde424ae3f7aad79dfa4bd8925cc2",
@@ -12348,7 +12348,7 @@
     "first_seen": "2026-11-22T20:59:24.970530-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T10:48:48.389507-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "210884848ddb56ae45ed397bca75abd9": {
@@ -12369,7 +12369,7 @@
     "first_seen": "2026-11-22T20:59:26.829229-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T10:48:48.389507-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "f3688e701e6e7fc3de6f169fd42f47a4": {
@@ -12391,7 +12391,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-06T10:48:48.389507-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "4250d95f836c7b6d1d868c2adede4c48": {
@@ -12412,7 +12412,7 @@
     "first_seen": "2026-11-22T20:59:30.433240-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T10:48:48.389507-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "4427aae198cc5f5d7cc15fd2bdaffe35": {
@@ -12434,7 +12434,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 2,
-    "checked_at": "2026-12-06T10:48:48.389507-08:00"
+    "checked_at": "2026-12-19T05:27:27.403327-08:00"
   },
   "392af05cc0931386c46b9f6c8b375fd1": {
     "id": "392af05cc0931386c46b9f6c8b375fd1",
@@ -12476,7 +12476,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 2,
-    "checked_at": "2026-12-06T10:48:48.389507-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "f19b7344f21c791353f6a209257b8652": {
@@ -12497,7 +12497,7 @@
     "first_seen": "2026-11-22T20:59:37.711776-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T10:48:48.389507-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "9faf62c89edf48db4ffb0a5a42aa6547": {
@@ -12518,7 +12518,7 @@
     "first_seen": "2026-11-22T20:59:39.571746-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-06T10:48:48.389507-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "d09be8fde7b1e7e37ac1eda3d509ad87": {
@@ -12561,7 +12561,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-06T10:48:48.389507-08:00"
+    "checked_at": "2026-12-19T05:27:27.403327-08:00"
   },
   "a69ce09a9c305dfef10d2b8abfff26f0": {
     "id": "a69ce09a9c305dfef10d2b8abfff26f0",
@@ -12582,7 +12582,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-06T10:48:48.389507-08:00"
+    "checked_at": "2026-12-19T05:27:27.403327-08:00"
   },
   "16be09fa15b11e1a8ee848191d6435ad": {
     "id": "16be09fa15b11e1a8ee848191d6435ad",
@@ -12603,7 +12603,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 2,
-    "checked_at": "2026-12-06T10:48:48.389507-08:00",
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
     "dead_strikes": 0
   },
   "d720f4464068fa2a0acbc9e239060b77": {
@@ -12625,7 +12625,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 2,
-    "checked_at": "2026-12-06T10:48:48.389507-08:00"
+    "checked_at": "2026-12-19T05:27:27.403327-08:00"
   },
   "a50a12c822ea526c487fb5cc9a5a167d": {
     "id": "a50a12c822ea526c487fb5cc9a5a167d",
@@ -12646,7 +12646,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 1,
-    "checked_at": "2026-12-06T16:49:43.990418-08:00"
+    "checked_at": "2026-12-19T05:27:27.403327-08:00"
   },
   "4cdca58f9b8885479be870ac7ab8214d": {
     "id": "4cdca58f9b8885479be870ac7ab8214d",
@@ -12667,7 +12667,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 1,
-    "checked_at": "2026-12-06T16:49:43.990418-08:00"
+    "checked_at": "2026-12-19T05:27:27.403327-08:00"
   },
   "ae909c47980aac774b37a1c824246ead": {
     "id": "ae909c47980aac774b37a1c824246ead",
@@ -16884,7 +16884,9 @@
     "priority": 1,
     "first_seen": "2026-12-15T23:51:05.857780-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-19T05:27:27.403327-08:00",
+    "dead_strikes": 0
   },
   "90c035265acfb8dfa8b07081db4d5f6a": {
     "id": "90c035265acfb8dfa8b07081db4d5f6a",
@@ -17377,6 +17379,63 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-18T14:58:23.348861-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "5fbe94171d618f2bebe4b50d7922b27b": {
+    "id": "5fbe94171d618f2bebe4b50d7922b27b",
+    "title": "English to Ukrainian Linguist & Copy Editor for UI, Product & Marketing Content",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://himalayas.app/companies/welo-global/jobs/english-to-ukrainian-linguist-copy-editor-for-ui-product-marketing-content",
+    "source": "Himalayas",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages.",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-19T05:28:14.468423-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "fbfa9a959c57f6e320408faa94393df7": {
+    "id": "fbfa9a959c57f6e320408faa94393df7",
+    "title": "Product Designer",
+    "company": "hyperexponential",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1754326-product-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About hyperexponential (hx)\nAt hyperexponential, we're building the AI-powered platform that enables the world's most critical decisions in a \u00a37 trillion industry, which risks to take, and how to price them. These are the decisions that shape real-world outcomes: whether rockets successfully launch into space, autonomous vehicles make it to market, or communities recover after major storms.\nUntil now, insurance has been making billion-pound decisions using outdated tools. We're changing that. Our platform brings together data, AI, and human expertise to give insurers the fastest path from submission to decision - helping them move faster, act smarter, and take on more risk with confidence.\nWe're scaling globally - already trusted by nearly 50 of the world's largest insurers, with zero churn and billions in premiums flowing through hx.\nWhat began as a single product in one market has rapidly evolved into a multi-product, multi-territory platform powering every stage of pricing and underwriting. AI is at the core of what we do - from building the world's first domain-specific AI peer programmer for insurance (think GitHub Copilot with a PhD in actuarial science) to shaping agentic workflows that reinvent how this industry operates.\nWhat makes hx different is the people who build it. Here, impact isn't tied to title or tenure; it's defined by the challenges you take on and the discipline you bring. Surrounded by peers who stretch you, you'll do the best, hardest work of your life in a company engineered to endure.\nIf that sounds like you, join us in building what comes next.\nAbout the Design Team\nDesign at hx is a small, senior-minded team of product, brand and design engineering talent, and it has grown quickly this year. Together we built Xpression, our design language, and we are now extending it into an AI component system for agentic products.\nWe believe in showing rather than telling. We prototype in code and with AI tools, we critique openly, and we care about craft. We are builders: deep in what we do best, curious across the rest. Generalists and specialists both do well here.\nDesign leads at hx. We help the company see what comes next, and we are proud of what we've shipped.\nWhat you'll be doing\nLeading UX for expert users: learning how underwriters and actuaries actually work, shaping flows, information architecture and the interaction model, and testing with users before and after launch.\n\nOwning problem areas end to end across the hx platform, from framing the problem to shipping the interface, on complex and data-dense underwriting and pricing workflows.\n\nSetting a high bar for UI: hierarchy, states, interaction detail and taste, in products where clarity matters because experts use them all day.\n\nShaping Xpression and our AI component system: building and evolving components, patterns and guidelines, and working with engineering so they hold up in production.\n\nWorking as an equal with product managers and engineers on discovery, direction and delivery, and making the trade-offs explicit.\n\nPrototyping to think, using code and AI tools to test ideas quickly and put working versions in front of users and the team.\n\nHelping the design team get better through critique, shared standards and the way you work.\n\nWhat you bring\nStrong UX thinking. You can take an ambiguous, messy workflow, work out what users really need, and shape flows and an interaction model that hold up with expert users, backed by research or testing you have run yourself.\n\nExceptional UI craft, shown in a portfolio of real products. We look for strong visual hierarchy, careful interaction and states, and clear reasoning behind the choices.\n\nExperience building, scaling or governing a design system: tokens, components, documentation, and the handoff into code.\n\nA T-shaped way of working. For a designer here, that means real depth in UX, UI and systems craft, plus strong product sense: you understand the users, the business and the trade-offs well enoug",
+    "posted_at": "5h",
+    "priority": 4,
+    "first_seen": "2026-12-19T05:28:15.988950-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "acc33a78275bec608f0113efa79e1b2f": {
+    "id": "acc33a78275bec608f0113efa79e1b2f",
+    "title": "Founding Brand Designer",
+    "company": "Conduct",
+    "location": "New York",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1754226-founding-brand-designer-new-york-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "TL;DR: We are seeking a Brand Designer to shape the visual expression of Conduct\u2019s brand across every audience we serve. Conduct is building the operating system for the agentic enterprise, and our brand and visual identity should be as cutting edge as the technology behind it. Our technology is reimagining how enterprises run. Your job is to make the way Conduct looks, moves, and feels just as bold, so the future we\u2019re building is impossible to miss.\nWHY CONDUCT\nWe believe the world's largest companies should move at the speed of their ideas, not the speed of the decade-old systems they run on. Today they don't.\nEvery process change, every new product line runs into software systems layered with decades of custom code and complexity no human mind can fully comprehend. New requirements take months to ship, system migrations cost $100M+ and years of pain.\nWe're building the AI operating system that absorbs this complexity and gives enterprises back their speed and ambition. Major enterprises already trust us with their most critical systems, we've closed game-changing SI partnerships, just raised a $60M Series A, and demand is outpacing what we can service.\nWe're a small, talent-dense team doing our life's work out of London and NYC. Extreme ownership, high velocity, low-ego collaboration. What you build here shapes the company and how the world's largest companies operate. We sponsor visas and are convinced diverse teams build better products, so we especially encourage underrepresented groups in tech to reach out.\nThe role\nWe have just rebranded and have a lot of design work to do. You will take the new identity from a starting point to a brand that is impossible to miss, from the website and customer conferences to billboards, social, paid and customer videos.\nThis is a senior, hands-on role. You will sit with the founders and marketing leads to shape what we land and why, then make it real yourself. You will not need a detailed brief: you are in the room for the strategy conversation, and you bring the ideas for how design and visual language can carry it. You are the first designer, and as the team grows you will own the design function.\nWhat you'll own\nBrand visual identity. Evolve and steward the visual identity across every format, keeping it consistent through templates and an interactive brand book built in-house.\n\nConcept and storytelling. Turn complex technology into clear, compelling visual stories, working with founders, marketing and engineers.\n\nHands-on design. Website, social, paid ads, LinkedIn, out-of-home, event stands and conference environments.\n\nCreative direction. Lead photo, video and 3D production, including customer testimonial videos.\n\nAgencies and specialists. Brief and direct agencies, printers and freelancers for specialisms while we bring as much work as we can in-house.\n\nFounder partnership. Work directly with the founders, and manage them as stakeholders: explore options, explain your thinking, and hold your ground well.\n\nBrand and product as one company. Stay close to our product design.\n\nWhere design happens next. Spot creative opportunities in the go-to-market plan before anyone asks, including events, which are a major part of our marketing.\n\nAI in the workflow. Use AI tools thoughtfully to move faster without lowering the bar.\n\nWho we're looking for\nAt least two years at Head of or Director level in brand or creative, who is still hands-on and designs every day.\n\nA portfolio that shows exceptional taste, range and a point of view, with work you can explain end to end.\nExperience building brand identities and design systems, and leading integrated design across digital, motion, print and events.\n\nStrategic range: you can discuss positioning and go-to-market with a founder or marketing lead, and push on it with ideas.\n\nExperience managing founders or executives as stakeholders, and coordinating agencies and freelancers.\n\nStrong fundamentals: typography, layout, composition and hierarchy are ",
+    "posted_at": "7h",
+    "priority": 3,
+    "first_seen": "2026-12-19T05:28:17.623876-08:00",
     "status": "active",
     "applied_at": null
   }
