@@ -626,7 +626,7 @@
     "first_seen": "2026-09-24T05:17:47.523859-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-09T11:13:52.797652-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "f5f98924cb7078753d950752c87e99ca": {
@@ -647,7 +647,7 @@
     "first_seen": "2026-09-24T05:17:49.118580-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-09T11:13:52.797652-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "7ce140ec6cabdc63071c796a21e66b3c": {
@@ -668,7 +668,7 @@
     "first_seen": "2026-09-24T05:17:50.924487-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-09T11:13:52.797652-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "e41fa9324692211a4202d7e0ee27fd3b": {
@@ -1212,8 +1212,8 @@
     "first_seen": "2026-09-28T07:30:11.391639-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T01:10:01.416464-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
+    "dead_strikes": 0
   },
   "5e6d43dcd034d8d641e149b60ae4eae4": {
     "id": "5e6d43dcd034d8d641e149b60ae4eae4",
@@ -1905,7 +1905,7 @@
     "first_seen": "2026-09-30T06:41:15.307856-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-09T11:13:52.797652-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "e2c0d715f3b14444a1de7ed0aa4bd064": {
@@ -1926,7 +1926,7 @@
     "first_seen": "2026-09-30T06:41:17.096576-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-09T11:13:52.797652-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "3d3582687f9e0a47964cbdaa80fc9466": {
@@ -2327,8 +2327,8 @@
     "first_seen": "2026-10-04T15:25:27.015751-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
+    "dead_strikes": 1
   },
   "2389ad4c95275611b86401ca7809e2ab": {
     "id": "2389ad4c95275611b86401ca7809e2ab",
@@ -2348,8 +2348,8 @@
     "first_seen": "2026-10-04T15:25:28.722416-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
+    "dead_strikes": 1
   },
   "0a68990b3403f9c74ea0779286e36dc5": {
     "id": "0a68990b3403f9c74ea0779286e36dc5",
@@ -3082,7 +3082,7 @@
     "first_seen": "2026-10-05T19:23:43.293173-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00"
+    "checked_at": "2026-12-20T07:22:55.005078-08:00"
   },
   "3fca551a71abd90cb8644802a0f7df65": {
     "id": "3fca551a71abd90cb8644802a0f7df65",
@@ -3207,7 +3207,7 @@
     "first_seen": "2026-10-07T06:41:57.202770-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "bd7b90e9af4da6d8e0a9446915d7df43": {
@@ -3228,7 +3228,7 @@
     "first_seen": "2026-10-07T06:41:58.752602-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "b9746e0201333c1235fd9baa7d1acc95": {
@@ -3249,7 +3249,7 @@
     "first_seen": "2026-10-07T06:42:00.388788-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-09T11:13:52.797652-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "47bc454b57baf3d03d66f53721d1ecfc": {
@@ -3270,7 +3270,7 @@
     "first_seen": "2026-10-07T06:42:02.153454-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-09T11:13:52.797652-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "c49ac8b4f3c90ceb14322ce8e444d0ce": {
@@ -3291,7 +3291,7 @@
     "first_seen": "2026-10-07T06:42:03.930900-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-09T11:13:52.797652-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "b1e27b64c972c940e80456788a9d1205": {
@@ -11650,7 +11650,7 @@
     "first_seen": "2026-11-16T10:49:15.795679-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "5a198710c6e553ff4781c909b3ecc899": {
@@ -11671,7 +11671,7 @@
     "first_seen": "2026-11-16T10:49:17.677710-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "c1ce9992d253ad40d08275fa4d652f4e": {
@@ -11692,7 +11692,7 @@
     "first_seen": "2026-11-16T10:49:19.413991-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "eca23e4896caa36678f6f211f3fca41c": {
@@ -11734,7 +11734,7 @@
     "first_seen": "2026-11-16T18:14:56.237458-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "f2f0f75f007baa8527e86dd65c0d7c64": {
@@ -13042,7 +13042,7 @@
     "first_seen": "2026-11-24T15:11:22.654206-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "07b6cdffcfead98a4fd0061d2b43a525": {
@@ -13063,7 +13063,7 @@
     "first_seen": "2026-11-24T15:11:24.618717-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "7ab039da37468a6c9118f9856286a33c": {
@@ -13084,7 +13084,7 @@
     "first_seen": "2026-11-24T15:11:26.284491-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "c21de6a7a1adfe6bde3787ec4641c29c": {
@@ -14325,7 +14325,7 @@
     "first_seen": "2026-12-05T12:46:37.438406-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "99199037150ebbb8e5294d5e6639ed59": {
@@ -14346,7 +14346,7 @@
     "first_seen": "2026-12-05T12:46:39.135181-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-08T21:15:18.316046-08:00",
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
     "dead_strikes": 0
   },
   "3dacc5a02d607b4f5f5ffb092bd7616b": {
@@ -17009,7 +17009,9 @@
     "priority": 5,
     "first_seen": "2026-12-17T05:56:05.892220-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
+    "dead_strikes": 0
   },
   "9199638f0ee6757add432c44da28a732": {
     "id": "9199638f0ee6757add432c44da28a732",
@@ -17028,7 +17030,9 @@
     "priority": 5,
     "first_seen": "2026-12-17T05:56:07.474450-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-20T07:22:55.005078-08:00",
+    "dead_strikes": 0
   },
   "d784b61646dfe134e992468c7830130d": {
     "id": "d784b61646dfe134e992468c7830130d",
@@ -17445,6 +17449,44 @@
     "posted_at": "7h",
     "priority": 3,
     "first_seen": "2026-12-19T05:28:17.623876-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "16d69c8f61483b46dbf4823909779b1a": {
+    "id": "16d69c8f61483b46dbf4823909779b1a",
+    "title": "Founding Product Designer",
+    "company": "Alpaca Health",
+    "location": "New York City, NY",
+    "salary": "$160,000 - $200,000",
+    "url": "https://uiuxjobsboard.com/job/1754926-founding-product-designer-new-york-city-ny-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "\ud83d\udccc About Alpaca Health\nAlpaca Health enables clinicians to become entrepreneurs, starting in autism care.\nWe help clinicians launch and scale their own clinics by providing AI-powered software, payer contracting, and full back-office infrastructure. Our goal is simple: shift power in healthcare away from large consolidated entities and back to clinicians.\nWe've raised over $14M in funding from early-stage investors like Core Innovation Capital, Adverb Ventures, and South Park Commons, and are building for long-term category leadership. More importantly, we're serving hundreds of patients, while growing 30% MoM.\nThis role is full-time. We\u2019re looking for candidates based in NYC or open to relocating who are open to 5 days a week in the office.\n\ud83c\udfaf Role: Founding Product Designer\nAs our Founding Product Designer, you\u2019ll take full ownership of the 0\u21921 build of our parent-facing experience \u2014 turning a fragmented, complex journey into something simple, clear, and trustworthy for families.\nAt the same time, you\u2019ll lead a design overhaul of our provider-facing product, transforming a feature-rich but traditional EHR into a fast, intuitive, consumer-grade experience clinicians actually enjoy using.\nYou\u2019ll work across both surfaces to create a cohesive system that balances clinical depth with usability, setting the design foundation for how care is delivered at scale.\n\ud83d\udea7 What You\u2019ll Do\nOwn the 0\u21921 build of our parent-facing portal \u2014 from concept to live product\n\nDesign a seamless, consumer-grade experience for families navigating care (intake, scheduling, communication, payments)\n\nElevate our provider-facing EHR to feel intuitive, fast, and delightful \u2014 not clunky healthcare software\n\nConduct user interviews with parents, BCBAs, and staff to deeply understand workflows, pain points, and unmet needs\n\nRapidly prototype and test user flows; iterate based on real usage and feedback\n\nDefine product requirements, prioritize ruthlessly, and ship quickly alongside engineering\n\nUse AI tools (e.g., prototyping, workflow automation, copilots) to accelerate development and unlock new product capabilities\n\nBuild systems that scale \u2014 not just features \u2014 including onboarding flows, engagement loops, and operational tooling\n\nPartner cross-functionally with ops, clinical, and growth teams to ensure product drives real outcomes (faster start of care, better retention, higher utilization)\n\n\ud83e\udde0 Who You Are\nYou operate like an owner and hold a high bar for both yourself and the team.\n\nYou're looking for a mission that motivates you beyond a 9-5. We're in-office and work very, very hard.\n\nYou are extremely product-minded and execution-driven \u2014 you don\u2019t just define features, you build and ship\n\nYou have a strong intuition for consumer products and can bring that bar into healthcare\n\nYou\u2019re comfortable in ambiguity and energized by 0\u21921 environments\n\nYou talk to users constantly and turn insights into product decisions\n\nYou have a bias for action and move fast without sacrificing quality\n\nYou are fluent with modern AI tools and use them as a force multiplier in your workflow\n\nYou care deeply about building products that actually improve people\u2019s lives, not just internal tools\n\n\ud83d\ude80 Why Join\nDirect exposure to company-building at an early stage.\n\nReal ownership of critical initiatives from day one.\n\nThe opportunity to materially impact families and clinicians.\n\nA fast learning curve that few roles can match.\n\nStrong compensation package\n\n\ud83d\udcb5 Competitive salary\n\ud83d\udcc8 Meaningful equity\n\ud83c\udfe5 Health benefits\n\ud83c\udfd6\ufe0f Flexible PTO\n\ud83c\udf71 Dinner when working late",
+    "posted_at": "6h",
+    "priority": 3,
+    "first_seen": "2026-12-20T07:23:51.180307-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "167004dfc767caa34903533de0897b74": {
+    "id": "167004dfc767caa34903533de0897b74",
+    "title": "Product Designer",
+    "company": "Granted",
+    "location": "New York City, NY",
+    "salary": "$160,000 - $210,000",
+    "url": "https://uiuxjobsboard.com/job/1755026-product-designer-new-york-city-ny-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "\ud83d\udca1 About Granted\nGranted is building an AI healthcare concierge for families, starting with lowering medical bills and navigating insurance. Our AI agents proactively monitor bills, find savings and get bills lowered, with healthcare experts overseeing complex cases.\nAI is changing what's possible in healthcare, and we're building it from the ground floor. We're 30 people in New York, backed by $31M from Forerunner, RRE and SemperVirens plus founders from Hugging Face, Rocket Money and Oscar. Our founder and CEO, Julien Nakache, spent eight years as an engineering leader at Oscar Health, from pre-revenue through IPO. The team is hungry and high-trust, so your work gets seen, shipped and validated fast.\n\ud83d\udd0e The Role\nDealing with insurance is one of the most stressful things people go through, and almost nobody designs for how that feels. As our Product Designer, you'll shape the experience from the moment a confusing bill lands to the moment a family gets money back, across our mobile and web apps.\nYou'll work closely with our Head of Product, founding design engineer, product engineering and our CEO & Founder. Our design system is live, engineers ship daily, and AI keeps expanding what we can build, so good design ideas reach users fast.\nWhat You'll Do\nOwn the front end and UX for key parts of the product, from fuzzy problem to shipped and measured.\n\nMake complex, AI-driven flows feel simple and trustworthy.\n\nGet rough concepts, prototypes and tradeoffs in front of the team fast, and use them to drive decisions.\n\nHold a high bar for visual and UI craft on every surface you touch.\n\n\ud83d\udc69\u200d\ud83d\udcbb What We're Looking For\nExceptional visual and UI craft: clean hierarchy, strong typography and a real eye for polish.\n\nStrong product thinking: you can walk us through an ambiguous problem, the options you weighed and why you chose one.\n\nDeep user empathy: you design for how people feel, not just what they need to do.\n\nAI-readiness: you prototype and ship fast and have a point of view on designing AI experiences.\n\nA relentless desire to grow and learn. We care more about slope and hunger than years on a resume.\n\n\u2728 You'll Thrive Here If\nYou move with urgency and focus. You get a rough concept in front of the team in hours, and know which details matter now and which can wait.\n\nYou own the outcome, not just the mocks. You stay with a feature through build and launch, and care whether it actually worked for users.\n\nYou commit to your craft. You catch the spacing, copy or empty state nobody else flagged, and hold the bar when no one is checking.\n\nYou treat feedback as fuel. You share work early, take critique without ego, and update your view fast.\n\nYou play to win. You want to help build a category-defining company, and you care that winning means more families stop getting crushed by medical bills.\n\n\ud83e\uddb8 Working With Us\nThis is a full-time role based in our New York office near Union Square, in office Monday to Thursday with Fridays from home.\n\ud83d\udce9 To apply, include a link to your portfolio or recent work. Password-protected is fine, just share the password.\nYou don't need to check every box: if the work is strong and you're hungry to grow, we want to hear from you.",
+    "posted_at": "10h",
+    "priority": 3,
+    "first_seen": "2026-12-20T07:23:52.812067-08:00",
     "status": "active",
     "applied_at": null
   }
