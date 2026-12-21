@@ -1,5 +1,35 @@
 [
   {
+    "id": "d516fd2bf7caeaee68c931d3e2a67a65",
+    "company": "Dalpha",
+    "amount": "$35.0M",
+    "stage": "Series A",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa01wc2MtN0t0TWtuWEZ2RG55RVJmNV9CX05oRVRHdGN6QU9JblVocVN4b2NRYjNoS3I5TFhPUkN0VnhfTmRJbV9rVm1sck8yWExHNG1FQ0lrOXZoNGNPTzAtTXpWX1F2N1B5dVM5WGJ4TzFLZUk2a3RrQXdhakQyQ0V5ckJENmVRWDZfb1plcHl3bTZqWlF5NXBmb1VGazFkeDRzOQ?oc=5",
+    "priority": 8,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-20T17:46:05.644143-08:00",
+    "status": "active"
+  },
+  {
+    "id": "e2cc09c48b00dce4f628d3cd6296e0c0",
+    "company": "DALPHA",
+    "amount": "Undisclosed",
+    "stage": "Series A",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMU10ZGR4ak1XUW1PLWUtNXFYQWRFRGJRVS0xaVhIeG01czdGOWZhNEVlaERhS3NyRXA1SWtPSldsYUlCLVZCT24tU1ZZZEhFZVZsWTJVbUJiSmJPMzFLMlcxbjdxSWxBRkZrMXB5czJ5UWFlZ3Jvei1GcWdnRU95THRsUWdrZUdXQ0VwZWo1YURuUQ?oc=5",
+    "priority": 8,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-20T17:46:02.769113-08:00",
+    "status": "active"
+  },
+  {
     "id": "6eaa046ffae529fd950d56e8f7634565",
     "company": "WealthQ",
     "amount": "$2.4M",
@@ -5502,51 +5532,6 @@
     "location": null,
     "roles": [],
     "first_seen": "2026-11-19T21:05:44.092481-08:00",
-    "status": "active"
-  },
-  {
-    "id": "4fb4adfb9ac6ac379a783ca96eccf54d",
-    "company": "Enterprise AI",
-    "amount": "Undisclosed",
-    "stage": "?",
-    "investors": "Undisclosed",
-    "source": "SiliconANGLE",
-    "url": "https://siliconangle.com/2026/11/19/enterprise-ai-pushing-cloud-infrastructure-beyond-gpu-kubeconna/",
-    "priority": 3,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-19T15:45:47.237969-08:00",
-    "status": "active"
-  },
-  {
-    "id": "30d2fc6eba9beaae6a84b234fdcc6602",
-    "company": "Humyn Labs",
-    "amount": "Undisclosed",
-    "stage": "Series A",
-    "investors": "Undisclosed",
-    "source": "Funding Sweep (news)",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oU3htTy1tZG5yQUVVSTZlcHVTQklLeUdqVzVwSWhvdzd3eGNXTC1nSTdodFF2RklGb2g3YXNBRGNVb0tMZEF3LU9rUVFPU0tfUUFr?oc=5",
-    "priority": 8,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-19T15:45:43.782202-08:00",
-    "status": "active"
-  },
-  {
-    "id": "677917f05435936d995295fdc729aba6",
-    "company": "Chipverse",
-    "amount": "Undisclosed",
-    "stage": "Pre-Seed",
-    "investors": "Undisclosed",
-    "source": "Funding Sweep (news)",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53WVA2NXFBUGZrUWNFYm5PdjEtQ01OOVJfVVVCT0FKc1l3UE1pcks5bFRvaHlwcExSU0FOaVYzTVJZaGlSUEFwVEN1RDlGLUdtUFlJNlY1MWc0VmdiRVlqMl9iTVRMRjc4Q0VmOG9KUGRDOU1yZG84?oc=5",
-    "priority": 10,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-19T15:45:40.940466-08:00",
     "status": "active"
   }
 ]
