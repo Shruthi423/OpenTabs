@@ -1,5 +1,35 @@
 [
   {
+    "id": "0266268bc1df8c54e07a236aa28a2335",
+    "company": "Product-Intelligence Platform Rapidflare",
+    "amount": "$5.7M",
+    "stage": "Seed",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbEpUV2ozcWxGTW9qRWhwUTF4czdYX3BqS01yX01vb21SNVYwa0tXSlNQenA2a3dpbXNxc1hrRzlxWEZveGtUVVBGNXVNSWJENTJYbUp1V3A5cDdGUGVJaHdrMVBSUUtxQmhNTVQ5bmlNMkdNSWNXSGFIZFR2a3VPcGFzUC1rcE1KM1JHdlZucWFSemlFMWFsSzVXbUQ4SHZDTzBRaHRGX1NqdTJYMEtTTXZreGJRZTdQ?oc=5",
+    "priority": 9,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-21T10:05:09.328260-08:00",
+    "status": "active"
+  },
+  {
+    "id": "aa16f01ca835c2b5ecedc6ad004574b2",
+    "company": "Epicure Robotics",
+    "amount": "Undisclosed",
+    "stage": "Pre-Seed",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUZWdnN3aDlWdVdhdUdwbzBlUVBxYWxuaWdySEJzQ2xoRXdJUnB0VnYwVXhIaVJrZlp2N1pkMXNESl9BaDFlZjhTb3VuSy1EblFWOG5iYktXRjg4eTBNd2tFSnB5ODgtTVktLWNybkhPZVQ1ZVZIOWNOMGJyeUQyNXNQb1UwTmZLZDdtekt0Wl9ZZDRnZmlvcjVBSHRFVlNHek1yaTc5Z0lNclhRWjlfUjVuT2J6cnM?oc=5",
+    "priority": 10,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-21T10:05:03.262044-08:00",
+    "status": "active"
+  },
+  {
     "id": "6f3399fe394fd5ec4dbe513b14ae88f6",
     "company": "Aniai",
     "amount": "Undisclosed",
@@ -5396,157 +5426,6 @@
       }
     ],
     "first_seen": "2026-11-20T13:55:36.227336-08:00",
-    "status": "active"
-  },
-  {
-    "id": "1102e408ca737860e3c40ce75f720dad",
-    "company": "Sequel.io",
-    "amount": "$15.0M",
-    "stage": "?",
-    "investors": "Sorenson Capital",
-    "source": "The SaaS News",
-    "url": "https://www.thesaasnews.com/news/sequel-io-raises-15m-other/",
-    "priority": 3,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-20T06:16:29.072938-08:00",
-    "status": "active"
-  },
-  {
-    "id": "18e5072b2624e2d20acafc2846b449c4",
-    "company": "Anthropic",
-    "amount": "$900.0B",
-    "stage": "?",
-    "investors": "Undisclosed",
-    "source": "Axios",
-    "url": "https://www.axios.com/2026/11/20/anthropic-public-shareholders",
-    "priority": 3,
-    "founders": [],
-    "location": "San Francisco, CA",
-    "roles": [
-      {
-        "title": "Product Designer, Design Systems",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428124008",
-        "location": "San Francisco, CA"
-      },
-      {
-        "title": "Product Designer, Growth",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446776008",
-        "location": "San Francisco, CA"
-      },
-      {
-        "title": "Product Designer, Safeguards",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428014008",
-        "location": "San Francisco, CA | New York City, NY | Seattle, WA"
-      }
-    ],
-    "first_seen": "2026-11-20T06:16:26.193038-08:00",
-    "status": "active"
-  },
-  {
-    "id": "b1cd5a4c75a1b7e9e6137a6c1dcd133a",
-    "company": "Reflecting Sunlight From Space",
-    "amount": "Undisclosed",
-    "stage": "?",
-    "investors": "Undisclosed",
-    "source": "Crunchbase News",
-    "url": "https://news.crunchbase.com/venture/interesting-startup-deals-ai-solar-healthcare-space-tech/",
-    "priority": 3,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-20T06:16:23.001386-08:00",
-    "status": "active"
-  },
-  {
-    "id": "a726ff97188474851a83c3434f287f1d",
-    "company": "Heylist",
-    "amount": "$3.1M",
-    "stage": "Seed",
-    "investors": "Amiral Ventures",
-    "source": "The SaaS News",
-    "url": "https://www.thesaasnews.com/news/heylist-raises-3-1m-seed/",
-    "priority": 9,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-20T06:16:17.326232-08:00",
-    "status": "active"
-  },
-  {
-    "id": "4692b09864220a1c359b48fc7b1f1eb5",
-    "company": "Modern Industrials",
-    "amount": "$6.0M",
-    "stage": "Seed",
-    "investors": "Glasswing Ventures",
-    "source": "The SaaS News",
-    "url": "https://www.thesaasnews.com/news/modern-industrials-raises-6m-seed/",
-    "priority": 9,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-20T06:16:14.215043-08:00",
-    "status": "active"
-  },
-  {
-    "id": "c26e17981e0292595a439b231978571f",
-    "company": "Soket AI",
-    "amount": "Undisclosed",
-    "stage": "Seed",
-    "investors": "Bajaj Finance, Pennant Technologies",
-    "source": "The SaaS News",
-    "url": "https://www.thesaasnews.com/news/soket-ai-raises-seed-round/",
-    "priority": 9,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-20T06:16:08.071445-08:00",
-    "status": "active"
-  },
-  {
-    "id": "bd69191820857da4b2ef6c874d588675",
-    "company": "Eight by Zero",
-    "amount": "$3.0M",
-    "stage": "Seed",
-    "investors": "Undisclosed",
-    "source": "The SaaS News",
-    "url": "https://www.thesaasnews.com/news/eight-by-zero-raises-3m-seed/",
-    "priority": 9,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-20T06:16:00.234418-08:00",
-    "status": "active"
-  },
-  {
-    "id": "122d5e6fe881ede38b3eb3b2761a3570",
-    "company": "Origin Frame",
-    "amount": "Undisclosed",
-    "stage": "Pre-Seed",
-    "investors": "Venture Capital, East Ventures",
-    "source": "The SaaS News",
-    "url": "https://www.thesaasnews.com/news/origin-frame-secures-pre-seed-funding/",
-    "priority": 10,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-20T06:15:52.049400-08:00",
-    "status": "active"
-  },
-  {
-    "id": "7933fa483e778631ddbfa2c4e26e8236",
-    "company": "Khaime",
-    "amount": "Undisclosed",
-    "stage": "Pre-Seed",
-    "investors": "Launch Africa Ventures",
-    "source": "The SaaS News",
-    "url": "https://www.thesaasnews.com/news/khaime-raises-500000-pre-seed/",
-    "priority": 10,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-20T06:15:33.483324-08:00",
     "status": "active"
   }
 ]

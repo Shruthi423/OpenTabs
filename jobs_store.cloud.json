@@ -793,7 +793,7 @@
     "first_seen": "2026-09-24T13:38:16.127427-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "73237cd9463700cf877546641409be1d": {
@@ -5222,7 +5222,7 @@
     "first_seen": "2026-10-20T07:30:08.050974-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "73bb8859aa6e08d14494188e2f52ff7e": {
@@ -5243,7 +5243,7 @@
     "first_seen": "2026-10-20T07:30:09.646653-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "f022810b16a990f72098b60b0d268194": {
@@ -5264,7 +5264,7 @@
     "first_seen": "2026-10-20T07:30:11.229244-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "8904e028dd2c3772ce1663dff14b5d0d": {
@@ -5559,7 +5559,7 @@
     "first_seen": "2026-10-22T22:43:38.639493-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T16:47:36.620275-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "508ed83d316134eade8d04ec9fadffb0": {
@@ -14867,8 +14867,8 @@
     "first_seen": "2026-12-08T12:41:44.776898-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
+    "dead_strikes": 1
   },
   "e0b60a05bb08735ddad4a749d786094a": {
     "id": "e0b60a05bb08735ddad4a749d786094a",
@@ -14888,7 +14888,7 @@
     "first_seen": "2026-12-08T12:41:46.417609-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "413befcd2ee5fcc9bd48a65a12be9883": {
@@ -14909,7 +14909,7 @@
     "first_seen": "2026-12-08T12:41:47.943387-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "3cf7266471fa7f009089cd18b022cb6f": {
@@ -14930,7 +14930,7 @@
     "first_seen": "2026-12-08T21:16:16.667104-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "3140e0ecc12cd8beaee3b9c6def0b116": {
@@ -14952,7 +14952,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00"
+    "checked_at": "2026-12-21T10:03:12.723204-08:00"
   },
   "36979b536e712513078baf46061faa00": {
     "id": "36979b536e712513078baf46061faa00",
@@ -14994,7 +14994,8 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 1,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00"
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
+    "dead_strikes": 0
   },
   "a4907b9947d8d8fdcf4ad75ac71e721d": {
     "id": "a4907b9947d8d8fdcf4ad75ac71e721d",
@@ -15014,7 +15015,7 @@
     "first_seen": "2026-12-08T21:16:23.629305-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "0f51e6e4dca4647c10d47ceba7396c77": {
@@ -15035,7 +15036,7 @@
     "first_seen": "2026-12-08T21:16:25.531450-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "20a2c4263d334b3ee88e270f1aef4f1e": {
@@ -15056,7 +15057,7 @@
     "first_seen": "2026-12-08T21:16:27.386367-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "e7d9f81f966be507ff965d7fae9541bd": {
@@ -15077,7 +15078,7 @@
     "first_seen": "2026-12-08T21:16:29.135117-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "591af236ae3f1816311b78ef0f41aea6": {
@@ -15098,7 +15099,7 @@
     "first_seen": "2026-12-08T21:16:30.871106-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "e4495ad4a1f37bd0d897d6f8264cd0e6": {
@@ -15119,7 +15120,7 @@
     "first_seen": "2026-12-08T21:16:32.744138-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "88079b4dbc3aa69eccc15873a234a078": {
@@ -15140,7 +15141,7 @@
     "first_seen": "2026-12-08T21:16:34.593134-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "117b0b69dfcc5a3381f9ec40e8280893": {
@@ -15162,7 +15163,8 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00"
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
+    "dead_strikes": 0
   },
   "239b1322aa85373addc99c2163776d8f": {
     "id": "239b1322aa85373addc99c2163776d8f",
@@ -15182,7 +15184,7 @@
     "first_seen": "2026-12-08T21:16:38.170123-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "2e1103a42e2aeaf1cc14aacb1a429a9a": {
@@ -15203,7 +15205,7 @@
     "first_seen": "2026-12-08T21:16:40.026128-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "d9e38bb2e8467f3076604ad041acb8d2": {
@@ -15224,7 +15226,7 @@
     "first_seen": "2026-12-08T21:16:41.763897-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-12T00:55:01.127097-08:00",
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
     "dead_strikes": 0
   },
   "79b842ee5c2bf5153414c690919978f1": {
@@ -17178,7 +17180,9 @@
     "priority": 1,
     "first_seen": "2026-12-18T06:34:21.182310-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
+    "dead_strikes": 0
   },
   "959486dddf32ca37d4825bc2e3d5d1cb": {
     "id": "959486dddf32ca37d4825bc2e3d5d1cb",
@@ -17197,7 +17201,9 @@
     "priority": 4,
     "first_seen": "2026-12-18T06:34:22.633476-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
+    "dead_strikes": 0
   },
   "d5988beaa556da1085ada88ffeaa2f35": {
     "id": "d5988beaa556da1085ada88ffeaa2f35",
@@ -17216,7 +17222,9 @@
     "priority": 5,
     "first_seen": "2026-12-18T06:34:24.284950-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-21T10:03:12.723204-08:00",
+    "dead_strikes": 0
   },
   "ad3be57143311d17e8da53abbb16524f": {
     "id": "ad3be57143311d17e8da53abbb16524f",
@@ -17519,6 +17527,386 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-20T11:27:47.132143-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "b052c3bf68f583ca58a1f9aa68a1144b": {
+    "id": "b052c3bf68f583ca58a1f9aa68a1144b",
+    "title": "Associate Product Designer",
+    "company": "Rho",
+    "location": "New York City, United States",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/rho/eff06462-986b-417f-b47c-aabaa170284f",
+    "source": "OpenDoors",
+    "is_new_grad": true,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About UsRho is the modern banking platform built for the AI era. Startups and growth-stage companies can open accounts in minutes, issue cards, manage expenses, pay bills, and close the books \u2013 all in one connected platform backed by real human support.About the roleWe're hiring an Associate Product",
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-21T10:04:06.298010-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "7e7aae5c53567a180cc8a586b3647f46": {
+    "id": "7e7aae5c53567a180cc8a586b3647f46",
+    "title": "Product Design Intern",
+    "company": "Stripe",
+    "location": "New York, United States",
+    "salary": "Not listed",
+    "url": "https://stripe.com/careers/listing/product-design-intern/8332681",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "About StripeStripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale. M",
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-21T10:04:07.835088-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "ae6a7be1d1997ec6bd437131875c4392": {
+    "id": "ae6a7be1d1997ec6bd437131875c4392",
+    "title": "Product Design, Intern (Summer 2027)",
+    "company": "DoorDash USA",
+    "location": "San Francisco, CA, United States",
+    "salary": "Not listed",
+    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8176863-195",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "About the TeamAt DoorDash, design shapes how millions of people connect with their local economy and we put our customers at the center of our product strategy. Our design team crafts thoughtful experiences across the ecosystem, from consumers ordering their favorite meals to merchants growing their",
+    "posted_at": "Recently",
+    "priority": 1,
+    "first_seen": "2026-12-21T10:04:09.420015-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "f5a3a6a702e04a177a4193369ed1cfe5": {
+    "id": "f5a3a6a702e04a177a4193369ed1cfe5",
+    "title": "Assoc UI/UX Designer Intern",
+    "company": "ServiceNow",
+    "location": "Santa Clara, United States",
+    "salary": "Not listed",
+    "url": "https://careers.servicenow.com/jobs/jbr0003419/assoc-uiux-designer-intern?trid=2d92f286-613b-4daf-9dfa-6340ffbecf73",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "The roleWork matters. It\u2019s where we spend a third of our lives. And the workplace of the future is going to be a great place. We\u2019re dedicated to bringing that to life for people everywhere. That\u2019s why we put people at the heart of everything we do. Join our team and inspire digital transformations b",
+    "posted_at": "Recently",
+    "priority": 2,
+    "first_seen": "2026-12-21T10:04:11.021591-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "78aab4fe8ff2db7d32ecd9fbf1cce8a5": {
+    "id": "78aab4fe8ff2db7d32ecd9fbf1cce8a5",
+    "title": "Associate Product Design",
+    "company": "Robinhood",
+    "location": "New York, United States",
+    "salary": "Not listed",
+    "url": "https://job-boards.greenhouse.io/robinhood/jobs/8469693?t=gh_src%3D&amp;gh_jid=8469693",
+    "source": "OpenDoors",
+    "is_new_grad": true,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "Join us in building the future of finance.Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you\u2019re ready to be at the epicenter of this historic cul",
+    "posted_at": "Recently",
+    "priority": 3,
+    "first_seen": "2026-12-21T10:04:12.742292-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "2a549179c7166490736ca94b2bc67f8b": {
+    "id": "2a549179c7166490736ca94b2bc67f8b",
+    "title": "UX/UI Designer",
+    "company": "Torentify",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://www.torentify.com/jobs/6b26ef815e3d74a8d4bbe9ed",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About AjaiaAjaia is an AI implementation consultancy and product studio. We help organizations move from AI experimentation to measurable return on investment across four practices: AI Strategy and Advisory, Workforce Training and Enablement, Process Optimization, and Custom AI Development. Our work",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-21T10:04:14.474656-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "2fdfb5df3258e9ad6b321fa72067b619": {
+    "id": "2fdfb5df3258e9ad6b321fa72067b619",
+    "title": "Product Designer",
+    "company": "C3 AI",
+    "location": "Redwood City, United States",
+    "salary": "Not listed",
+    "url": "https://c3.ai/job-description/8841933002?gh_jid=8841933002&gh_src=f3649ba92",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "We are seeking a Product Designer to help design C3 AI applications and support our design system. You'll work alongside other designers to understand customer issues, create innovative solutions, and deliver products that allow our customers to make fast and accurate business decisions. You design",
+    "posted_at": "Recently",
+    "priority": 2,
+    "first_seen": "2026-12-21T10:04:16.090969-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "7d4b0691943636db1af82316611e4eb3": {
+    "id": "7d4b0691943636db1af82316611e4eb3",
+    "title": "Delivery Analyst, UX Design",
+    "company": "Deloitte",
+    "location": "Gilbert, United States",
+    "salary": "Not listed",
+    "url": "https://apply.deloitte.com/en_US/careers/InviteToApply?jobId=364856",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Position SummaryOur Deloitte Customer team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, Generative AI, transformative technologies, and creative design. We can enhance customer experiences and drive sustained growth and custom",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-21T10:04:17.822767-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "863615d137c0ea065ea1269b056ec532": {
+    "id": "863615d137c0ea065ea1269b056ec532",
+    "title": "Product Designer",
+    "company": "Amazon.com Services LLC",
+    "location": "Culver City, United States",
+    "salary": "Not listed",
+    "url": "https://atoz.amazon/en-us/jobs/job/10628728?cmpid=SPLICX0248M",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "As a Product Designer on this team, you will support and work alongside other product designers across the full spectrum of the UX design process from discovery and research to concept development, wireframes, and high-fidelity mocks spanning multiple platforms. In collaboration with business leader",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-21T10:04:19.591829-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "3e78d0029408f44034cddacdb5f18e41": {
+    "id": "3e78d0029408f44034cddacdb5f18e41",
+    "title": "2027 Early Career Associate Product Designer",
+    "company": "Anduril Industries",
+    "location": "Costa Mesa, United States",
+    "salary": "Not listed",
+    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5265088007?gh_jid=5265088007",
+    "source": "OpenDoors",
+    "is_new_grad": true,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "WHAT YOU\u2019LL DOYou will develop a deep understanding of how Software Product Design plays an integral role in shaping experiences in the autonomous and command &amp; control domains.You will define experiences based on an understanding of product goals, business, customer, and user needs.You will hon",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-21T10:04:21.199435-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "9dcfc715d4679ee7a6a3e126d2519f79": {
+    "id": "9dcfc715d4679ee7a6a3e126d2519f79",
+    "title": "User Experience Designer",
+    "company": "The Home Depot",
+    "location": "Houston, United States",
+    "salary": "Not listed",
+    "url": "https://careers.homedepot.com/job/24326149/user-experience-designer-houston-tx",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Position PurposeAt Global Custom Commerce (A Home Depot Company), we get UX; it is baked into our DNA. Now we are expanding our team to drive new initiatives. As a member of the UX team, you will work with other strategists, designers, and researchers to help craft end-to-end experiences and identif",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-21T10:04:22.924442-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "46af659b9549b28542deba16c85c3186": {
+    "id": "46af659b9549b28542deba16c85c3186",
+    "title": "UX Design Intern",
+    "company": "Emma \u2013 The Sleep Company",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://jobs.lever.co/emma-sleep/62288105-2325-467a-b6e4-f43129de7123",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "We are Emma \u2013 The Sleep Company. Founded in 2015, we have grown into the world\u2019s largest direct-to-consumer (D2C) sleep brand, with a presence in over 20 markets and more than 35 Emma stores across Europe.\u202fOur mission is simple: to develop sleep comfort products that empower our customers to awaken",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-21T10:04:24.649098-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "5bffec73d05d3bee956c6c002568ac47": {
+    "id": "5bffec73d05d3bee956c6c002568ac47",
+    "title": "UX/UI Designer (Graduate)",
+    "company": "Native",
+    "location": "London, United Kingdom",
+    "salary": "Not listed",
+    "url": "https://native-design.jobs.personio.com/job/2943500?_pc=1697322",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Your missionNative designs products that get made. Since 1997 we've worked across the US, Europe and Asia for the companies that take the object seriously: Bowers &amp; Wilkins, Bang &amp; Olufsen, Audi, Coloplast, Baxter, Bentley, HP and others we can't name yet. Along the way we've collected more",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-21T10:04:26.245897-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "d02a5cb3f1039dc53044032705e45b40": {
+    "id": "d02a5cb3f1039dc53044032705e45b40",
+    "title": "Product UI/UX Designer - Junior Level",
+    "company": "Embedding VC",
+    "location": "San Francisco, United States",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/embedding-vc/9fa3c147-2caa-4231-bd99-3cb7d76c180a",
+    "source": "OpenDoors",
+    "is_new_grad": true,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "\ud83c\udfac About OpenArtAt OpenArt, we\u2019re building the future of visual storytelling. Our mission is to empower creators to bring their ideas to life through cutting\u2011edge AI image and video generation. We\u2019re at the forefront of a new wave of social media content\u2014where creativity, storytelling, and technology",
+    "posted_at": "Recently",
+    "priority": 1,
+    "first_seen": "2026-12-21T10:04:27.971158-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "9f77d87373cb3fef1e8cad1c05ed4a43": {
+    "id": "9f77d87373cb3fef1e8cad1c05ed4a43",
+    "title": "Product Design Intern (2027)",
+    "company": "GoFundMe",
+    "location": "San Francisco, United States",
+    "salary": "Not listed",
+    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380503",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Want to help us, help others? We\u2019re hiring!&nbsp;GoFundMe is the world\u2019s most powerful community for good, dedicated to helping people help each other. By uniting individuals and nonprofits in one place, GoFundMe makes it easy and safe for people to ask for help and support causes\u2014for themselves and",
+    "posted_at": "Recently",
+    "priority": 1,
+    "first_seen": "2026-12-21T10:04:29.696614-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "abe896ed490a7d272beee1a26fb54f5d": {
+    "id": "abe896ed490a7d272beee1a26fb54f5d",
+    "title": "Motion Designer",
+    "company": "Evolving Web",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1757826-remote-anywhere-motion-designer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Motion designer freelance\nEnglish version below\nEvolving Web recherche un motion designer et monteur vid\u00e9o freelance pour collaborer avec nous sur une s\u00e9rie de vid\u00e9os tout au long de 2027 et potentiellement au-del\u00e0. Le travail couvre trois volets : EvolveDigital (evolvedigital.com), notre s\u00e9rie de sommets et notre communaut\u00e9 sur la strat\u00e9gie num\u00e9rique, l'open source, l'IA, l'UX et l'accessibilit\u00e9; des vid\u00e9os d'\u00e9tudes de cas sur les propres projets d'Evolving Web; et des vid\u00e9os pour nos clients.\nNous cherchons un seul partenaire, de pr\u00e9f\u00e9rence dans le cadre d'une entente forfaitaire, afin que vous puissiez planifier votre travail autour d'un flux r\u00e9gulier de projets et que nous puissions b\u00e2tir ensemble un style visuel coh\u00e9rent. Nous avons d\u00e9j\u00e0 une vid\u00e9o d'ouverture et un ensemble de templates : vous b\u00e2tirez donc sur une identit\u00e9 existante plut\u00f4t que de partir de z\u00e9ro.\nNous privil\u00e9gions une personne multidisciplinaire, \u00e0 l'aise pour monter des vid\u00e9os dans un outil comme Premiere Pro, exporter son travail vers Canva afin que notre \u00e9quipe puisse l'utiliser et le mettre \u00e0 jour, et utiliser Claude pour animer autant que possible. Vous travaillerez dans le cadre de syst\u00e8mes de design et de lignes directrices de marque \u00e9tablis, les n\u00f4tres et ceux de nos clients; vous devez donc \u00eatre \u00e0 l'aise d'en apprendre de nouveaux rapidement.\nVous avez un portfolio ou un demo reel qui pr\u00e9sente votre travail de montage et de motion design? Nous serions ravis de le voir!\nCe que comprend le travail\nVid\u00e9os actuelles- 4 vid\u00e9os pr\u00eates \u00e0 monter, dont 2 sont d\u00e9j\u00e0 en cours mais n\u00e9cessitent des voix off et du motion design.\nR\u00e9sum\u00e9s des sommets- pour chacun de nos 3 sommets de 2027, une vid\u00e9o des temps forts et une s\u00e9rie de courts clips pour les r\u00e9seaux sociaux, mont\u00e9s \u00e0 partir d'images film\u00e9es par quelqu'un d'autre.\n\u00c9tudes de cas d'Evolving Web- des vid\u00e9os d'\u00e9tudes de cas sur les projets r\u00e9alis\u00e9s pour nos clients.\nProjets clients- travail vid\u00e9o pour les clients d'Evolving Web, d\u00e9fini et chiffr\u00e9 projet par projet.\nFacultatif, si le budget le permet- de courts clips promotionnels pour les activit\u00e9s de la communaut\u00e9 EvolveDigital et pour notre s\u00e9rie de webinaires mensuels.\nDans votre r\u00f4le de motion designer, vous allez\nMonter des images d'\u00e9v\u00e9nements en vid\u00e9os des temps forts, en extraits de conf\u00e9renciers et en contenus pour les r\u00e9seaux sociaux qui prolongent la port\u00e9e d'EvolveDigital au-del\u00e0 de chaque sommet.\nAjouter des motion graphics, des titres et du texte anim\u00e9 qui rendent nos vid\u00e9os claires et engageantes.\nTravailler avec notre vid\u00e9o d'ouverture et nos templates existants, et les adapter au besoin.\nCr\u00e9er des vid\u00e9os d'\u00e9tudes de cas qui montrent l'impact des projets clients d'Evolving Web, et produire des vid\u00e9os pour nos clients.\nUtiliser Claude pour cr\u00e9er des animations et des motion graphics partout o\u00f9 c'est possible.\nExporter le travail termin\u00e9 et les \u00e9l\u00e9ments r\u00e9utilisables vers Canva afin que notre \u00e9quipe puisse les utiliser et les mettre \u00e0 jour.\nTravailler dans le respect des syst\u00e8mes de design et des lignes directrices de marque d'EvolveDigital, d'Evolving Web et de nos clients.\nSoigner les finitions, notamment le rythme, la couleur, le son, la musique, les titres et les sous-titres.\nAdapter les vid\u00e9os aux formats de LinkedIn et d'autres plateformes sociales.\nPartager des rough cuts, int\u00e9grer les commentaires et livrer les projets dans les d\u00e9lais.\nQuel type de comp\u00e9tences faut-il pour r\u00e9ussir?\nEnviron 5 ans d'exp\u00e9rience pratique en montage vid\u00e9o et en motion design, id\u00e9alement en agence ou dans un environnement marketing interne.\nUn portfolio ou un demo reel solide qui pr\u00e9sente votre travail de montage et de motion design, incluant id\u00e9alement des r\u00e9sum\u00e9s d'\u00e9v\u00e9nements ou des vid\u00e9os d'\u00e9tudes de cas.\nUne bonne connaissance de Premiere Pro, avec une familiarit\u00e9 avec After Effects, Photoshop, Illustrator, Figma et Canva.\nUn profil multidisciplinaire : \u00e0 l'aise de passer du montage vid\u00e9o au motion design et au design graphique.\nDe l'exp\u00e9rience avec des out",
+    "posted_at": "8h",
+    "priority": 5,
+    "first_seen": "2026-12-21T10:04:31.319778-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "5f4681d007fbb4101b29ace768f0cf7f": {
+    "id": "5f4681d007fbb4101b29ace768f0cf7f",
+    "title": "UX Researcher I",
+    "company": "User Research International",
+    "location": "Seattle, WA",
+    "salary": "$79,040 - $104,000",
+    "url": "https://uiuxjobsboard.com/job/1756026-ux-researcher-i-seattle-wa-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "ABOUT THE ROLE\nUser Research International is seeking a junior UX Researcher to support qualitative research focused on safety and human performance. Working with senior researchers and client partners, you will prepare and conduct studies, analyze data, and communicate findings.\nExperience in driver safety, aviation safety, or medical safety , plus hands-on experience with eye tracking or driving simulation , is required.\n\nLOCATION & WORK SCHEDULE\nLocation: Seattle, WA (Hybrid \u2014 required in-office Tuesday\u2013Thursday, up to 5 days/week based on study schedules).\nWorking Hours: Monday\u2013Thursday, 10:00 AM\u20136:00 PM; Friday, 9:00 AM\u20135:00 PM.\nSalary: $38 - $50 / hr\nRelocation & Commute: Candidates must reside within commuting distance of the Seattle office or relocate prior to start. Relocation assistance is not provided.\nKEY RESPONSIBILITIES\nHelp develop research plans, interview guides, participant screeners, and study materials.\nConduct interviews, usability evaluations, and observational research following study protocols and participant safety procedures.\nSet up and operate research equipment, independently troubleshoot equipment and software issues, and escalate when additional technical support is needed.\nCoordinate participant scheduling, study logistics, and documentation.\nAnalyze research data to identify behavioral patterns, usability issues, and potential safety concerns.\nContribute to reports, presentations, and actionable recommendations.\nMaintain accurate records and protect participant information according to established procedures.\nREQUIRED QUALIFICATIONS\nAt least two years of relevant experience in UX research, human factors, ergonomics, or a related field.\nMust have a valid drivers license and willingness to test drive on the road.\nResearch experience in driver safety, aviation safety, or medical safety.\nHands-on experience with eye tracking or driving simulation.\nExperience conducting or supporting qualitative research with human participants.\nMA/MS in human factors, HCI, psychology, ergonomics, or a closely related field.\nAbility to troubleshoot technical issues independently, learn new technologies, and manage assigned work within project timelines.\nStrong communication, collaboration, organization, and analytical skills.\nPREFERRED QUALIFICATIONS\nFamiliarity with attention, distraction, workload, situational awareness, or human error.\nExperience combining qualitative findings with eye-tracking or simulator data.\nExperience conducting research in laboratory or simulation environments\nBenefits Health/vision/dental insurance coverage\n\n401(k)\n\nPaid vacation and sick time\n\nPaid holidays\n\nEQUAL OPPORTUNITY EMPLOYER: User Research values diversity and seeks to offer a safe, respectful, enjoyable workplace for all people. User Research International provides equal employment opportunities (EEO) to all employees and applicants for employment without regard to race, religion, color, national origin, caste, sex, sexual orientation, gender identity or expression, pregnancy, age, genetic information, disability, or veteran/military status.",
+    "posted_at": "9h",
+    "priority": 3,
+    "first_seen": "2026-12-21T10:04:33.046780-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "1feb3bc2da36c7a6203b9e353202613d": {
+    "id": "1feb3bc2da36c7a6203b9e353202613d",
+    "title": "Product Designer (UX/UI)",
+    "company": "Think of Us",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1755526-remote-latin-america-product-designer-ux-ui",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "This role is open to candidates based in LATAM, Africa, and Eastern Europe. Please note that as this role supports U.S.-based clients, candidates must be available to work during U.S. business hours aligned with the client\u2019s time zone.\nOur client is a highly technical nonprofit organization that uses technology, data, research, policy, and lived experience to improve outcomes for young people and families impacted by the foster care system.\nRole Overview\nThe Product Designer (UX/UI) will design intuitive, visually polished, and highly functional experiences for the organization's proprietary enterprise platform. Initial projects will support internal systems such as a custom CRM, hiring software, and other workflow tools currently managed across multiple third-party platforms.\nLocation\nFully Remote (Work from Home) | 9:00 AM \u2013 5:00 PM EST\nKey Responsibilities\nUX & Product Design\nDesign user-centered experiences for internal platforms, including CRM, hiring, workflow, knowledge management, and operational tools.\n\nTranslate business needs and user feedback into user flows, wireframes, prototypes, high-fidelity UI designs, and detailed developer handoff materials.\n\nSimplify complex workflows into intuitive, easy-to-navigate product experiences.\n\nCreate interfaces that help internal teams complete work more efficiently, accurately, and confidently.\n\nVisual Design & Interaction Design\nCreate polished, modern user interfaces that feel engaging and enjoyable to use.\n\nDesign thoughtful interaction details, including hover effects, micro-animations, transitions, states, and feedback mechanisms.\n\nEnsure products are visually consistent, accessible, responsive, and aligned with an evolving design system.\n\nHelp establish reusable UI components, design patterns, and visual standards as the platform grows.\n\nPrototyping & User Feedback\nCreate clickable prototypes to test ideas before engineering resources are committed.\n\nPartner with internal stakeholders to gather feedback, identify usability issues, and refine product experiences.\n\nSupport feedback sessions with internal users, young people, community members, or other relevant stakeholders when needed.\n\nIncorporate feedback into practical design improvements while balancing user needs, organizational priorities, and technical constraints.\n\nAI-Native Design Practices\nUse AI-enabled design and prototyping tools to accelerate ideation, research synthesis, wireframing, design exploration, and iteration.\n\nStay current on emerging AI-forward design workflows and recommend tools that improve quality and speed.\n\nDesign AI-enabled product experiences that are clear, trustworthy, and easy for users to understand and navigate.\n\nCross-Functional Collaboration\nWork closely with the Full-Stack Developer to ensure designs are technically feasible and accurately implemented.\n\nCollaborate with the Project Manager to align design deliverables with timelines, priorities, and stakeholder feedback.\n\nCommunicate design rationale clearly to technical and non-technical stakeholders.\n\nQualifications\nExperience\n2+ years of experience in product design, UX/UI design, digital product design, or a related role.\n\nExperience designing web applications, dashboards, internal platforms, SaaS products, workflow tools, or CRM-style systems.\n\nA strong portfolio demonstrating UX thinking, polished visual design, prototypes, and interaction design.\n\nExperience using Figma or similar product design and prototyping tools.\n\nExperience creating user flows, wireframes, interactive prototypes, high-fidelity UI designs, design systems, and developer handoff documentation.\n\nExperience with AI-enabled design, prototyping, or research tools is strongly preferred.\n\nFamiliarity with micro-interactions, animations, and modern web application design patterns.\n\nSkills\nStrong proficiency with Figma or similar product design and prototyping tools.\n\nStrong understanding of UX, UI, information architecture, usability, responsive design, and acce",
+    "posted_at": "9h",
+    "priority": 5,
+    "first_seen": "2026-12-21T10:04:34.773479-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "87afcd947d00955268a8ab4150e666d0": {
+    "id": "87afcd947d00955268a8ab4150e666d0",
+    "title": "UI/UX Designer",
+    "company": "City Of New York",
+    "location": "Queens, NY",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1758526-ui-ux-designer-queens-ny-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Job Description\nThe New York City Department of Correction (DOC) is an integral part of the City\u2019s evolving criminal justice system, participating in reform initiatives and strategies aimed to move the City towards a smaller jail system without compromising public safety. The DOC is responsible for maintaining a safe and secure environment for our employees, visitors, volunteers, and people in our custody. Importantly, safe jails enable DOC to provide people in custody with the tools and opportunities they need to successfully re-enter their communities. The DOC operates facilities and court commands across the five boroughs with more than 7,500 diverse professionals and knowledgeable experts.\n\nThe IT Division (ITD) is seeking a UI/UX Designer to design, build and maintain enterprise web and mobile applications that help DOC become a modern digital agency. The ideal candidate combines strong design skills with a user-centered approach and can turn complex workflows into simple, intuitive interfaces. The UI/UX Designer will work with architects, developers, product owners and business users to make sure every solution fit DOC's operational needs and strategic vision.\n\nResponsibilities include but are not limited to:\n-Conduct user research, including stakeholder interviews, field observations, surveys and usability\ntesting, to understand how DOC staff work. Use the findings to simplify complex operational workflows\nfor people working in fast-paced, mission-critical settings.\n-Design intuitive, responsive web interfaces, from sketches and wireframes through interactive prototypes\nand high-fidelity designs, using tools such as Figma.\n-Design native and cross-platform mobile apps for iOS and Android that staff use on agency-managed\ndevices. Follow Apple Human Interface Guidelines and Material Design, and plan for on-the-go use and\nareas with limited connectivity.\n-Build functional front-end prototypes and interface components using HTML5, CSS3, JavaScript and\nmodern frameworks such as React, and work closely with developers on implementation.\n-Create and maintain DOC's design system, style guide and reusable component library so web and\nmobile applications look and work consistently. Make sure all designs meet accessibility standards,\nincluding WCAG and Section 508.\n-Work with enterprise architects, developers, business analysts, product owners and business users in an\nagile environment to refine user stories and build user acceptance test (UAT) scenarios. Present design\nconcepts and new features for technical and non-technical audiences.\n\nIT PROJECT SPECIALIST - 95710\nQualifications\n1. A baccalaureate degree from an accredited college in computer science, engineering, human computer interaction, interactive media, digital and graphics design, data visualization, communication or a related field, and four years of satisfactory full-time experience related to the area(s) required by the particular position and a specialization in a relevant technology, process, methodology and/or domain; or\n\n2. An associate degree from an accredited college in computer science, engineering, human computer interaction, interactive media, digital and graphics design, data visualization, communication or a related field, and six years of satisfactory full-time experience related to the area(s) required by the particular position and a specialization in a relevant technology, process, methodology and/or domain; or\n\n3. A baccalaureate degree from an accredited college, and eight years of satisfactory full-time experience related to the area(s) required by the particular position and a specialization in a relevant technology, process, methodology and/or domain; or\n\n4. Education and/or experience which is equivalent to \"1\", \"2\", or \"3\" above.\nAdditional Information\nThe City of New York is an inclusive equal opportunity employer committed to recruiting and retaining a diverse workforce and providing a work environment that is free from discrimination and ha",
+    "posted_at": "11h",
+    "priority": 4,
+    "first_seen": "2026-12-21T10:04:36.495364-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "5e8d7cd4ba011ba6652f7e617e603adf": {
+    "id": "5e8d7cd4ba011ba6652f7e617e603adf",
+    "title": "Founding Brand Designer",
+    "company": "Conduct",
+    "location": "NYC, US or London, UK",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/conduct/42e465e9-4382-4f61-aa72-09847058dca8",
+    "source": "Startups.Gallery",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "TL;DR: We are seeking a Brand Designer to shape the visual expression of Conduct\u2019s brand across every audience we serve. Conduct is building the operating system for the agentic enterprise, and our brand and visual identity should be as cutting edge as the technology behind it. Our technology is rei",
+    "posted_at": "Recently",
+    "priority": 4,
+    "first_seen": "2026-12-21T10:04:38.145981-08:00",
     "status": "active",
     "applied_at": null
   }
