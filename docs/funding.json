@@ -1,5 +1,22 @@
 [
   {
+    "id": "4ac6c76c07f9bffce119475ad18fd718",
+    "company": "OpenHands",
+    "amount": "$100.0M",
+    "stage": "?",
+    "investors": "Fujitsu Ventures",
+    "source": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+    "priority": 3,
+    "founders": [
+      "Thom Wolf. The"
+    ],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-21T16:57:57.106382-08:00",
+    "status": "active"
+  },
+  {
     "id": "0266268bc1df8c54e07a236aa28a2335",
     "company": "Product-Intelligence Platform Rapidflare",
     "amount": "$5.7M",
@@ -5380,52 +5397,6 @@
     "location": null,
     "roles": [],
     "first_seen": "2026-11-21T09:51:59.501630-08:00",
-    "status": "active"
-  },
-  {
-    "id": "8cdffaafa0498e059386d146e9092d32",
-    "company": "AI-Native SEO Agency",
-    "amount": "$21.0M",
-    "stage": "?",
-    "investors": "Undisclosed",
-    "source": "First Round (news)",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45YkUzNkJMQ01GQjhWdWN5blYwUnZ2RDVVaUJhY0tJTjhDRGQ2MldDbHdkX0xoRXQ0T3IyLWtPRzVIZTItSDdxMVZDRXR5N0VZS1NRUW1rNTdSSjN6ODEzRndrOEdtdw?oc=5",
-    "priority": 3,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-20T13:55:41.846052-08:00",
-    "status": "active"
-  },
-  {
-    "id": "969c293109b3bacd3da097313e13cfec",
-    "company": "Anthropic Stock Sinks",
-    "amount": "$3.79B",
-    "stage": "?",
-    "investors": "Undisclosed",
-    "source": "TechStartups",
-    "url": "https://techstartups.com/2026/11/20/top-tech-news-roundup-for-today-november-20-2026-anthropic-stock-slides-gta-vi-hits-3-79-billion-nvidia-faces-subpoena-more/",
-    "priority": 3,
-    "founders": [],
-    "location": "San Francisco, CA",
-    "roles": [
-      {
-        "title": "Product Designer, Design Systems",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428124008",
-        "location": "San Francisco, CA"
-      },
-      {
-        "title": "Product Designer, Growth",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446776008",
-        "location": "San Francisco, CA"
-      },
-      {
-        "title": "Product Designer, Safeguards",
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5428014008",
-        "location": "San Francisco, CA | New York City, NY | Seattle, WA"
-      }
-    ],
-    "first_seen": "2026-11-20T13:55:36.227336-08:00",
     "status": "active"
   }
 ]
