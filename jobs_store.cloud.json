@@ -311,7 +311,7 @@
     "first_seen": "2026-09-22T03:22:29.873420-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-14T15:04:34.041499-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "7b6bee2ac981bf3153494d6365160faa": {
@@ -940,7 +940,7 @@
     "first_seen": "2026-09-25T10:14:43.228538-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "2176990d574c00ec3797d4b0e1a30dac": {
@@ -982,7 +982,7 @@
     "first_seen": "2026-09-25T16:29:08.186164-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-14T15:04:34.041499-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "0b53bb078bcdfad538d6de9257c13b28": {
@@ -2809,7 +2809,7 @@
     "first_seen": "2026-10-05T09:00:02.317654-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "f3853b3d5e1e247abaf22482c514f28f": {
@@ -2872,7 +2872,7 @@
     "first_seen": "2026-10-05T09:00:36.623251-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "0a581bcabb05b325dee204d5f12f2d58": {
@@ -2893,7 +2893,7 @@
     "first_seen": "2026-10-05T09:00:38.254248-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "e1358debc2de849fc762e05987576e6a": {
@@ -4339,7 +4339,7 @@
     "first_seen": "2026-10-13T03:53:36.201665-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "87426913689cd614bbe5b378150bb4cb": {
@@ -4360,7 +4360,7 @@
     "first_seen": "2026-10-13T03:53:37.898491-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "d49bb815cb1a287df1c54d47f599f873": {
@@ -4381,7 +4381,7 @@
     "first_seen": "2026-10-13T03:53:39.700353-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "d8f9800b476a33b0ce69fcf028ea612d": {
@@ -4402,7 +4402,7 @@
     "first_seen": "2026-10-13T10:54:32.269823-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "87fe2efed863e887806dcafc5d61f45a": {
@@ -4549,7 +4549,7 @@
     "first_seen": "2026-10-14T13:17:17.138319-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "ec6c0d22eda261690bfd26fee225658d": {
@@ -4633,7 +4633,7 @@
     "first_seen": "2026-10-15T15:51:16.535642-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "4ed36a62030d61f33bd7667f633c0fb6": {
@@ -4675,7 +4675,7 @@
     "first_seen": "2026-10-17T04:37:11.326834-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "f30cef694fb296143e31443ece08fa73": {
@@ -6460,10 +6460,10 @@
     "posted_at": "Recently",
     "priority": 1,
     "first_seen": "2026-10-28T03:02:57.703597-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-21T23:13:26.945426-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
+    "dead_strikes": 2
   },
   "4ccd36022f43f8c318527e0ef6dafab8": {
     "id": "4ccd36022f43f8c318527e0ef6dafab8",
@@ -13336,7 +13336,7 @@
     "first_seen": "2026-11-26T01:05:09.621233-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "f28cdb1ca57cfe73981b04dc0b0926db": {
@@ -15588,10 +15588,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-09T11:14:45.783296-08:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-21T23:13:26.945426-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
+    "dead_strikes": 2
   },
   "5b0c84a5d65ebc8a2ade99000c983c89": {
     "id": "5b0c84a5d65ebc8a2ade99000c983c89",
@@ -15633,7 +15633,7 @@
     "first_seen": "2026-12-10T17:50:12.081206-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "e08ce47ac7608e5642533243360e1840": {
@@ -15654,7 +15654,7 @@
     "first_seen": "2026-12-10T17:50:13.985382-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "4ef1eb0c54b57caf7998da03bc894356": {
@@ -15675,7 +15675,7 @@
     "first_seen": "2026-12-10T17:50:15.662280-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "b8173531a3052421a5fbe9a812a07b99": {
@@ -15696,7 +15696,7 @@
     "first_seen": "2026-12-10T17:50:17.411624-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "75e7236dca44789300b2ff359bfa2742": {
@@ -15717,7 +15717,7 @@
     "first_seen": "2026-12-10T17:50:19.137487-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "d229ee744b1612a02935d58e353a463b": {
@@ -15738,7 +15738,7 @@
     "first_seen": "2026-12-10T17:50:20.808036-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-13T21:11:43.148874-08:00",
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
     "dead_strikes": 0
   },
   "bd366b5c4761f3ed50437a1e1553cf22": {
@@ -17453,7 +17453,8 @@
     "priority": 5,
     "first_seen": "2026-12-19T05:28:14.468423-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-22T07:11:17.988510-08:00"
   },
   "fbfa9a959c57f6e320408faa94393df7": {
     "id": "fbfa9a959c57f6e320408faa94393df7",
@@ -17472,7 +17473,9 @@
     "priority": 4,
     "first_seen": "2026-12-19T05:28:15.988950-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
+    "dead_strikes": 0
   },
   "acc33a78275bec608f0113efa79e1b2f": {
     "id": "acc33a78275bec608f0113efa79e1b2f",
@@ -17491,7 +17494,9 @@
     "priority": 3,
     "first_seen": "2026-12-19T05:28:17.623876-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-22T07:11:17.988510-08:00",
+    "dead_strikes": 0
   },
   "16d69c8f61483b46dbf4823909779b1a": {
     "id": "16d69c8f61483b46dbf4823909779b1a",
@@ -18043,7 +18048,7 @@
     "first_seen": "2026-12-21T16:56:21.468479-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 1
+    "jd_failed": 2
   },
   "21cae4b146c6fd53fe7c102d0adfda0d": {
     "id": "21cae4b146c6fd53fe7c102d0adfda0d",
@@ -18253,7 +18258,7 @@
     "first_seen": "2026-12-21T16:56:42.192207-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "a8917e580d1e78a6396b3547c4737a38": {
     "id": "a8917e580d1e78a6396b3547c4737a38",
@@ -18446,7 +18451,7 @@
     "first_seen": "2026-12-21T16:57:23.904385-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "5ade9178146b97aaec4b002ff1d68fbe": {
     "id": "5ade9178146b97aaec4b002ff1d68fbe",
@@ -18466,7 +18471,7 @@
     "first_seen": "2026-12-21T16:57:25.658980-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "7b239e8158c822978ee8decec03a43b1": {
     "id": "7b239e8158c822978ee8decec03a43b1",
@@ -18505,7 +18510,7 @@
     "first_seen": "2026-12-21T16:57:29.252858-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "7a51e4c51d07c9e719d62b111183dbba": {
     "id": "7a51e4c51d07c9e719d62b111183dbba",
@@ -18563,7 +18568,7 @@
     "first_seen": "2026-12-21T16:57:34.688678-08:00",
     "status": "active",
     "applied_at": null,
-    "jd_failed": 2
+    "jd_failed": 3
   },
   "c155877314f60fa80557c07681a6b856": {
     "id": "c155877314f60fa80557c07681a6b856",
@@ -18600,6 +18605,158 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-21T23:14:21.313010-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "9b1758d9b53368ef86ccbe44105a741a": {
+    "id": "9b1758d9b53368ef86ccbe44105a741a",
+    "title": "Product Design Intern",
+    "company": "Illumio",
+    "location": "Sunnyvale, United States",
+    "salary": "Not listed",
+    "url": "https://www.illumio.com/company/job-listing?ashby_jid=a047eb49-ac58-46f7-9043-b226f74a5605",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Onwards Together!Illumio is the leader in ransomware and breach containment, redefining how organizations contain cyberattacks and enable operational resilience.&nbsp;Powered by the Illumio AI Security Graph, our breach containment platform identifies and contains threats across hybrid multi-cloud e",
+    "posted_at": "Recently",
+    "priority": 2,
+    "first_seen": "2026-12-22T07:12:10.417154-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "515ed140f5e56fb4f7ab0190fbebbc20": {
+    "id": "515ed140f5e56fb4f7ab0190fbebbc20",
+    "title": "Product Designer",
+    "company": "Cube",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1764926-product-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "CUBE are a global RegTech business defining and implementing the gold standard of regulatory intelligence for the financial services industry. We deliver our services through intuitive SaaS solutions, powered by AI, to simplify the complex and everchanging world of compliance for our clients.\nWhy us?\n\ud83c\udf0d CUBE is a globally recognized brand at the forefront of Regulatory Technology. Our industry-leading SaaS solutions are trusted by the world\u2019s top financial institutions globally.\n\ud83d\ude80 In 2024, we achieved over 50% growth, both organically and through two strategic acquisitions. We\u2019re a fast-paced, high-performing team that thrives on pushing boundaries\u2014continuously evolving our products, services, and operations. At CUBE, we don\u2019t just keep up we stay ahead.\n\ud83c\udf31 We believe our future is built by bold, ambitious individuals who are driven to make a real difference. Our \u201cmake it happen\u201d culture empowers you to take ownership of your career and accelerate your personal and professional development from day one.\n\ud83c\udf10 With over 700 CUBERs across 19 countries spanning EMEA, the Americas, and APAC, we operate as one team with a shared mission to transform regulatory compliance. Diversity, collaboration, and purpose are the heartbeat of our success.\n\ud83d\udca1 We were among the first to harness the power of AI in regulatory intelligence, and we continue to lead with our cutting-edge technology. At CUBE, You will work alongside some of the brightest minds in AI research and engineering in developing impactful solutions that are reshaping the world of regulatory compliance.\nProduct Designer\nAbout the role:\nWe're looking for a proactive product designer with hybrid skills across research, UX, UI and prototyping. You use AI to speed up every stage of design: understanding the user, ideation, iteration, testing and build. You enjoy product design, new Figma features and new AI ways of working, and you're a great team player who stays calm under pressure in a fast-paced scale-up.\nUser centricity:\nYou love user-centred design and have experience using quantitative data to shape decisions and improve customer outcomes. You think in systems and join the dots across a customer experience through flow diagrams and process mapping. You can run your own user and stakeholder research and move quickly to a first prototype to find out what works. You understand how front-end is built, and you're excited by Figma and Claude Code and can work with an existing design system in GitHub and Figma.\nWhat you'll do:\nYou'll design front-end applications for CUBE in AI regulatory technology, used by compliance and risk teams in large financial institutions. You'll work in a team of designers who will bring you up to speed on product strategy, design systems and UX concepts. You'll use Figma, Claude Code, GitHub and Vercel, with AI at every stage to move faster and improve our customers' experiences.\nYou'll bring:\n3+ years experience in B2B and SaaS\n\nStartup or scale-up experience\n\nA portfolio showing user-centricity, flows, UI, prototypes and outcomes\n\nExperience of quantitative and qualitative research, and of using analytics to track the outcome of your work\n\nFluency in Figma\n\nComfort in Claude Code or other AI design tools\n\nCuriosity about users and the business, and a habit of learning the product you design for\n\nClear communication\n\nHard work and a positive can-do attitude\n\nNice to have:\nExperience in RegTech or a similar industry\n\nInterested?\nIf you are passionate about leveraging technology to transform regulatory compliance and meet the qualifications outlined above, we invite you to apply. Please submit your resume detailing your relevant experience and interest in CUBE.\u200b\nCUBE is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.",
+    "posted_at": "6h",
+    "priority": 4,
+    "first_seen": "2026-12-22T07:12:11.922799-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "78562e543826830625d0044bd460f7d7": {
+    "id": "78562e543826830625d0044bd460f7d7",
+    "title": "Product Designer",
+    "company": "Conduct",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1765226-product-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "TL;DR: We\u2019re expanding our Conduct\u2019s design team, and we\u2019re looking for talented product designers. You\u2019ll help decide what we build, shape how different people work within the platform, and set the standard for good design across the company.\nWhy Conduct\nWe believe the world's largest companies should move at the speed of their ideas, not the speed of the decade-old systems they run on. Today they don't.\nEvery process change, every new product line runs into software systems layered with decades of custom code and complexity no human mind can fully comprehend. New requirements take months to ship, system migrations cost $100M+ and years of pain.\nWe're building the AI operating system that absorbs this complexity and gives enterprises back their speed and ambition. Major enterprises already trust us with their most critical systems, we've closed game-changing SI partnerships, just raised a $60M Series A, and demand is outpacing what we can service.\nWe're a small, talent-dense team doing our life's work out of London and NYC. Extreme ownership, high velocity, low-ego collaboration. What you build here shapes the company and how the world's largest companies operate. We sponsor visas and are convinced diverse teams build better products, so we especially encourage underrepresented groups in tech to reach out.\nThe role\nAs Conduct grows, we need designers who can make complex enterprise workflows easy to understand and design those tools and environments for people to work together.\nYou\u2019ll design how people work with AI agents to understand complex systems, decide what to change and review the work. That takes strong design craft, sharp product judgement and the ability to work through technical trade-offs.\nYou\u2019ll join a design team that leads product-wide initiatives and partners with other teams on theirs. We work in small project teams, pairing designers and engineers from the first customer conversations through prototyping, testing internal builds and shipping to customers.\nWhat you'll own\nProduct experience. Design the full journey for the initiatives you lead, from how users start work to how they complete it. Make sure the experience holds together when people switch tools or hand work over.\n\nDesign problem framing. Work directly with customers to understand how they get things done and where they get stuck. Agree with the team on what to solve, then test early prototypes to see whether the proposed design addresses the problem.\n\nHuman\u2013agent interactions. Design how people direct agents, follow their progress and steer the work as it happens. Decide when an agent should ask for input or approval.\n\nVisual and interaction patterns. Refine the layout, typography, motion and behaviour of the experiences you design. Work with designers and engineers to turn recurring solutions into patterns other teams can reuse.\n\nThe quality of what ships. Work with engineers through implementation, review the experience in the product and resolve usability and craft issues before release. When needed, make and ship changes yourself\n\nWhat we're looking for\nYou\u2019ve taken complex product work from an unclear brief to launch. You can point to shipped work where your judgement shaped what the team built and how it worked.\n\nStrong product judgement. You can work out which problem is worth solving and explain the trade-offs behind your decisions.\n\nExcellent interaction design and visual craft. You can make complex work easy to follow while keeping the details people need to make decisions.\n\nCuriosity about technology. You want to understand how the systems you design for actually work.\n\nA builder's mindset. You see a gap and fill it, you move quickly, and you stay hands-on whatever your seniority.\n\nComfort with ambiguity and the pace of a fast-growing startup.\n\nGenuine conviction about the problem Conduct solves. Experience in building enterprise software or AI tools is a strong plus.\n\nAn appetite for being in the office every day, close to the team ",
+    "posted_at": "7h",
+    "priority": 4,
+    "first_seen": "2026-12-22T07:12:13.576608-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "33b6191d79654ecf8701297c7a6a1971": {
+    "id": "33b6191d79654ecf8701297c7a6a1971",
+    "title": "UX/UI Designer",
+    "company": "Native",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1764026-ux-ui-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Your mission\nNative designs products that get made. Since 1997 we've worked across the US, Europe and Asia for the companies that take the object seriously: Bowers & Wilkins, Bang & Olufsen, Audi, Coloplast, Baxter, Bentley, HP and others we can't name yet. Along the way we've collected more international design awards than any independent studio in Europe. We've turned down every offer to be acquired because independence is what lets us tell a client the truth.\n\nWe're looking for a curious, collaborative and talented Graduate UX/UI Designer with a sharp eye for detail and a real love of craft to join our studio in Shoreditch. This is a role for someone at the start of their career who wants to learn fast, work on real client projects from day one, and grow alongside some of the best people in the industry.\n\nYou will shape experiences for human beings, across sectors such as consumer electronics, healthcare, life sciences, wellness, and automotive. Working across visual design, interaction models and user experiences, and you'll be equally at home mapping a journey end-to-end as you are crafting the user interface that makes it beautiful.\n\nAt Native, you'll work with some of the world's best designers, developers, anthropologists, strategists, and engineers to make experiences that people fall in love with. Your profile\nYou\nWe expect proficiency in Figma, Miro, and Adobe Creative Suite as well as the latest in AI design tooling. Beyond the basics, here's an idea of the sort of Graduate UX/UI Designer we hope is reading this:\nVisually Creative: You can take a brief, a n idea o r just an oppor tunity an d help d evelop inspiring, d isti nct and purpo se ful visual design direc tions .\nCraft-Led: You have a strong grasp of typography, layout and visual hierarchy, and an obsessive attention to detail. You care about getting things pixel perfect.\nUser- Centred : You understand user- centred design principles and when to apply them, from early sketches and user flows through to wireframes, mock-ups and prototypes.\nMulti-Platform: You're comfortable designing for different screen sizes and input methods across web, mobile, touch and physical interfaces, and you know your way around the iOS and Android design libraries.\nTechnically Curious: You understand the basics of HTML and what browsers can do, and you keep up with new tools, technologies and trends in visual, interaction and motion design.\nAI-Curious: You explore new AI tools and think about how they could sharpen your workflow - not for novelty, but to elevate speed, craft and thinking.\nClear Communicator: You can explain your thinking to designers, developers, clients and non-technical colleagues alike, and you're as comfortable working independently as you are in a team.\nEarly Experience: You've recently graduated in a relevant discipline. An internship, placement or freelance work in a studio or agency environment is a bonus.\nAdaptable: We're not afraid to scrap an idea. Sometimes, we build it, test it, and start again. If that excites you rather than worries you, you'll fit right in.\nPassionate: A passion for what you do is essential. We believe the best creatives genuinely enjoy their work.\nWhy us?\nUs\nYes, there's complimentary breakfast and plenty of snacks, but that's not all we have to offer. Here's what you can expect from us:\nAnnual Leave 25 days' holiday plus bank holidays. We actively encourage you to take your leave.\nEnhanced Parental Leave Enhanced maternity and paternity pay.\nPrivate Healthcare Bupa private medical insurance, including 24/7 GP access, mental health support, and specialist care. A health and wellness cashback plan.\nWellbeing & Fitness 40% discount across the Hussle Gym network. Access to YuLife wellbeing and fitness benefits, including mindfulness resources, company-wide challenges and cash rewards.\nProfessional Development Opportunities for learning and development, access to industry talks, exhibitions, and visiting speakers.\nStudio Culture Regu",
+    "posted_at": "7h",
+    "priority": 4,
+    "first_seen": "2026-12-22T07:12:15.157504-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "f3884c847766bcb4683d0fca78b2b295": {
+    "id": "f3884c847766bcb4683d0fca78b2b295",
+    "title": "Digital Product Designer",
+    "company": "Above",
+    "location": "Chicago, IL",
+    "salary": "$125,000 - $145,000",
+    "url": "https://uiuxjobsboard.com/job/1762426-digital-product-designer-chicago-il-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "The Role\nAs a Digital Product Designer at Above you\u2019ll shape digital products and experiences from early concept through final execution. You\u2019ll solve real user problems and bring a refined visual sensibility to the work\u2014creating experiences that are intuitive, distinctive, and thoughtfully crafted.\nYou\u2019ll work closely with strategists, UX designers, and technologists to develop ideas, design interfaces, and bring products to life across screens and platforms.\nOur projects span websites, apps, human-machine interfaces (HMI), and connected products for some of the world\u2019s most exciting brands. You\u2019ll join a small, growing team in the US, closely connected to our studios in Sweden.\nBeyond the craft, you\u2019ll help shape how we work, the culture we build, and the designers who join us next.\n\nThis full time role is based in Chicago at our West Loop office. As part of Eidra\u2019s expanding US footprint, you'll help establish our reputation for engineering excellence, strategy, and design in the American market. You must be in Chicago or willing to relocate to be considered for this role as we require a minimum of 3 days in-office per week. Applicants must be authorized to work in the U.S.\n\nAlong with your application, please provide a portfolio of your work to be considered for this role.\nWhat you'll do\nDevelop concepts and visual directions that define the character of a product or experience.\n\nTranslate user needs and product goals into thoughtful, usable interfaces.\n\nDefine the look and feel of digital products, from typography, color and imagery to motion and micro-interactions.\n\nTranslate brand identities into expressive, flexible interfaces and design systems.\n\nBring ideas to life through prototypes and refine them with designers and technologists.\n\nPresent work to clients and teammates, explaining the thinking behind your decisions.\n\nExplore what AI makes possible, both in how we work and what we create.\n\nMentor other designers and help raise the creative bar across the team.\n\nAbout you\nYou don\u2019t need to tick every box, but we hope you recognize yourself in most of these:\nYou have an eye for detail and a drive to create work that stands out, moves people, and pushes boundaries.\n\nYou care about how things work as much as how they look.\n\nYou\u2019re curious about what\u2019s next in design, technology, and culture\u2014and that curiosity shows in your work.\n\nYou think in ideas, not just layouts, and can carry a concept through to execution.\n\nYou enjoy collaborating, give and receive feedback generously, and leave your ego at the door.\n\nYou\u2019re humble, self-driven and at home in multidisciplinary teams.\n\nWhat you bring\n~7+ years of experience in digital design, ideally in an agency or studio.\n\nA portfolio showing thoughtful product design, strong concepts and exceptional visual craft.\n\nExperience designing across platforms and building and maintaining design systems.\n\nFluency in prototyping and motion, showing how an experience moves\u2014not just how it looks.\n\nHands-on experience with AI-enabled design tools and workflows.\n\nStrong presentation and storytelling skills.\n\nWhat we offer\nA chance to work with global brands on diverse, high-impact digital projects.\n\nA personal coach and a development plan you build together.\n\nThe annual base salary range for this position is 125,000-145,000 USD, with individual compensation based on relevant experience, skills, and qualifications.\nAt Eidra/Above in the United States, we offer a competitive salary package complemented by comprehensive benefits that prioritize employee well-being, reflecting our Nordic heritage. We provide a range of healthcare benefits, including a fully subsidized insurance premium option for employees and their families. Our vacation policy promotes work-life balance with flexible time off, requiring a minimum of 3 weeks off per year. We encourage employees to take vacations in 2-week increments to truly detach and recharge. Our culture emphasizes inclusive decision-making, collaboration, an",
+    "posted_at": "8h",
+    "priority": 4,
+    "first_seen": "2026-12-22T07:12:16.833749-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "c9e56c2880c935cc582182b0583de196": {
+    "id": "c9e56c2880c935cc582182b0583de196",
+    "title": "Growth Brand Designer",
+    "company": "Tin Can",
+    "location": "Seattle, WA",
+    "salary": "$100,000 - $140,000",
+    "url": "https://uiuxjobsboard.com/job/1765326-growth-brand-designer-seattle-wa-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Tin Can\nWe're bringing the landline back. Not because we miss busy signals or getting kicked off the internet, but because we think kids deserve a little more connection and a little less screen time. Meet Tin Can: the new-school landline for friends. A screen-free, app-free (for kids, anyway), spam-free phone that gives kids the freedom to call their favorite people, build independence, and do a little more of what childhood is all about. No scrolling. No algorithms. No nonsense. Just good old-fashioned conversation, with a few new-school tricks.\nWe're a team of big thinkers, makers, and former kids who believe technology can do a whole lot more good. We're here to make connection fun again. And yes, we have opinions about phone cords.\nThe role\nWe're looking for a Growth Brand Designer with excellent taste, a big imagination, and a knack for making the internet a little more interesting.\nYou'll sit at the intersection of brand and growth, creating thumb-stopping, conversation-starting creative across paid social, display, web, lifecycle email, and campaigns. But we're not looking for someone who thinks performance creative has to look like performance creative. We want someone who can elevate the everyday, find the unexpected, and make even the smallest ad feel like a little piece of the wonderful world of Tin Can. Think good taste meets playful instincts. A strong visual point of view meets a healthy disregard for boring. Someone who knows the difference between what's trending and what's actually cool, and who can bring that sensibility to work that also moves the numbers.\nThis is a hands-on creative role with plenty of room to think big. You'll partner closely with Growth to dream up campaign ideas, explore new creative territories, test hypotheses, and shape the strategy behind the work. You'll bring ideas to the table, challenge the usual playbook, and help us find new ways to show up in a pretty crowded internet.\nYou'll make a lot of things, learn from what works, and keep making them better. You care about performance, but you care just as much about the brand. You know that a good test can teach us something, but a great idea can make someone feel something. And you believe the best growth creative can do both.\nYou'll report to the Design Director and partner with the Growth Brand Copywriter, working closely with Growth, Product Design, and Brand Strategy to make sure every touchpoint feels like it came from the same wonderfully weird place.\nWhat you'll dial in\nBring the good ideas. Dream up original campaign concepts, creative angles, and visual worlds that make people stop scrolling, pick up on something unexpected, and maybe tell a friend.\n\nBe a creative partner to Growth. Partner with Growth to shape campaign strategy, develop test hypotheses, and pitch ideas that go beyond the usual bag of tricks. Bring your brain, not just your Figma file..\n\nCreative that\u2019s cool. Design paid social, display ads, lifecycle emails, campaign assets, landing page creative, and whatever other strange and wonderful things we dream up. Make every touchpoint sound, look, and feel unmistakably Tin Can.\n\nGive performance a better connection. Bring a distinctive visual point of view to high-volume creative. Make it clever, considered, memorable, and full of personality. Who said conversion creative has to look like conversion creative?\n\nTest the signal. Develop variations, experiment with hooks, explore new visual approaches, and use performance data to make the work smarter. Keep what works. Question what doesn't. Never let the spreadsheet be the creative director.\n\nRing in the new. Bring product launches, features, partnerships, and big Tin Can moments to life with ideas that feel fresh, culturally clued-in, and full of character.\n\nGet systems on the line. Build templates, asset kits, and creative systems that help us make more good stuff, faster. Scalable doesn't have to mean soulless.\n\nStay on brand frequency. Work with Brand to ",
+    "posted_at": "9h",
+    "priority": 3,
+    "first_seen": "2026-12-22T07:12:18.396327-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "e847f397da663abe64d2629da46496c5": {
+    "id": "e847f397da663abe64d2629da46496c5",
+    "title": "UI/UX Designer II/III",
+    "company": "Fuse Integration",
+    "location": "San Diego, CA",
+    "salary": "$95,000 - $125,000",
+    "url": "https://uiuxjobsboard.com/job/1762626-ui-ux-designer-ii-iii-san-diego-ca-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Who we are:\nFuse builds innovative communications, networking, and computing solutions that improve the sharing of information, video, text, and voice among operators distributed throughout the airborne, maritime, and ground environments. We are a technology firm creating in-house software, network and hardware solutions that support our noble cause of advancing warfighter capabilities with elegant, user-focused communications, networks, and software systems.\nAbout this role:\nWe are seeking an experienced and highly proficient UI/UX Designer with at least five years of professional experience to join our team. In this role, you will design complex, user-centered interactions for specialized applications that support warfighters operating in demanding airborne, maritime, and ground environments. Your work will directly influence the usability, functionality, and operational effectiveness of tools that are critical to mission success.\nThe ideal candidate combines strong UI/UX expertise with a passion for creating intuitive solutions to complex problems. You will collaborate with cross-functional teams to translate user needs and technical requirements into cohesive, accessible designs that support those who serve.\nWhat you\u2019ll do:\n1. UI/UX Design, Prototyping, and Design System Development\nInterface Design: Design intuitive, efficient, and user-centered interfaces for complex software applications while balancing operational needs, technical constraints, and established visual standards.\nPrototyping and Wireframing: Create low- and high-fidelity wireframes, prototypes, interaction concepts, and user flows that clearly communicate intended functionality and support informed design decisions.\nDesign System Management: Help finalize, implement, and maintain our new UI design system, creating scalable components, patterns, and guidelines that deliver consistent, accessible user experiences across products. Collaborate with designers, engineers, and product teams to drive adoption, evolve the system based on user and business needs, and ensure high-quality implementation.\n2. User Research, Exploration, and Usability Evaluation\nDesign Research: Research and explore design options for new and evolving features. Translate findings into practical recommendations that account for user workflows, mission demands, implementation feasibility, and product objectives.\nUser-Centered Evaluation: Conduct or support user research to understand user responsibilities, operational environments, workflows, and challenges. Apply real-world feedback to refine designs and ensure that proposed solutions enable rapid, accurate decision-making.\nUsability and Functional Testing: Test the usability and functionality of design concepts and components. Review implemented interfaces against approved designs, identify improvements, and collaborate with development teams to resolve usability and consistency issues.\n3. Cross-Functional Collaboration and Agile Delivery\nAgile Design Support: Partner with project managers, product managers, and software teams to meet design needs in an Agile environment. Contribute across the product lifecycle, from exploration and requirements clarification through implementation review and continuous improvement.\nStakeholder Collaboration: Work closely with leadership, production teams, engineers, and other stakeholders to align user needs, business objectives, technical requirements, and delivery schedules. Communicate design intent and rationale clearly to both technical and nontechnical audiences.\nAdaptability and Execution: Maintain accuracy, clarity, and design quality while working under tight deadlines and shifting priorities. Proactively identify design risks, resolve ambiguity, and help teams make practical decisions without losing sight of the intended user experience.\nExperience: At least five years of professional UI/UX design experience, preferably involving complex, technical, mission-critical, or highly specialized app",
+    "posted_at": "9h",
+    "priority": 4,
+    "first_seen": "2026-12-22T07:12:20.128307-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "20f861a5035a9321a30d9fb256896e6d": {
+    "id": "20f861a5035a9321a30d9fb256896e6d",
+    "title": "Product Designer",
+    "company": "Cape",
+    "location": "New York",
+    "salary": "$170,000 - $205,000",
+    "url": "https://uiuxjobsboard.com/job/1765426-product-designer-new-york-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Cape\nCape is America\u2019s privacy-first mobile carrier. Our mission is to be a force for good in global wireless. Cape was founded in 2022 by people who believe privacy is a fundamental right, not a luxury to be traded away. Our journey began when our founder recognized a critical vulnerability in our modern world: everyone relies on the same stagnant cellular infrastructure and legacy systems that track our every movement, monitor and profile our connections, and lose and sell our personal data.\nInstead of accepting the status quo, we decided to fix it. National security professionals, journalists, parents, and everyone in between can stay connected and have privacy.\nWe didn\u2019t just build a layer on top of old tech; we built America\u2019s most private and secure mobile carrier from the ground up. By building our own network from scratch, we are able to design and build a suite of privacy and security features that no other carrier on the planet can offer.\nToday, Cape provides our secure network to consumers, businesses, and government agencies alike. We closed our Series C in March 2026, and we are scaling rapidly, with the goal of giving people back control of their most personal information.\nThe Team\nAt Cape, we are the architects of a privacy-centric movement that is just getting started. We are relentless builders, constantly innovating at the edge of what's possible in telecommunications. We operate on a foundation of high trust and high expectations. Our structure is flat, and collaboration matters more than hierarchy. As a member of our team, you will collaborate with world-class engineers, architects, and visionaries, and work across organizational lines to solve \"impossible\" problems and deliver mission-critical results for our users every single day.\nThe Role:\nCape is looking for a Product Designer to own the design of Obscura, our privacy phone for government and high-risk customers, and of its web counterpart: the management console where organizations enroll and run their Obscura phones at scale. It is one role that covers both: the Android app in a person\u2019s hand, and the web application their organization uses to manage it.\nThe threats our customers face are technically complex, and the protection Obscura gives them often happens silently in the background. You will make that complexity clear and safe to operate.\nAt Cape the design team operates in both Figma and in code. We build working prototypes with AI coding tools, put them in front of product and engineering, and iterate fast. If you would rather build the prototype than describe it, and you enjoy turning dense technical behavior into simple, precise products, this role is for you.\nYou will join a team of three other product designers. This position reports to the Head of Product.\nWhat You'll Work On:\nOwn the design of Obscura and its web counterpart end to end: the Android app across its product variants, and the management console where organizations enroll and run their Obscura phones at scale.\n\nDesign in Figma and in code. Build working prototypes with AI coding tools and iterate on them with product and engineering.\n\nOwn Obscura\u2019s Android design system, and share ownership of the web design system with the other designers who use it.\n\nTurn complex privacy and telecom workflows into interfaces that are clear and easy to use.\n\nWork with product and engineering through iteration, handoff and QA, so that what ships matches the design.\n\nOwn the interface copy and terminology of a technically dense product.\n\nTest with internal users and, where access allows, with customers.\n\nTake part in design critiques and product QA, and care about the quality of what ships.\n\nExperience\n5+ years of experience designing digital products, with shipped work on native mobile and on web.\n\nA portfolio with 2 to 3 in-depth case studies that show strong UX and visual design.\n\nVibe coding experience: you build working prototypes yourself with AI coding tools. Claude Code preferred",
+    "posted_at": "10h",
+    "priority": 3,
+    "first_seen": "2026-12-22T07:12:21.659977-08:00",
     "status": "active",
     "applied_at": null
   }

@@ -1,92 +1,32 @@
 [
   {
     "item": {
-      "company": "Fonder",
+      "company": "Byzanlink",
+      "amount": "$4.7M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Byzanlink Raises $4.7M Seed to Let Agentic AI Run Onchain Portfolios on Owners\u2019 Terms - Arageek. Byzanlink Raises $4.7M Seed to Let Agentic AI Run Onchain Portfolios on Owners\u2019 Terms&nbsp;&nbsp;Arageek",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMmllTVMyaGluVTFrbkg3TVlGRW0yYnpBcHFDaGhEMlVoR1dveU83a0E1bjRIY0dnYXZYaGJaMi1rak4yeWppWDMxQW81cUlFdWV6TEQtcmZVc3BqeVlqdlJyemtWZ3BJM1QxdWVSMFRRbHBrWnN2NHJMd2g1SFNKQ3RvQ0NQaE5QMUNJVXpMMmJKd19KT2JBQXpDMUhvUTc0blFVZm1mNnVVeFVPN1hB?oc=5",
+      "priority": 9
+    },
+    "remind_at": "2026-12-22T07:42:41.827078-08:00"
+  },
+  {
+    "item": {
+      "company": "Pickle",
       "amount": null,
-      "stage": "Pre-Seed",
+      "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "Fonder Raises $500K Pre-seed. Fonder raises $500K in a pre-seed round to accelerate its AI-powered treasury management platform for midsize companies in Latin America and the US.",
+      "blurb": "AI Agent Startup Pickle Raises USD 73M and Passes 1 Million Monthly Users in Korea - Wowtale. AI Agent Startup Pickle Raises USD 73M and Passes 1 Million Monthly Users in Korea&nbsp;&nbsp;Wowtale",
       "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/fonder-raises-500k-pre-seed/",
-      "priority": 10
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIRjdIazBzWEtaNEZSbTdxTWZONUJPMElRSmJKektvbEhPa0w5WlhRazVaWFpSMXdjM2JGZ0ZhMUkyM180ekM2YlkxSXJ4bW96cmw4?oc=5",
+      "priority": 3
     },
-    "remind_at": "2026-12-21T23:44:43.074942-08:00"
-  },
-  {
-    "item": {
-      "company": "Refora",
-      "amount": null,
-      "stage": "Pre-Seed",
-      "investors": "Kick Capital",
-      "location": null,
-      "blurb": "Refora Raises Pre-Seed Round. Refora raises a pre-seed round from investors including Palmstierna Invest and Kick Capital to grow its AI visibility platform for marketing teams.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/refora-raises-pre-seed-round/",
-      "priority": 10
-    },
-    "remind_at": "2026-12-21T23:44:46.340194-08:00"
-  },
-  {
-    "item": {
-      "company": "Smirk Health",
-      "amount": "$12.0M",
-      "stage": "Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "Smirk Health Raises $12M Seed. Smirk Health raises $12 million in seed funding to expand its mobile, portable health benefits platform for the modern workforce.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/smirk-health-raises-12m-seed/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-21T23:44:52.429257-08:00"
-  },
-  {
-    "item": {
-      "company": "Pragma",
-      "amount": "$1.75M",
-      "stage": "Seed",
-      "investors": "Caravela Capital",
-      "location": null,
-      "blurb": "Pragma Raises $1.75M Seed. Pragma raises $1.75M in a seed round led by Caravela Capital to expand its decision intelligence platform in Brazil, the United States, and the UK.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/pragma-raises-1-75m-seed/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-21T23:44:55.484215-08:00"
-  },
-  {
-    "item": {
-      "company": "Starlight",
-      "amount": "$5.3M",
-      "stage": "Seed",
-      "investors": null,
-      "location": null,
-      "blurb": "Starlight Raises $5.3M Seed. Starlight raises $5.3 million in seed funding led by Castle Creek Launchpad to expand its financial resilience platform for banks and credit unions.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/starlight-raises-5-3m-seed/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-21T23:44:58.446557-08:00"
-  },
-  {
-    "item": {
-      "company": "Galaxies",
-      "amount": "$23.0M",
-      "stage": "Seed",
-      "investors": "Google AI Futures Fund, Monashees",
-      "location": null,
-      "blurb": "Galaxies Raises R$23M Seed. Galaxies raises R$23 million in a seed round led by Google AI Futures Fund, Monashees, and DGF to expand its synthetic persona marketing platform.",
-      "founders": [],
-      "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/galaxies-raises-r23m-seed/",
-      "priority": 9
-    },
-    "remind_at": "2026-12-21T23:45:01.486598-08:00"
+    "remind_at": "2026-12-22T07:42:44.572085-08:00"
   }
 ]

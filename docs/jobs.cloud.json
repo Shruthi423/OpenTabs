@@ -1,5 +1,141 @@
 [
   {
+    "id": "20f861a5035a9321a30d9fb256896e6d",
+    "title": "Product Designer",
+    "company": "Cape",
+    "location": "New York",
+    "salary": "$170,000 - $205,000",
+    "url": "https://uiuxjobsboard.com/job/1765426-product-designer-new-york-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "10h",
+    "priority": 3,
+    "first_seen": "2026-12-22T07:12:21.659977-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
+    "id": "e847f397da663abe64d2629da46496c5",
+    "title": "UI/UX Designer II/III",
+    "company": "Fuse Integration",
+    "location": "San Diego, CA",
+    "salary": "$95,000 - $125,000",
+    "url": "https://uiuxjobsboard.com/job/1762626-ui-ux-designer-ii-iii-san-diego-ca-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "9h",
+    "priority": 4,
+    "first_seen": "2026-12-22T07:12:20.128307-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
+    "id": "c9e56c2880c935cc582182b0583de196",
+    "title": "Growth Brand Designer",
+    "company": "Tin Can",
+    "location": "Seattle, WA",
+    "salary": "$100,000 - $140,000",
+    "url": "https://uiuxjobsboard.com/job/1765326-growth-brand-designer-seattle-wa-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "9h",
+    "priority": 3,
+    "first_seen": "2026-12-22T07:12:18.396327-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
+    "id": "f3884c847766bcb4683d0fca78b2b295",
+    "title": "Digital Product Designer",
+    "company": "Above",
+    "location": "Chicago, IL",
+    "salary": "$125,000 - $145,000",
+    "url": "https://uiuxjobsboard.com/job/1762426-digital-product-designer-chicago-il-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "8h",
+    "priority": 4,
+    "first_seen": "2026-12-22T07:12:16.833749-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
+    "id": "33b6191d79654ecf8701297c7a6a1971",
+    "title": "UX/UI Designer",
+    "company": "Native",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1764026-ux-ui-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "7h",
+    "priority": 4,
+    "first_seen": "2026-12-22T07:12:15.157504-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
+    "id": "78562e543826830625d0044bd460f7d7",
+    "title": "Product Designer",
+    "company": "Conduct",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1765226-product-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "7h",
+    "priority": 4,
+    "first_seen": "2026-12-22T07:12:13.576608-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
+    "id": "515ed140f5e56fb4f7ab0190fbebbc20",
+    "title": "Product Designer",
+    "company": "Cube",
+    "location": "London",
+    "salary": "Not listed",
+    "url": "https://uiuxjobsboard.com/job/1764926-product-designer-london-united-kingdom",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "6h",
+    "priority": 4,
+    "first_seen": "2026-12-22T07:12:11.922799-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
+    "id": "9b1758d9b53368ef86ccbe44105a741a",
+    "title": "Product Design Intern",
+    "company": "Illumio",
+    "location": "Sunnyvale, United States",
+    "salary": "Not listed",
+    "url": "https://www.illumio.com/company/job-listing?ashby_jid=a047eb49-ac58-46f7-9043-b226f74a5605",
+    "source": "OpenDoors",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "Recently",
+    "priority": 2,
+    "first_seen": "2026-12-22T07:12:10.417154-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
     "id": "654f8e1c24a6d5b9c2bdf9ddd776068d",
     "title": "Product Designer - January 2027 at SafetyWing",
     "company": "SafetyWing",
@@ -47,7 +183,8 @@
     "posted_at": "Recently",
     "priority": 1,
     "first_seen": "2026-12-21T16:57:34.688678-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "de824498e5442cb4de09105dbba5ab1c",
@@ -97,7 +234,8 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-21T16:57:29.252858-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "7b239e8158c822978ee8decec03a43b1",
@@ -130,7 +268,8 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-21T16:57:25.658980-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "5733d81ee2d4defdfd106848e331531a",
@@ -146,7 +285,8 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-21T16:57:23.904385-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "cb1450d8bb14a5b03a05df60aede4547",
@@ -315,7 +455,8 @@
     "posted_at": "Recently",
     "priority": 4,
     "first_seen": "2026-12-21T16:56:42.192207-08:00",
-    "status": "active"
+    "status": "active",
+    "jd": "no"
   },
   {
     "id": "a6a62f12c056c68efb2d4f3e763fb573",
@@ -2489,23 +2630,6 @@
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-12-10T00:29:16.611157-08:00",
-    "status": "active",
-    "jd": "yes"
-  },
-  {
-    "id": "07e9635a501d2a0f20954b45ee21167d",
-    "title": "Product Designer",
-    "company": "Cuspai",
-    "location": "Remote",
-    "salary": "Not listed",
-    "url": "https://jobs.ashbyhq.com/cuspai/32b2e50a-9d16-44d0-a9bb-23cc60d3126c",
-    "source": "Startups.Gallery",
-    "is_new_grad": false,
-    "is_big_tech": false,
-    "founders": [],
-    "posted_at": "Recently",
-    "priority": 5,
-    "first_seen": "2026-12-09T11:14:45.783296-08:00",
     "status": "active",
     "jd": "yes"
   },
