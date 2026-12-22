@@ -1,5 +1,65 @@
 [
   {
+    "id": "8cdd978e2f0a0e1b3d69e81895d1a9b9",
+    "company": "Obin",
+    "amount": "$28.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "AlleyWatch",
+    "url": "https://www.alleywatch.com/2026/12/obin-ai-ai-agents-for-banks-and-insurers-regulated-financial-services-apoorv-saxena/",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-22T12:58:10.709975-08:00",
+    "status": "active"
+  },
+  {
+    "id": "7b21b0236247005ef36931be83c2bd2b",
+    "company": "Earendil",
+    "amount": "$25.0M",
+    "stage": "Seed",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtWGwxQVFoeHNfQ1E1UHJVdzdPaGstaS1nRzdrQTkyYUtORUJ3RkxvLS1jci0tcjByaF9mU3QzMGs0MjBZNFZNRkd1ZGxsX0FtOWVv?oc=5",
+    "priority": 9,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-22T12:58:04.547026-08:00",
+    "status": "active"
+  },
+  {
+    "id": "95c580b00d7c1d7e4daea0030ddd1926",
+    "company": "Dispute Buddy",
+    "amount": "Undisclosed",
+    "stage": "Seed",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU1tR0p2M2RPZGZuSzZTZXU0VXVsZ3o2aTJKdDd5ZGhDOTV5QlAzenkzbXBGQ1c0cUhFRVczWTZBdnZvaDYwaEF1ZU5TdTBTRDBoZTNKU1NLX0ptdzBnY0ZXTEJaLUZDRlJ5ZXd1LTVMMHlwcFpRckhMUFRRU1lYcFZ3RkFZQzJpQUJpLVV3NEU1Z1l2OHFIZHV1R1E1WUsx?oc=5",
+    "priority": 9,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-22T12:58:01.192777-08:00",
+    "status": "active"
+  },
+  {
+    "id": "c146c8154666d3975abf48dd16a5d8fa",
+    "company": "Serbian Petrichor AI",
+    "amount": "Undisclosed",
+    "stage": "Pre-Seed",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2xDLTJPUkMxVTN3Uk1nQUF0YklPendVQnRwQ0JobkU3c3hkeXZNU29GXzVscVBFRkRVWW9Ga3BoVkI4YnZ2OXEtRE9wdmRab3daaDhnUUUyVm4wSnpTZmw5SEk3elFiT2F2N3R0U21iR3huMjk3TWRyUFF4RmZzYndHb1hYR283NzRTRURxbVpHRnFk?oc=5",
+    "priority": 10,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-22T12:57:49.003101-08:00",
+    "status": "active"
+  },
+  {
     "id": "275ea2a5b0da2e411bed03e0cea3ea42",
     "company": "Pickle",
     "amount": "Undisclosed",
@@ -5502,21 +5562,6 @@
     "location": null,
     "roles": [],
     "first_seen": "2026-11-21T14:39:42.700489-08:00",
-    "status": "active"
-  },
-  {
-    "id": "596ee2aee1d5aab49c9f5f21eccd77f3",
-    "company": "Arva AI",
-    "amount": "$20.0M",
-    "stage": "Series A",
-    "investors": "Undisclosed",
-    "source": "Funding Sweep (news)",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95UEl3YUE2M3ZfMVR3TjJNUW9BN2VsVFdJaWgxNGZfRFloZy1hb1ltLXZDRk9PUFhiSGlIWkw0TWRIVXViMHlXekJ2VDkxV2RXMng4?oc=5",
-    "priority": 8,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-21T09:51:59.501630-08:00",
     "status": "active"
   }
 ]

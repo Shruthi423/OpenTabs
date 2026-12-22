@@ -1,32 +1,77 @@
 [
   {
     "item": {
-      "company": "Byzanlink",
-      "amount": "$4.7M",
-      "stage": "Seed",
+      "company": "Serbian Petrichor AI",
+      "amount": null,
+      "stage": "Pre-Seed",
       "investors": null,
       "location": null,
-      "blurb": "Byzanlink Raises $4.7M Seed to Let Agentic AI Run Onchain Portfolios on Owners\u2019 Terms - Arageek. Byzanlink Raises $4.7M Seed to Let Agentic AI Run Onchain Portfolios on Owners\u2019 Terms&nbsp;&nbsp;Arageek",
+      "blurb": "Serbian Petrichor AI Raises Record Pre-Seed For Western Balkans - The Recursive. Serbian Petrichor AI Raises Record Pre-Seed For Western Balkans&nbsp;&nbsp;The Recursive",
       "founders": [],
       "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMmllTVMyaGluVTFrbkg3TVlGRW0yYnpBcHFDaGhEMlVoR1dveU83a0E1bjRIY0dnYXZYaGJaMi1rak4yeWppWDMxQW81cUlFdWV6TEQtcmZVc3BqeVlqdlJyemtWZ3BJM1QxdWVSMFRRbHBrWnN2NHJMd2g1SFNKQ3RvQ0NQaE5QMUNJVXpMMmJKd19KT2JBQXpDMUhvUTc0blFVZm1mNnVVeFVPN1hB?oc=5",
-      "priority": 9
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2xDLTJPUkMxVTN3Uk1nQUF0YklPendVQnRwQ0JobkU3c3hkeXZNU29GXzVscVBFRkRVWW9Ga3BoVkI4YnZ2OXEtRE9wdmRab3daaDhnUUUyVm4wSnpTZmw5SEk3elFiT2F2N3R0U21iR3huMjk3TWRyUFF4RmZzYndHb1hYR283NzRTRURxbVpHRnFk?oc=5",
+      "priority": 10
     },
-    "remind_at": "2026-12-22T07:42:41.827078-08:00"
+    "remind_at": "2026-12-22T13:27:48.002956-08:00"
   },
   {
     "item": {
-      "company": "Pickle",
+      "company": "Dispute Buddy",
       "amount": null,
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Dispute Buddy raises $442K seed to scale coercive-control legal AI - Dealroom. Dispute Buddy raises $442K seed to scale coercive-control legal AI&nbsp;&nbsp;Dealroom",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeU1tR0p2M2RPZGZuSzZTZXU0VXVsZ3o2aTJKdDd5ZGhDOTV5QlAzenkzbXBGQ1c0cUhFRVczWTZBdnZvaDYwaEF1ZU5TdTBTRDBoZTNKU1NLX0ptdzBnY0ZXTEJaLUZDRlJ5ZXd1LTVMMHlwcFpRckhMUFRRU1lYcFZ3RkFZQzJpQUJpLVV3NEU1Z1l2OHFIZHV1R1E1WUsx?oc=5",
+      "priority": 9
+    },
+    "remind_at": "2026-12-22T13:28:00.192593-08:00"
+  },
+  {
+    "item": {
+      "company": "Earendil",
+      "amount": "$25.0M",
+      "stage": "Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Earendil, Maker of the Open AI Harness Pi, Raises $25M Seed Round - Wowtale. Earendil, Maker of the Open AI Harness Pi, Raises $25M Seed Round&nbsp;&nbsp;Wowtale",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtWGwxQVFoeHNfQ1E1UHJVdzdPaGstaS1nRzdrQTkyYUtORUJ3RkxvLS1jci0tcjByaF9mU3QzMGs0MjBZNFZNRkd1ZGxsX0FtOWVv?oc=5",
+      "priority": 9
+    },
+    "remind_at": "2026-12-22T13:28:03.546882-08:00"
+  },
+  {
+    "item": {
+      "company": "Quantivly",
+      "amount": "$7.5M",
+      "stage": null,
+      "investors": null,
+      "location": "Boston",
+      "blurb": "Quantivly raises $7.5M to help hospitals scan more patients without buying new equipment. Hospitals struggling to keep up with demand for medical imaging may already have the scanner capacity they need. The problem is finding it. Quantivly, an AI radiology startup spun out of Boston Children&#8217;s Hospital, bets that better coordination can help [&#8230;]\nThe post Quantivly raises $7.5M to help hospitals scan more patients without buying new equipment first appeared on Tech Startups.",
+      "founders": [],
+      "source": "TechStartups",
+      "url": "https://techstartups.com/2026/12/22/quantivly-raises-7-5m-to-help-hospitals-scan-more-patients-without-buying-new-equipment/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-22T13:28:06.567092-08:00"
+  },
+  {
+    "item": {
+      "company": "Obin",
+      "amount": "$28.0M",
       "stage": null,
       "investors": null,
       "location": null,
-      "blurb": "AI Agent Startup Pickle Raises USD 73M and Passes 1 Million Monthly Users in Korea - Wowtale. AI Agent Startup Pickle Raises USD 73M and Passes 1 Million Monthly Users in Korea&nbsp;&nbsp;Wowtale",
+      "blurb": "Obin Raises $28M to Help Insurers and Asset Managers Do More Without Ceding Control. Most financial institutions can only examine a fraction of the risks sitting on their books. The obvious answer is AI, but regulators, auditors, and boards will not accept a black box. One team that built AI at Google and JPMorgan believes the fix lies in who owns the intelligence, not just how smart it is. See why some of the industry's biggest names bought in as Obin raises $28M, bringing its total funding to ",
       "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIRjdIazBzWEtaNEZSbTdxTWZONUJPMElRSmJKektvbEhPa0w5WlhRazVaWFpSMXdjM2JGZ0ZhMUkyM180ekM2YlkxSXJ4bW96cmw4?oc=5",
+      "source": "AlleyWatch",
+      "url": "https://www.alleywatch.com/2026/12/obin-ai-ai-agents-for-banks-and-insurers-regulated-financial-services-apoorv-saxena/",
       "priority": 3
     },
-    "remind_at": "2026-12-22T07:42:44.572085-08:00"
+    "remind_at": "2026-12-22T13:28:09.709830-08:00"
   }
 ]
