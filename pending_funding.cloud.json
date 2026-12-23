@@ -1,32 +1,47 @@
 [
   {
     "item": {
-      "company": "Revyl",
-      "amount": "$9.5M",
-      "stage": "Seed",
-      "investors": "General Catalyst, Y Combinator",
+      "company": "Sterling",
+      "amount": "$30.0M",
+      "stage": null,
+      "investors": "Lightspeed, Ribbit Capital",
       "location": null,
-      "blurb": "Revyl Raises $9.5M Seed. Revyl raises $9.5 million in seed funding from investors including Felicis, General Catalyst, and Y Combinator to expand its cloud agent verification tech.",
+      "blurb": "Sterling Raises $30M in Funding. Sterling raises $30M in funding led by Lightspeed and Ribbit Capital to scale its AI-driven investment platform for individual investors.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/revyl-raises-9-5m-seed/",
-      "priority": 12
+      "url": "https://www.thesaasnews.com/news/sterling-raises-30m-other/",
+      "priority": 6
     },
-    "remind_at": "2026-12-22T23:24:24.163240-08:00"
+    "remind_at": "2026-12-23T07:05:06.284112-08:00"
   },
   {
     "item": {
-      "company": "Moneymoon",
-      "amount": "$6.0M",
-      "stage": "Series A",
-      "investors": "SIB Capital",
+      "company": "Nvidia",
+      "amount": "$70.0B",
+      "stage": null,
+      "investors": null,
       "location": null,
-      "blurb": "Moneymoon Raises $6M Series A. Moneymoon raises $6M Series A funding led by SIB Capital to enhance its AI-powered credit assessment and expand its P2P lending platform capabilities.",
+      "blurb": "Nvidia invests $70 billion in AI companies in 2026, becoming the \u2018central bank of AI\u2019 and deepening their reliance on its chips. Nvidia has spent at least $70 billion investing primarily in artificial intelligence companies in 2026, cementing its position as both the industry&#8217;s dominant chip supplier and one of its biggest financiers. From OpenAI and Anthropic to cloud computing providers and [&#8230;]\nThe post Nvidia invests $70 billion in AI companies in 2026, becoming the \u2018central bank ",
+      "founders": [],
+      "source": "TechStartups",
+      "url": "https://techstartups.com/2026/12/23/nvidia-invests-70-billion-in-ai-companies-in-2026-becoming-the-central-bank-of-ai-and-deepening-their-reliance-on-its-chips/",
+      "priority": 3
+    },
+    "remind_at": "2026-12-23T07:05:09.306336-08:00"
+  },
+  {
+    "item": {
+      "company": "ReFrame Solutions",
+      "amount": null,
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "ReFrame Solutions Secures Majority Investment. ReFrame Solutions secures a majority investment from Lateral Investment Management to accelerate its government software platform growth.",
       "founders": [],
       "source": "The SaaS News",
-      "url": "https://www.thesaasnews.com/news/moneymoon-raises-6m-series-a/",
-      "priority": 8
+      "url": "https://www.thesaasnews.com/news/reframe-solutions-secures-majority-investment/",
+      "priority": 3
     },
-    "remind_at": "2026-12-22T23:24:27.102504-08:00"
+    "remind_at": "2026-12-23T07:05:18.540828-08:00"
   }
 ]

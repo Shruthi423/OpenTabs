@@ -21454,5 +21454,53 @@
     "roles": [],
     "first_seen": "2026-12-22T22:54:28.102624-08:00",
     "status": "active"
+  },
+  "b68a202e24acfb17adfd0d02f06a99c8": {
+    "id": "b68a202e24acfb17adfd0d02f06a99c8",
+    "company": "Sterling",
+    "amount": "$30.0M",
+    "stage": "?",
+    "investors": "Lightspeed, Ribbit Capital",
+    "source": "The SaaS News",
+    "url": "https://www.thesaasnews.com/news/sterling-raises-30m-other/",
+    "priority": 6,
+    "blurb": "Sterling Raises $30M in Funding. Sterling raises $30M in funding led by Lightspeed and Ribbit Capital to scale its AI-driven investment platform for individual investors.",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-23T06:35:07.284251-08:00",
+    "status": "active"
+  },
+  "6c3e027be8c7c1942cda44a446a708c1": {
+    "id": "6c3e027be8c7c1942cda44a446a708c1",
+    "company": "Nvidia",
+    "amount": "$70.0B",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "TechStartups",
+    "url": "https://techstartups.com/2026/12/23/nvidia-invests-70-billion-in-ai-companies-in-2026-becoming-the-central-bank-of-ai-and-deepening-their-reliance-on-its-chips/",
+    "priority": 3,
+    "blurb": "Nvidia invests $70 billion in AI companies in 2026, becoming the \u2018central bank of AI\u2019 and deepening their reliance on its chips. Nvidia has spent at least $70 billion investing primarily in artificial intelligence companies in 2026, cementing its position as both the industry&#8217;s dominant chip supplier and one of its biggest financiers. From OpenAI and Anthropic to cloud computing providers and [&#8230;]\nThe post Nvidia invests $70 billion in AI companies in 2026, becoming the \u2018central bank ",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-23T06:35:10.306477-08:00",
+    "status": "active"
+  },
+  "122e479c3861255f84fe0c04c209c096": {
+    "id": "122e479c3861255f84fe0c04c209c096",
+    "company": "ReFrame Solutions",
+    "amount": "Undisclosed",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "The SaaS News",
+    "url": "https://www.thesaasnews.com/news/reframe-solutions-secures-majority-investment/",
+    "priority": 3,
+    "blurb": "ReFrame Solutions Secures Majority Investment. ReFrame Solutions secures a majority investment from Lateral Investment Management to accelerate its government software platform growth.",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-23T06:35:19.540966-08:00",
+    "status": "active"
   }
 }
