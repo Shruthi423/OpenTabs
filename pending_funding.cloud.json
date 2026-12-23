@@ -1,47 +1,32 @@
 [
   {
     "item": {
-      "company": "Dalpha Funding",
-      "amount": "$35.0M",
-      "stage": "Series A",
-      "investors": null,
+      "company": "Revyl",
+      "amount": "$9.5M",
+      "stage": "Seed",
+      "investors": "General Catalyst, Y Combinator",
       "location": null,
-      "blurb": "Dalpha Funding: $35M Series A for Social World Models That Predict How People React - AI Funding Tracker. Dalpha Funding: $35M Series A for Social World Models That Predict How People React&nbsp;&nbsp;AI Funding Tracker",
+      "blurb": "Revyl Raises $9.5M Seed. Revyl raises $9.5 million in seed funding from investors including Felicis, General Catalyst, and Y Combinator to expand its cloud agent verification tech.",
       "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHOHl2SnRXWVJBekROWTdrZVd2VlBTZmNtM2hkeEM5aU4yOTctdExDSWRMcDlZd1Rya3l5NVpJT0N0NE5xcmhwT1R6UVlZVmM1YXJXRkJvcw?oc=5",
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/revyl-raises-9-5m-seed/",
+      "priority": 12
+    },
+    "remind_at": "2026-12-22T23:24:24.163240-08:00"
+  },
+  {
+    "item": {
+      "company": "Moneymoon",
+      "amount": "$6.0M",
+      "stage": "Series A",
+      "investors": "SIB Capital",
+      "location": null,
+      "blurb": "Moneymoon Raises $6M Series A. Moneymoon raises $6M Series A funding led by SIB Capital to enhance its AI-powered credit assessment and expand its P2P lending platform capabilities.",
+      "founders": [],
+      "source": "The SaaS News",
+      "url": "https://www.thesaasnews.com/news/moneymoon-raises-6m-series-a/",
       "priority": 8
     },
-    "remind_at": "2026-12-22T17:28:30.094999-08:00"
-  },
-  {
-    "item": {
-      "company": "Companies",
-      "amount": null,
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Companies are reportedly turning back to paper-based records amid AI cyberattacks, sending Xerox stock up 42%. In an article titled \u201cThe Great Cybersecurity Breakdown of 2026,\u201d we reported how a wave of AI-assisted cyberattacks that began in early December targeted around 80 U.S. government agencies, exploiting a vulnerability known as NemesIIS affecting Microsoft&#8217;s Internet Information Services [&#8230;]\nThe post Companies are reportedly turning back to paper-based records amid AI cyberat",
-      "founders": [],
-      "source": "TechStartups",
-      "url": "https://techstartups.com/2026/12/22/companies-are-reportedly-turning-back-to-paper-based-records-amid-ai-cyberattacks-sending-xerox-stock-up-42/",
-      "priority": 3
-    },
-    "remind_at": "2026-12-22T17:28:32.901525-08:00"
-  },
-  {
-    "item": {
-      "company": "Startup",
-      "amount": "$2.0M",
-      "stage": null,
-      "investors": null,
-      "location": null,
-      "blurb": "Startup Raises $2M To Help Patients Navigate Healthcare with AI - MedCity News. Startup Raises $2M To Help Patients Navigate Healthcare with AI&nbsp;&nbsp;MedCity News",
-      "founders": [],
-      "source": "Funding Sweep (news)",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckpIZVVXQXpDWklMZi1ZNi1ZNU91UXVEUGxTOXVFdmY4QVZNTjBXVDE1VVNiOVM2MGYxUmpadWstaVVrTE1UbVAyMkRENnhQQVg1bXFjQVcxR24yaS1aUURXWGk1aTJpR0V5QzI4NnAtc2UtN0lFZzk5N196cUxvQzl0SEpsWkJfX3FxS3AtWjBuQ3pjbFlidUE5Yw?oc=5",
-      "priority": 3
-    },
-    "remind_at": "2026-12-22T17:28:35.755817-08:00"
+    "remind_at": "2026-12-22T23:24:27.102504-08:00"
   }
 ]

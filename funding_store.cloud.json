@@ -21422,5 +21422,37 @@
     "roles": [],
     "first_seen": "2026-12-22T16:58:36.755960-08:00",
     "status": "active"
+  },
+  "fb432e70d8f00196ec6188a292b99002": {
+    "id": "fb432e70d8f00196ec6188a292b99002",
+    "company": "Revyl",
+    "amount": "$9.5M",
+    "stage": "Seed",
+    "investors": "General Catalyst, Y Combinator",
+    "source": "The SaaS News",
+    "url": "https://www.thesaasnews.com/news/revyl-raises-9-5m-seed/",
+    "priority": 12,
+    "blurb": "Revyl Raises $9.5M Seed. Revyl raises $9.5 million in seed funding from investors including Felicis, General Catalyst, and Y Combinator to expand its cloud agent verification tech.",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-22T22:54:25.163384-08:00",
+    "status": "active"
+  },
+  "7267a1583229be7719c9b770e9ed3f1e": {
+    "id": "7267a1583229be7719c9b770e9ed3f1e",
+    "company": "Moneymoon",
+    "amount": "$6.0M",
+    "stage": "Series A",
+    "investors": "SIB Capital",
+    "source": "The SaaS News",
+    "url": "https://www.thesaasnews.com/news/moneymoon-raises-6m-series-a/",
+    "priority": 8,
+    "blurb": "Moneymoon Raises $6M Series A. Moneymoon raises $6M Series A funding led by SIB Capital to enhance its AI-powered credit assessment and expand its P2P lending platform capabilities.",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-22T22:54:28.102624-08:00",
+    "status": "active"
   }
 }
