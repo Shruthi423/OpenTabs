@@ -1,5 +1,50 @@
 [
   {
+    "id": "e9ecc97b309b6fa5fd8a339e1287379d",
+    "company": "Startup",
+    "amount": "$2.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckpIZVVXQXpDWklMZi1ZNi1ZNU91UXVEUGxTOXVFdmY4QVZNTjBXVDE1VVNiOVM2MGYxUmpadWstaVVrTE1UbVAyMkRENnhQQVg1bXFjQVcxR24yaS1aUURXWGk1aTJpR0V5QzI4NnAtc2UtN0lFZzk5N196cUxvQzl0SEpsWkJfX3FxS3AtWjBuQ3pjbFlidUE5Yw?oc=5",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-22T16:58:36.755960-08:00",
+    "status": "active"
+  },
+  {
+    "id": "fbbde5e110bef38a9bb3955710f60084",
+    "company": "Companies",
+    "amount": "Undisclosed",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "TechStartups",
+    "url": "https://techstartups.com/2026/12/22/companies-are-reportedly-turning-back-to-paper-based-records-amid-ai-cyberattacks-sending-xerox-stock-up-42/",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-22T16:58:33.901670-08:00",
+    "status": "active"
+  },
+  {
+    "id": "df01e922dde3b091ad4f524a43e9046e",
+    "company": "Dalpha Funding",
+    "amount": "$35.0M",
+    "stage": "Series A",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHOHl2SnRXWVJBekROWTdrZVd2VlBTZmNtM2hkeEM5aU4yOTctdExDSWRMcDlZd1Rya3l5NVpJT0N0NE5xcmhwT1R6UVlZVmM1YXJXRkJvcw?oc=5",
+    "priority": 8,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-22T16:58:31.095150-08:00",
+    "status": "active"
+  },
+  {
     "id": "8cdd978e2f0a0e1b3d69e81895d1a9b9",
     "company": "Obin",
     "amount": "$28.0M",
@@ -5547,21 +5592,6 @@
     "location": null,
     "roles": [],
     "first_seen": "2026-11-23T07:44:39.667739-08:00",
-    "status": "active"
-  },
-  {
-    "id": "e8420c040a1a9beccfa1595f8a91e91e",
-    "company": "Gauge",
-    "amount": "Undisclosed",
-    "stage": "Seed",
-    "investors": "Undisclosed",
-    "source": "Funding Sweep (news)",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd3I4NUgyWkhJbkQtV0tORU9uWGR3YWpibmhSM1drc0loSjFueml4cTVvMW5jb293alpLYmZMWDZ2cGlmemJFWWRzVWVxY1FEMFI5WE1BTjZVRkVKZ2tkV2dyNm11VVltQ0hXdS1kTnhFU0tmYmM2XzlidnNmY25hdjhHOUFHVnRka2pBc3pTWkgtQ2gyOFREQg?oc=5",
-    "priority": 9,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-21T14:39:42.700489-08:00",
     "status": "active"
   }
 ]

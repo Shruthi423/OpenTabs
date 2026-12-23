@@ -21374,5 +21374,53 @@
     "roles": [],
     "first_seen": "2026-12-22T12:58:10.709975-08:00",
     "status": "active"
+  },
+  "df01e922dde3b091ad4f524a43e9046e": {
+    "id": "df01e922dde3b091ad4f524a43e9046e",
+    "company": "Dalpha Funding",
+    "amount": "$35.0M",
+    "stage": "Series A",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHOHl2SnRXWVJBekROWTdrZVd2VlBTZmNtM2hkeEM5aU4yOTctdExDSWRMcDlZd1Rya3l5NVpJT0N0NE5xcmhwT1R6UVlZVmM1YXJXRkJvcw?oc=5",
+    "priority": 8,
+    "blurb": "Dalpha Funding: $35M Series A for Social World Models That Predict How People React - AI Funding Tracker. Dalpha Funding: $35M Series A for Social World Models That Predict How People React&nbsp;&nbsp;AI Funding Tracker",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-22T16:58:31.095150-08:00",
+    "status": "active"
+  },
+  "fbbde5e110bef38a9bb3955710f60084": {
+    "id": "fbbde5e110bef38a9bb3955710f60084",
+    "company": "Companies",
+    "amount": "Undisclosed",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "TechStartups",
+    "url": "https://techstartups.com/2026/12/22/companies-are-reportedly-turning-back-to-paper-based-records-amid-ai-cyberattacks-sending-xerox-stock-up-42/",
+    "priority": 3,
+    "blurb": "Companies are reportedly turning back to paper-based records amid AI cyberattacks, sending Xerox stock up 42%. In an article titled \u201cThe Great Cybersecurity Breakdown of 2026,\u201d we reported how a wave of AI-assisted cyberattacks that began in early December targeted around 80 U.S. government agencies, exploiting a vulnerability known as NemesIIS affecting Microsoft&#8217;s Internet Information Services [&#8230;]\nThe post Companies are reportedly turning back to paper-based records amid AI cyberat",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-22T16:58:33.901670-08:00",
+    "status": "active"
+  },
+  "e9ecc97b309b6fa5fd8a339e1287379d": {
+    "id": "e9ecc97b309b6fa5fd8a339e1287379d",
+    "company": "Startup",
+    "amount": "$2.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckpIZVVXQXpDWklMZi1ZNi1ZNU91UXVEUGxTOXVFdmY4QVZNTjBXVDE1VVNiOVM2MGYxUmpadWstaVVrTE1UbVAyMkRENnhQQVg1bXFjQVcxR24yaS1aUURXWGk1aTJpR0V5QzI4NnAtc2UtN0lFZzk5N196cUxvQzl0SEpsWkJfX3FxS3AtWjBuQ3pjbFlidUE5Yw?oc=5",
+    "priority": 3,
+    "blurb": "Startup Raises $2M To Help Patients Navigate Healthcare with AI - MedCity News. Startup Raises $2M To Help Patients Navigate Healthcare with AI&nbsp;&nbsp;MedCity News",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-22T16:58:36.755960-08:00",
+    "status": "active"
   }
 }
