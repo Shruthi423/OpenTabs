@@ -1024,7 +1024,7 @@
     "first_seen": "2026-09-26T09:21:50.447862-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-17T05:55:09.281835-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "2902d8a345ff5337c71f312e2d5ddbfb": {
@@ -1045,7 +1045,7 @@
     "first_seen": "2026-09-26T17:34:54.255684-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-17T05:55:09.281835-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "32725013c67fe8cb2d1a5efa16103d13": {
@@ -4907,7 +4907,7 @@
     "first_seen": "2026-10-19T08:48:00.296952-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-17T05:55:09.281835-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "d4e66886065232968f49b6c92f4ea021": {
@@ -4928,7 +4928,7 @@
     "first_seen": "2026-10-19T08:48:01.970655-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-17T05:55:09.281835-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "12c1557107821fd0862e0bbfaac442bd": {
@@ -4949,7 +4949,7 @@
     "first_seen": "2026-10-19T08:48:03.638816-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-17T05:55:09.281835-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "87367e6dd922dea5f7016e565c368567": {
@@ -4970,7 +4970,7 @@
     "first_seen": "2026-10-19T08:48:05.210532-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-17T05:55:09.281835-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "59a7bebf6b4c4be60777a35bd4dfcf5f": {
@@ -4991,7 +4991,7 @@
     "first_seen": "2026-10-19T08:48:06.963664-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-17T05:55:09.281835-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "f8f901f11a66ba94a86e3787d47b346a": {
@@ -5012,7 +5012,7 @@
     "first_seen": "2026-10-19T08:48:08.509987-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-17T05:55:09.281835-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "fa43ab49a79ab5a2ffb7a1d74aa6577b": {
@@ -5033,7 +5033,7 @@
     "first_seen": "2026-10-19T08:48:10.236330-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-17T05:55:09.281835-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "0bbe5847c1024db43a1dc075d556727a": {
@@ -16011,7 +16011,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "21b0434d31ee000645bf26423605ceee": {
@@ -16032,7 +16032,7 @@
     "first_seen": "2026-12-13T21:12:48.798499-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "9627b41300acccf017f16e2e93f7463a": {
@@ -16054,7 +16054,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00"
+    "checked_at": "2026-12-23T16:35:43.154445-08:00"
   },
   "ed3fd2c1b51479823d0f5c79d163dfb4": {
     "id": "ed3fd2c1b51479823d0f5c79d163dfb4",
@@ -16075,7 +16075,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "d2fde618398ed827f1e33f9d5c809778": {
@@ -16096,7 +16096,7 @@
     "first_seen": "2026-12-13T21:12:54.528577-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "6c55c2a5ced871bf87ab760754df919b": {
@@ -16117,7 +16117,7 @@
     "first_seen": "2026-12-13T21:12:56.425260-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "1a9bef0ecf350db967f76f6ec99497c2": {
@@ -16139,7 +16139,8 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00"
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
+    "dead_strikes": 0
   },
   "b5a20ac77f5de2617e25be764137d1c2": {
     "id": "b5a20ac77f5de2617e25be764137d1c2",
@@ -16159,7 +16160,7 @@
     "first_seen": "2026-12-13T21:13:00.074030-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "e3144cf424d38d4151eeec4171e46c9d": {
@@ -16181,7 +16182,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00"
+    "checked_at": "2026-12-23T16:35:43.154445-08:00"
   },
   "b803827e2a9df57e69adcad06d4d5490": {
     "id": "b803827e2a9df57e69adcad06d4d5490",
@@ -16202,7 +16203,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00"
+    "checked_at": "2026-12-23T16:35:43.154445-08:00"
   },
   "d08bc184d4a7c4f6779a99ffacff2edd": {
     "id": "d08bc184d4a7c4f6779a99ffacff2edd",
@@ -16222,7 +16223,7 @@
     "first_seen": "2026-12-13T21:13:05.654926-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "0e828d54b93f111abfdf9ab0ff3319c2": {
@@ -16243,7 +16244,7 @@
     "first_seen": "2026-12-13T21:13:07.542075-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "0fd4562b3aef7b5121b04f1ac9f331ba": {
@@ -16265,7 +16266,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00"
+    "checked_at": "2026-12-23T16:35:43.154445-08:00"
   },
   "fb8e1c81429855f0cd57406206a44b14": {
     "id": "fb8e1c81429855f0cd57406206a44b14",
@@ -16285,7 +16286,7 @@
     "first_seen": "2026-12-13T21:13:11.389501-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "6ff53c650704ce44db42f8c34e79eaa9": {
@@ -16306,7 +16307,7 @@
     "first_seen": "2026-12-13T21:13:13.273349-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00",
+    "checked_at": "2026-12-23T16:35:43.154445-08:00",
     "dead_strikes": 0
   },
   "b9060ae0125c71a5a253a6d2b3d6487c": {
@@ -16349,7 +16350,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-16T22:48:10.108016-08:00"
+    "checked_at": "2026-12-23T16:35:43.154445-08:00"
   },
   "8e2f0ffe902df842751d1524ee1839f8": {
     "id": "8e2f0ffe902df842751d1524ee1839f8",
@@ -18801,6 +18802,63 @@
     "posted_at": "7h",
     "priority": 4,
     "first_seen": "2026-12-23T06:34:45.157611-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "837819c1981e4aaf9c73d9aa468ec19b": {
+    "id": "837819c1981e4aaf9c73d9aa468ec19b",
+    "title": "Brand Designer",
+    "company": "Vizcom",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/vizcom/476a3300-f0e8-4ad2-b722-72c33c8fa564",
+    "source": "Startups.Gallery",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "BRAND DESIGNER\n\n\nThis role is expected to work out of our HQ in San Francisco three days per week.\n\n\n\nWHO WE ARE\n\nAt Vizcom, we\u2019re reimagining how physical products are designed by fusing AI with human creativity to help designers move from sketch to reality at lightning speed. We\u2019re looking for a B",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-23T16:36:29.022623-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "04a1c7a2429a3e1a35f8439ca0e47945": {
+    "id": "04a1c7a2429a3e1a35f8439ca0e47945",
+    "title": "Product Designer (Growth)",
+    "company": "Vizcom",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/vizcom/e791c4c5-9111-417a-8a98-9e1694470d0e",
+    "source": "Startups.Gallery",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "PRODUCT DESIGNER (GROWTH)\n\nWho We Are\n\nVizcom builds tools for designing physical products. We help designers move from an early idea or sketch toward something they can evaluate, communicate, and ultimately make without losing the intent behind the work. We build for professional design teams and f",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-23T16:36:30.495429-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "e56b15202a21db8cfa3b834d9d47a0c3": {
+    "id": "e56b15202a21db8cfa3b834d9d47a0c3",
+    "title": "Interaction Designer",
+    "company": "Vizcom",
+    "location": "Remote",
+    "salary": "Not listed",
+    "url": "https://jobs.ashbyhq.com/vizcom/a4cc3be7-f9bc-4d65-a39f-da84e2eae2b6",
+    "source": "Startups.Gallery",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "INTERACTION DESIGNER\n\n\nWHO WE ARE\n\nVizcom builds tools for designing physical products. We help designers move from an early idea or sketch toward something they can evaluate, communicate, and ultimately make without losing the intent behind the work. We build for professional design teams and for t",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-23T16:36:32.206064-08:00",
     "status": "active",
     "applied_at": null
   }
