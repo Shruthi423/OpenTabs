@@ -1,17 +1,62 @@
 [
   {
     "item": {
-      "company": "Terra",
-      "amount": "$550.0M",
-      "stage": null,
-      "investors": "Dell Technologies Capital, Felicis and [&#",
-      "location": "Palo Alto",
-      "blurb": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M. Palo Alto Networks Inc. today announced plans to acquire Terra Security Inc., a startup that uses simulated cyberattacks to find software vulnerabilities. The companies didn\u2019t disclose the acquisition price. CTech cited sources as saying that the transaction is worth about $550 million. Terra previously raised $38 million in funding from Dell Technologies Capital, Felicis and [&#8230;]\nThe post Palo Alto Networks t",
+      "company": "Lyyli AI",
+      "amount": null,
+      "stage": "Pre-Seed",
+      "investors": null,
+      "location": null,
+      "blurb": "Finnish communications startup Lyyli AI raises pre-seed funding to grow sales - ArcticStartup - ArcticStartup. Finnish communications startup Lyyli AI raises pre-seed funding to grow sales - ArcticStartup&nbsp;&nbsp;ArcticStartup",
       "founders": [],
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YNUI5eXZQV2ZBdTlfVkJmX2NMeTVBYlRoMmY1Z1FZNXNScmEzOWE0N1NKcWQzT193Rm5wdG0tVVV6d195Z2NsU1IxdURSSDBwVmE0NlBaUl9RZ1NLcHFvLTBkNzV3Q2ZO0gFoQVVfeXFMTlg1Qjl5dlBXZkF1OV9WQmZfY0x5NUFiVGgyZjVnUVk1c1JyYTM5YTQ3U0pxZDNPX3dGbnB0bS1VVXp3X3lnY2xTUjF1RFJIMHBWYTQ2UFpSX1FnU0twcW8tMGQ3NXdDZk4?oc=5",
+      "priority": 10
+    },
+    "remind_at": "2026-12-24T07:07:10.452408-08:00"
+  },
+  {
+    "item": {
+      "company": "Superintelligence",
+      "amount": null,
+      "stage": null,
+      "investors": null,
+      "location": null,
+      "blurb": "Superintelligence is here, and we're not ready. We're getting unmistakable glimpses of superintelligence: machine bots are coordinating by the tens of thousands to build next-gen AI, navigating our desktops at the speed of thought and threatening modern encryption. But those leaps come without a matching ability to control them, and we're clearly running out of time.Why it matters: AI hasn't broken loose yet, but the widening gap between what these machines can do and what we can monitor is rapi",
+      "founders": [],
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/24/superintelligence-were-not-ready",
       "priority": 3
     },
-    "remind_at": "2026-12-23T23:27:12.786526-08:00"
+    "remind_at": "2026-12-24T07:07:13.720374-08:00"
+  },
+  {
+    "item": {
+      "company": "Robots",
+      "amount": null,
+      "stage": null,
+      "investors": null,
+      "location": "Dallas",
+      "blurb": "Santa's new helpers: Robots, AI and autonomous trucks. Shippers like FedEx and DHL are deploying more robots, AI and self-driving trucks than ever to get through the holiday crunch.Why it matters: Peak season is the biggest stress test yet for the automation transforming global shipping.The big picture: Transportation and logistics is the biggest market for professional service robots, accounting for almost every other unit sold in 2025, the International Federation of Robotics found.Sales of th",
+      "founders": [],
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks",
+      "priority": 3
+    },
+    "remind_at": "2026-12-24T07:07:16.651267-08:00"
+  },
+  {
+    "item": {
+      "company": "SinSunGo",
+      "amount": null,
+      "stage": null,
+      "investors": "Credit Guarantee Fund",
+      "location": null,
+      "blurb": "Cooling Deep Tech Startup SinSunGo Raises USD 1.3M Pre-SeriesA, Named a Credit Guarantee Fund 'First Penguin' - Wowtale. Cooling Deep Tech Startup SinSunGo Raises USD 1.3M Pre-SeriesA, Named a Credit Guarantee Fund 'First Penguin'&nbsp;&nbsp;Wowtale",
+      "founders": [],
+      "source": "Funding Sweep (news)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTTDFMM2JlUlQ4S3dteGxBT0VsYkZjdTNqaUtTSHRXNi1vUjFMbXlURTk0Rl9tTGl0Q3R4NnpCQ1hNcVg3anNEZEZQQkJoZ2lfTXJ3?oc=5",
+      "priority": 3
+    },
+    "remind_at": "2026-12-24T07:07:24.287102-08:00"
   }
 ]
