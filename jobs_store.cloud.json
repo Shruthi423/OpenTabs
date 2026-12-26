@@ -500,7 +500,7 @@
     "first_seen": "2026-09-22T19:51:22.709997-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T17:53:14.503215-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "984d68ee417b6ff7a97540bd402935fe": {
@@ -1150,7 +1150,7 @@
     "first_seen": "2026-09-28T07:30:03.916536-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T17:53:14.503215-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "4ab550a49700c2d85cd721ac63118e89": {
@@ -1863,7 +1863,7 @@
     "first_seen": "2026-09-30T00:06:35.732744-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T17:53:14.503215-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "cdba54f31aba7514617678ec86042276": {
@@ -2033,7 +2033,7 @@
     "first_seen": "2026-10-01T08:01:27.379592-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "fd152848cdf98d2338b734f7bf2db81b": {
@@ -2075,7 +2075,7 @@
     "first_seen": "2026-10-01T08:01:31.001378-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T17:53:14.503215-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "240070cd7f838e56efaf0ba3e05e2d0a": {
@@ -2243,7 +2243,7 @@
     "first_seen": "2026-10-03T03:31:23.685944-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T17:53:14.503215-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "b4839c10c45b17aa2ee0a9a2de19bf65": {
@@ -4696,7 +4696,7 @@
     "first_seen": "2026-10-17T23:16:07.892002-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00"
+    "checked_at": "2026-12-26T02:50:50.854572-08:00"
   },
   "34df14fd6183f543a64d86ba7a3d94ce": {
     "id": "34df14fd6183f543a64d86ba7a3d94ce",
@@ -5180,7 +5180,7 @@
     "first_seen": "2026-10-19T13:50:49.732807-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "8839f33ba4d5d47ddf3fe35785e23d89": {
@@ -6798,7 +6798,7 @@
     "first_seen": "2026-10-29T19:58:24.475848-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00"
+    "checked_at": "2026-12-26T02:50:50.854572-08:00"
   },
   "40ea1f3297841e3116fc406ef7b05982": {
     "id": "40ea1f3297841e3116fc406ef7b05982",
@@ -7552,7 +7552,7 @@
     "first_seen": "2026-11-03T02:36:40.240540-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "b49bf66a5cc246265fb931a70d4904a5": {
@@ -7573,7 +7573,7 @@
     "first_seen": "2026-11-03T02:36:42.186812-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "4e947e6955b7fc0a46f03fefe4c7e46c": {
@@ -7594,8 +7594,8 @@
     "first_seen": "2026-11-03T10:03:21.282611-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
+    "dead_strikes": 1
   },
   "8cd1e140f14a253d3a258a279cbb4ccd": {
     "id": "8cd1e140f14a253d3a258a279cbb4ccd",
@@ -7615,7 +7615,7 @@
     "first_seen": "2026-11-03T10:03:24.518588-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "1afd83b6e833e985429459696a4c59a4": {
@@ -7637,7 +7637,7 @@
     "first_seen": "2026-11-03T10:03:51.472940-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "b526d929f03a6f70c028a2f7a9b2a7b5": {
@@ -7679,7 +7679,7 @@
     "first_seen": "2026-11-03T15:19:18.821725-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "67b29e68c850954dc196043b4377541e": {
@@ -7701,7 +7701,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "4bc972a8c6b746b30a8766034c5d5a1d": {
@@ -7722,7 +7722,7 @@
     "first_seen": "2026-11-03T15:19:21.976849-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T17:53:14.503215-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "757acde589edc684512113a01bdadc01": {
@@ -7743,7 +7743,7 @@
     "first_seen": "2026-11-03T15:19:23.484564-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T17:53:14.503215-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "c7a85459c91703b09cf92c8c4e4059b4": {
@@ -7764,7 +7764,7 @@
     "first_seen": "2026-11-03T15:19:25.128147-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T17:53:14.503215-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "c85f8a6e9eb99529145e4949e5d4bd8d": {
@@ -7785,7 +7785,7 @@
     "first_seen": "2026-11-03T15:19:26.759492-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T17:53:14.503215-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "fab64e8e5306d327248e14e912a45b1b": {
@@ -9393,7 +9393,7 @@
     "first_seen": "2026-11-09T12:34:05.403424-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "a990729930ad64f3d350a4e9420f065e": {
@@ -9414,7 +9414,7 @@
     "first_seen": "2026-11-09T12:34:07.161478-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "8d7e49d756e3f7957f43ec025d31f93c": {
@@ -9435,7 +9435,7 @@
     "first_seen": "2026-11-09T19:06:58.936077-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "a20fc30f5a629cc7344593b62fd3382e": {
@@ -12093,7 +12093,7 @@
     "first_seen": "2026-11-21T18:47:17.343508-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00"
+    "checked_at": "2026-12-26T02:50:50.854572-08:00"
   },
   "2f63f4920d2c68db0125b3b25958c815": {
     "id": "2f63f4920d2c68db0125b3b25958c815",
@@ -12113,7 +12113,7 @@
     "first_seen": "2026-11-21T18:47:18.979928-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-18T14:57:27.884591-08:00",
+    "checked_at": "2026-12-26T02:50:50.854572-08:00",
     "dead_strikes": 0
   },
   "2265d583890c4085ff129552b68a75b2": {
@@ -19034,6 +19034,25 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-25T15:49:25.175452-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "8f2e44048637bb50188dac58498607aa": {
+    "id": "8f2e44048637bb50188dac58498607aa",
+    "title": "Visual and Motion Designer",
+    "company": "MetaMask",
+    "location": "Remote",
+    "salary": "$114,000 - $149,000",
+    "url": "https://uiuxjobsboard.com/job/1771626-remote-united-states-visual-and-motion-designer",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": true,
+    "visa": null,
+    "founders": [],
+    "description": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role.\n\nMoney is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 countries, and trillions in cumulative transaction volume, it's the most trusted self-custodial financial platform on the internet. Now we're building the operating system for your money: one place to hold, move, grow, and use anything you own.\u00a0 Join a remote-first, global team rebuilding how money works: a problem that touches everyone, every day.\n\nDesign at MetaMask\n\nDesigners at MetaMask make work that moves money forward. We're building the global money app where your money earns more, moves anywhere, and is truly yours, and we use our unique point of view to create work that infiltrates culture and changes how people think about their money. We're ambitious, we move fast, and we\u2019re constantly experimenting with new AI tools, from AI-native workflows to the next thing nobody's tried yet.\n\nWhat You\u2019ll Do\n\nAs a Visual and Motion Designer, Marketing, you\u2019ll be responsible for designing and iterating upon the execution of MetaMask's marketing initiatives. Working closely with your creative counterparts in the marketing and product design teams, you'll raise the bar for the creative quality of our marketing efforts through work such as digital experiences, social media campaigns, events, and merch design. You'll move comfortably between still and motion, designing key visuals and then bringing them to life, and you'll be at the forefront of experimenting with AI tooling, folding it into how you concept, iterate, and produce. And to do so, you'll bring with you a wealth of experience and be curious, creative and intuitive with a deep commitment to creating work that resonates with our highly-engaged community of traders and the everyday people choosing MetaMask as the place where their money lives.\n\nHow You\u2019ll Do It\n\nConceptualizing, designing and iterating on ideas that create engaging moments for our users across media channels\n\nBringing static design to life through motion \u2014 social video, animated assets, and motion-led digital experiences\n\nBuilding AI-native workflows into your process, from generative concepting and exploration to production and iteration, and sharing what works with the team\n\nCollaborating with the creative, design, product and marketing teams to deliver experiences that achieve brand and messaging goals\n\nEnsuring brand design systems are adhered to throughout the development of marketing initiatives\n\nThinking strategically and empathetically about user outcomes\n\nWe\u2019re looking for someone with\n\n3-5 years relevant experience, preferably at a design firm or advertising agency\n\nExpertise and/or formal education in design and creative direction and its process of ideation, creation and production\n\nExperience working across various media placements, including video, digital, physical and social platforms\n\nMotion design skills alongside your visual design craft \u2014 you can take an idea from still to moving\n\nHands-on experience with AI tooling for creative work \u2014 generative image and video, AI-assisted design, and the ways these tools change the workflow\n\nA strong portfolio demonstrating a passion for the creative craft through effective marketing campaigns\n\nThe ideal candidate\n\nThrives within a cross-discipline team in a remote-first environment\n\nUnderstands video, digital, physical and social media in all of their many forms\n\nHas extensive experience with creative tools like Adobe Creative Suite, Figma, and After Effects\n\nIs at the forefront of experimenting with AI tooling and incorporates it into their workflow\n\nIs passionate about creative work and sweats the details\n\nIs driven by curiosity and pursuing new ways to engage\n\nIs a lifelong learner, always honing their craft\n\n",
+    "posted_at": "5h",
+    "priority": 5,
+    "first_seen": "2026-12-26T02:51:38.692970-08:00",
     "status": "active",
     "applied_at": null
   }
