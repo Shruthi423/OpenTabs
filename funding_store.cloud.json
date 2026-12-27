@@ -21742,5 +21742,48 @@
     "roles": [],
     "first_seen": "2026-12-26T16:17:42.051849-08:00",
     "status": "active"
+  },
+  "ec29d8ccd5ae7a3aa4e448ba6a52fc5e": {
+    "id": "ec29d8ccd5ae7a3aa4e448ba6a52fc5e",
+    "company": "Auravoce",
+    "amount": "$1.15M",
+    "stage": "?",
+    "investors": "Sequoia, Sequoia Capital",
+    "source": "Sequoia (news)",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUxyd0RpSXhQNC1EZjlyNXNVZFIwREx6c2RtX18yODJXSm51c3JmYXJ0dGJGS0VHMDZZVVRRYU9mNDMxeWtOdllVX0NSMmxCUkh6MWdlYkVMeE9EbmNsbjd5WFNGbTdKV0JGMTNITEVXalFKTHU1d0pSc3ZDQ2ItRUk2OWhWTnF5Zk45REtyd1hHNnRoRVNFUw?oc=5",
+    "priority": 6,
+    "blurb": "Auravoce Secures $1.15M from Sequoia Capital and Pillar VC for 24/7 AI Voice Agent - openPR.com. Auravoce Secures $1.15M from Sequoia Capital and Pillar VC for 24/7 AI Voice Agent&nbsp;&nbsp;openPR.com",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-27T10:41:00.281926-08:00",
+    "status": "active"
+  },
+  "edecdec45864f59050239e74de6663a5": {
+    "id": "edecdec45864f59050239e74de6663a5",
+    "company": "Lovable",
+    "amount": "$13.3B",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "Fortune",
+    "url": "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/",
+    "priority": 3,
+    "blurb": "Lovable, valued at $13.3 billion, lets non-coders build iPhone apps. Apple still has to approve them. More than 4,000 people have used Lovable to generate phone app builds since its Dec. 17 launch, but the startup has no approval rate to share yet.",
+    "founders": [],
+    "location": "London",
+    "roles": [
+      {
+        "title": "Brand Designer, Web",
+        "url": "https://jobs.ashbyhq.com/lovable/76f4a64e-b343-4c0e-b5f1-ea7686001346",
+        "location": "London"
+      },
+      {
+        "title": "Brand Designer, AI & Ops",
+        "url": "https://jobs.ashbyhq.com/lovable/df79d83b-e366-4998-afdd-694d06183d75",
+        "location": "London"
+      }
+    ],
+    "first_seen": "2026-12-27T10:41:06.111728-08:00",
+    "status": "active"
   }
 }
