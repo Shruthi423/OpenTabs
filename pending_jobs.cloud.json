@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "job": {
+      "title": "Brand Designer",
+      "company": "Confido",
+      "location": "New York",
+      "url": "https://uiuxjobsboard.com/job/1772626-brand-designer-new-york-united-states",
+      "salary": "$170,000 - $250,000",
+      "description": "",
+      "posted_at": "5h",
+      "source": "UIUXJobsBoard",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-27T06:17:17.222186-08:00"
+  },
+  {
+    "job": {
+      "title": "Product Experience Designer (UX)",
+      "company": "Conveo",
+      "location": "New York",
+      "url": "https://uiuxjobsboard.com/job/1772526-product-experience-designer-ux-new-york-united-states",
+      "salary": "$190,000 - $218,000",
+      "description": "",
+      "posted_at": "8h",
+      "source": "UIUXJobsBoard",
+      "relevant": true,
+      "is_new_grad": false,
+      "is_big_tech": false,
+      "visa": null
+    },
+    "remind_at": "2026-12-27T06:17:19.067236-08:00"
+  }
+]
