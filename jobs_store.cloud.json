@@ -793,7 +793,7 @@
     "first_seen": "2026-09-24T13:38:16.127427-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T10:03:12.723204-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "73237cd9463700cf877546641409be1d": {
@@ -2600,7 +2600,7 @@
     "first_seen": "2026-10-05T08:59:45.491665-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "b4c6ad471ee036c9880baf96ed96ad9c": {
@@ -2621,7 +2621,7 @@
     "first_seen": "2026-10-05T08:59:47.208740-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "f22d834424a32faf63ba2c036b42832c": {
@@ -2642,7 +2642,7 @@
     "first_seen": "2026-10-05T08:59:48.824863-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "d4d7d41ced439a64511d0db47e75808b": {
@@ -2663,7 +2663,7 @@
     "first_seen": "2026-10-05T08:59:50.524414-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "496c1b221e37c8f7cfb5d284d66b687a": {
@@ -2705,7 +2705,7 @@
     "first_seen": "2026-10-05T08:59:53.963797-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "6500c8e64fb9f702191c3f6e64a82c3d": {
@@ -2726,7 +2726,7 @@
     "first_seen": "2026-10-05T08:59:55.534317-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "2349a6896688dd963d350fd27595214c": {
@@ -3522,7 +3522,7 @@
     "first_seen": "2026-10-08T15:45:21.205449-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "fd6cb52fb1b2be65e05b370d1c97f060": {
@@ -4486,7 +4486,7 @@
     "first_seen": "2026-10-14T04:49:08.628527-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "88e5edf5421fac8bbc87a521f7473750": {
@@ -4507,7 +4507,7 @@
     "first_seen": "2026-10-14T04:49:10.461889-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "baaf712c6ac1906b3d740f37215809c6": {
@@ -5222,7 +5222,7 @@
     "first_seen": "2026-10-20T07:30:08.050974-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T10:03:12.723204-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "73bb8859aa6e08d14494188e2f52ff7e": {
@@ -5243,7 +5243,7 @@
     "first_seen": "2026-10-20T07:30:09.646653-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T10:03:12.723204-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "f022810b16a990f72098b60b0d268194": {
@@ -6837,10 +6837,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-10-30T02:40:00.428518-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-28T19:50:18.750112-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
+    "dead_strikes": 2
   },
   "5b240b980aa521c959fb73817551c437": {
     "id": "5b240b980aa521c959fb73817551c437",
@@ -8742,7 +8742,7 @@
     "first_seen": "2026-11-06T14:48:31.155396-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "df263b75a068f50aa75cf5bde1b39504": {
@@ -8763,7 +8763,7 @@
     "first_seen": "2026-11-06T14:48:32.874189-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "26348d2fdd659b5b88f7f98801a945bc": {
@@ -8784,7 +8784,7 @@
     "first_seen": "2026-11-06T14:48:34.635332-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "35b606389e054780c35774c63ca2968c": {
@@ -9918,7 +9918,7 @@
     "first_seen": "2026-11-11T11:05:38.638448-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00"
+    "checked_at": "2026-12-29T03:53:22.393356-08:00"
   },
   "84e6a5de97e687dd84d724a8f601b0a0": {
     "id": "84e6a5de97e687dd84d724a8f601b0a0",
@@ -9938,7 +9938,7 @@
     "first_seen": "2026-11-11T11:05:40.258123-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "fa95d82a30e46e4a92c84621f2adaed1": {
@@ -14765,7 +14765,7 @@
     "first_seen": "2026-12-08T00:24:57.224537-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "4f7f92221eb954756a232ecd8bde33f6": {
@@ -14786,7 +14786,7 @@
     "first_seen": "2026-12-08T12:41:38.396266-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "413832bbc591823761e9960362c5a9a4": {
@@ -14807,7 +14807,7 @@
     "first_seen": "2026-12-08T12:41:39.873845-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "b737b80019e74d3417a878bacafc3805": {
@@ -14828,7 +14828,7 @@
     "first_seen": "2026-12-08T12:41:41.419029-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "8e390aef1565885c20da8a1027062c3f": {
@@ -14849,7 +14849,7 @@
     "first_seen": "2026-12-08T12:41:43.280090-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "311d373bf17979888deddee068dedcdf": {
@@ -17164,7 +17164,7 @@
     "first_seen": "2026-12-17T17:55:37.454564-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
     "dead_strikes": 0
   },
   "9225a4764c8c00c1e3a1ad5fe415a666": {
@@ -19072,7 +19072,9 @@
     "priority": 5,
     "first_seen": "2026-12-26T02:51:38.692970-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-29T03:53:22.393356-08:00",
+    "dead_strikes": 0
   },
   "58106f3e178a1a64d0221ae1b8614579": {
     "id": "58106f3e178a1a64d0221ae1b8614579",
@@ -19280,6 +19282,44 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-28T19:51:17.285756-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "faee4fbf95f7b146b8b24410505917dc": {
+    "id": "faee4fbf95f7b146b8b24410505917dc",
+    "title": "UX Researcher",
+    "company": "Mirage",
+    "location": "New York City, NY",
+    "salary": "$208,000 - $312,000",
+    "url": "https://uiuxjobsboard.com/job/1780026-ux-researcher-new-york-city-ny-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Mirage is an AI video company focused on making creation dramatically easier. Our team tackles some of the hardest creative and technical challenges in generative media.\n\nWe get to rethink how people collaborate with AI that can actually do creative work with them\u2014defining entirely new interaction paradigms for AI-native video tools. We make that possible by building multimodal agents that turn creative direction into edits, rendering engines that composite multiple layers of video and graphics, and generative video models trained from the ground up that create new media when needed.\n\nAll of this comes together in Captions, our creative workspace for generating, editing, and designing video. The technology behind Captions is now available more broadly: Tesseract gives any AI agent native video-editing capabilities, while developers can integrate our models into their own products through APIs.\n\nExplore our work\nCaptions \u2014 Our flagship creative workspace\nTesseract \u2014 Our professional video engine for AI agents\nResearch \u2014 The foundation models we build in-house\nUpdates \u2014 The latest from Mirage\nTechCrunch , Forbes , Fast Company \u2014 Press\n\nOur Investors\nWe\u2019re very fortunate to have some the best investors and entrepreneurs backing us, including Index Ventures, Kleiner Perkins, Sequoia Capital, Andreessen Horowitz, General Catalyst , Uncommon Projects, Kevin Systrom, Mike Krieger, Lenny Rachitsky, Antoine Martin, Julie Zhuo, Ben Rubin, Jaren Glover, SVAngel, 20VC, Ludlow Ventures, Chapter One, and more.\nPlease note that most of our roles will require you to be in-person at our NYC HQ (located in Union Square)\nAbout the role\nMirage is hiring its first UX Researcher on a contract basis. You will build our understanding of who uses Mirage today, who will use it next, and what they are trying to make. This person sets how research works here. The role starts as a 4-month contract, and we intend to extend it or convert it to full-time.\nYou will run research every week, mix qualitative and quantitative methods, and use AI tools to move faster than a traditional research function. You will work closely with Product, Design and Data Science, on site four days a week.\n\nWhat you'll do\nLead foundational research on our current and future customers: who they are, which verticals and use cases they come from, and the jobs they hire Mirage to do. That covers consumer creators and marketers using Captions as well as developers and teams building on Tesseract and our APIs.\n\nValidate concepts early so the team commits to the right ideas before building them.\n\nResearch the AI experience itself : how people judge the quality of generated video, when they trust or override agent-driven edits, and how much control they want. You will partner with our research and ML teams on human evaluation of model outputs.\n\nRun usability testing on flows in development and in production, and turn findings into clear, prioritized recommendations.\n\nShape ideation and experiments with Data Science, Product and Design: frame hypotheses, design experiments, and pair behavioral data with qualitative insight to explain the why behind the numbers.\n\nShip research weekly through lightweight studies, quick synthesis and readouts the team can act on the same week.\n\nBuild the research function : own the research roadmap and how studies are prioritized, and stand up participant recruiting and panels, templates and consent processes. Set up AI-assisted workflows for remote research, synthesis and a shared insight repository that outlasts any single study. Train PMs and designers to run their own lightweight research.\n\nTurn insight into strategy : connect findings to product strategy and roadmap decisions, and present them to leadership in a way that changes what we build.\n\nProtect participants : set clear standards for consent, privacy and the handling of participants' own footage, voice and likeness.\n\nWho you are\n7+ years of UX research experience , including recent consumer mobile",
+    "posted_at": "2h",
+    "priority": 3,
+    "first_seen": "2026-12-29T03:54:12.301529-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "51caa7404a89930a6fce20ead0104f5c": {
+    "id": "51caa7404a89930a6fce20ead0104f5c",
+    "title": "Product Designer",
+    "company": "interface",
+    "location": "San Francisco, CA",
+    "salary": "$170,000 - $270,000",
+    "url": "https://uiuxjobsboard.com/job/1781026-product-designer-san-francisco-ca-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "San Francisco \u00b7 On-site five days a week \u00b7 Full-time \u00b7 Product\nAbout interface.ai\nMoney is what most Americans worry about most, and where they get the least help. The help that exists usually reaches the people who need it least.\ninterface.ai is changing who gets that help. We build AI agents for the financial institutions that everyday Americans already trust. Today those agents answer the phone, the chat, and the questions of frontline staff across the country. Where we are going is bigger: a financial institution that knows you, works for you around the clock, and doesn't wait for you to ask.\nWe believe the institutions closest to their communities will lead that change, and we are building what lets them. It is a big ambition with a small team, and our customers keep pulling us forward. Come build it with us.\n\nThe Role\nAs our Product Designer, you'll own how our agentic products and systems look, feel and sound: AI agents that talk with members by phone and chat, tools for the people who work at financial institutions, and the app teams use to run their agents. That means the screens, and the conversations.\nYou'll start as our only designer, working with our product managers and engineers as a peer and shaping what we build as well as how it looks. AI tools are how we build here: you'll turn ideas into working prototypes, not just mockups. We care much more about what you've built and how fast you learn than about how many years you've been doing it.\nMost AI products still look like software from ten years ago with a chat box added on. We want you to decide what comes next for financial services.\nWhat you'll own\nThe product experience, end to end. Every surface financial institutions and their members touch, from first setup to everyday use. Rethink what exists, and design what's next from a blank page.\n\nHow our agents sound and behave. Tone, pacing, how an agent recovers when it misunderstands, and how it hands off to a person. Define what a great conversation is, and make it measurable.\n\nOne design language . A system that works for professionals who use our tools all day and for people who meet our agents once.\n\nWorking prototypes . Build your designs in code with AI tools, so engineers build from something that runs and customers react to something real.\n\nTime with customers . Listen to real calls, sit with the teams who use our products, test ideas with them, and bring back what you learn.\n\nThe bar. Be the person who says \"this isn't good enough yet\" and shows what good looks like.\n\nWhat we're looking for\nYou have taste and can defend it. You can look at a screen or listen to a call and say exactly what is wrong and why.\n\nYou've designed agentic products and systems that shipped, and your portfolio shows range: a complex tool professionals use all day and a polished consumer experience.\n\nYou think like a product manager. You start from the customer and the problem, and you'll cut your own design when the problem calls for it.\n\nYou use AI tools such as Claude Code or Cursor daily to prototype in code, and can show how they changed the way you work.\n\nYou learn fast. Your track record shows a steep curve and growing ownership, whatever your years of experience.\n\nYou find problems before they're assigned and close loops without reminders.\n\nYou build things because you can't stop thinking about them: side projects, experiments with new AI tools.\n\nExperience with voice or conversation design, financial services or fintech, building a design system from scratch, or a background in product management, linguistics or front-end engineering is a plus.\n\nBenefits\nCompany-paid employee medical, dental, and vision coverage, a 401(k), paid parental leave, discretionary PTO, commuter and wellness benefits, office meals, and access to advanced AI tools.\ninterface.ai is an equal opportunity employer committed to an inclusive workplace.",
+    "posted_at": "3h",
+    "priority": 1,
+    "first_seen": "2026-12-29T03:54:13.885412-08:00",
     "status": "active",
     "applied_at": null
   }
