@@ -2304,10 +2304,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-10-03T22:49:57.749488-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-28T13:17:30.395596-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
+    "dead_strikes": 2
   },
   "860143327273372e54182a8b2c22f50b": {
     "id": "860143327273372e54182a8b2c22f50b",
@@ -2411,7 +2411,7 @@
     "first_seen": "2026-10-05T00:01:27.143654-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "e414d3db5614404cfab4ab421408e910": {
@@ -2516,7 +2516,7 @@
     "first_seen": "2026-10-05T08:59:38.912829-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "91f56950d4827dca29bf6853d018545d": {
@@ -2558,7 +2558,7 @@
     "first_seen": "2026-10-05T08:59:42.374785-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "10d58ed65aa0293a46bd949366692b51": {
@@ -2579,7 +2579,7 @@
     "first_seen": "2026-10-05T08:59:43.931941-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T00:11:47.814937-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "9788a7c45848535ef3f8753588cfc1ee": {
@@ -5369,7 +5369,7 @@
     "first_seen": "2026-10-21T08:14:03.552787-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "082f09f57aa89b3997c8d24cb34774f0": {
@@ -5390,7 +5390,7 @@
     "first_seen": "2026-10-21T08:14:05.219810-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "08476702f7e1e1c10ee79d302bb9fbe7": {
@@ -6839,8 +6839,8 @@
     "first_seen": "2026-10-30T02:40:00.428518-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
-    "dead_strikes": 0
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
+    "dead_strikes": 1
   },
   "5b240b980aa521c959fb73817551c437": {
     "id": "5b240b980aa521c959fb73817551c437",
@@ -6860,7 +6860,7 @@
     "first_seen": "2026-10-30T13:50:06.174683-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "db19cb75fed34ad2fd77c8476a965fe3": {
@@ -13126,10 +13126,10 @@
     "posted_at": "Recently",
     "priority": 3,
     "first_seen": "2026-11-25T08:35:15.184610-08:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-28T13:17:30.395596-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
+    "dead_strikes": 2
   },
   "4198648176d17df8bfa8ccb7df8ab39c": {
     "id": "4198648176d17df8bfa8ccb7df8ab39c",
@@ -14432,7 +14432,7 @@
     "first_seen": "2026-12-07T15:07:59.780330-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "3defcd7a5ee61efccd7df2e920e4c058": {
@@ -14453,7 +14453,7 @@
     "first_seen": "2026-12-07T15:08:01.257271-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "61427fe3157e8e3875fb6746177b5846": {
@@ -14474,7 +14474,7 @@
     "first_seen": "2026-12-07T15:08:02.782540-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "63ee7dd2dfd49d0b82e4230b164c7436": {
@@ -14516,7 +14516,7 @@
     "first_seen": "2026-12-07T15:08:06.135597-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "c494871caea86999559a628c393db8f4": {
@@ -14537,7 +14537,7 @@
     "first_seen": "2026-12-07T15:08:07.799726-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "d026e058187dc833a53d15190b9ce614": {
@@ -14579,7 +14579,7 @@
     "first_seen": "2026-12-07T15:08:10.979684-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "19cd4fef7fb58b26edf28e4f2fc065a5": {
@@ -14600,7 +14600,7 @@
     "first_seen": "2026-12-07T15:08:12.630508-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "ef958f6cb2dcc52bf90d43cf608fa3a9": {
@@ -14621,7 +14621,7 @@
     "first_seen": "2026-12-07T15:08:14.173382-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00"
+    "checked_at": "2026-12-28T19:50:18.750112-08:00"
   },
   "7a18aa6712cbd5aa3c08e0bf80289e7b": {
     "id": "7a18aa6712cbd5aa3c08e0bf80289e7b",
@@ -14641,7 +14641,8 @@
     "first_seen": "2026-12-07T15:08:15.825822-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00"
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
+    "dead_strikes": 0
   },
   "42627266e382ab6567435ddb416a5203": {
     "id": "42627266e382ab6567435ddb416a5203",
@@ -14661,7 +14662,7 @@
     "first_seen": "2026-12-07T15:08:17.361635-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00"
+    "checked_at": "2026-12-28T19:50:18.750112-08:00"
   },
   "45f370dbc613816cd679f5852aca7213": {
     "id": "45f370dbc613816cd679f5852aca7213",
@@ -14681,7 +14682,7 @@
     "first_seen": "2026-12-07T15:08:18.890374-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00"
+    "checked_at": "2026-12-28T19:50:18.750112-08:00"
   },
   "6cd877a834b0bc1f25d6bdee2ed6a680": {
     "id": "6cd877a834b0bc1f25d6bdee2ed6a680",
@@ -14701,7 +14702,7 @@
     "first_seen": "2026-12-07T15:08:20.557379-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "7a849110ace1825d73628f9f61f40a8a": {
@@ -14722,7 +14723,7 @@
     "first_seen": "2026-12-07T15:08:22.211306-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "97d2f2dd06ae4f677933d66d835c7105": {
@@ -14743,7 +14744,7 @@
     "first_seen": "2026-12-07T15:08:23.856756-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-20T17:44:50.038509-08:00",
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
     "dead_strikes": 0
   },
   "aab1aa7aee4208200717451630313366": {
@@ -19050,7 +19051,9 @@
     "priority": 5,
     "first_seen": "2026-12-25T15:49:25.175452-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2026-12-28T19:50:18.750112-08:00",
+    "dead_strikes": 0
   },
   "8f2e44048637bb50188dac58498607aa": {
     "id": "8f2e44048637bb50188dac58498607aa",
@@ -19239,6 +19242,44 @@
     "posted_at": "4h",
     "priority": 4,
     "first_seen": "2026-12-28T02:42:01.364488-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "00c76163490aa595ea94807af854d308": {
+    "id": "00c76163490aa595ea94807af854d308",
+    "title": "Visual Designer (Paid Social Ads)",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://himalayas.app/companies/right-hook-digital/jobs/visual-designer-paid-social-ads",
+    "source": "Himalayas",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "\ud83d\udc4b Important note!  All applications must be submitted through this application link Location: Remote - SEA (time zone overlap required for AEST - Australia) Start Date: January 2027 Type: Full-time About Right Hook Right Hook Digital is a performance growth team helping eCommerce founders and DTC br",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-28T19:51:15.673391-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "6d58b744e3e281c4f74acb786abb8512": {
+    "id": "6d58b744e3e281c4f74acb786abb8512",
+    "title": "Visual Designer (Paid Social Ads) at Right Hook Digital",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://remotefirstjobs.com/companies/right-hook-digital/jobs/visual-designer-paid-social-ads-910435",
+    "source": "JobsCollider",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "\ud83d\udc4b Important note! All applications must be submitted through this application link Location: Remote - SEA (time zone overlap required for AEST - Australia) Start Date: January 2027 Type: Full-time About Right Hook Right Hook Digital is a performance growth team helping eCommerce founders and DTC\u2026",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-28T19:51:17.285756-08:00",
     "status": "active",
     "applied_at": null
   }
