@@ -835,7 +835,7 @@
     "first_seen": "2026-09-24T16:27:51.239906-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T23:13:26.945426-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "08db4b834c816c493d7f063a3055df9f": {
@@ -856,7 +856,7 @@
     "first_seen": "2026-09-24T16:27:52.844092-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T23:13:26.945426-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "14fec50e5aff7081f9aadbf149f20639": {
@@ -877,7 +877,7 @@
     "first_seen": "2026-09-25T05:14:48.936345-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T23:13:26.945426-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "76294d003296ac3c3dbb887cf12679be": {
@@ -898,7 +898,7 @@
     "first_seen": "2026-09-25T05:14:50.555658-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T23:13:26.945426-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "5f79d30033c0b6d809a37936f492afb1": {
@@ -919,7 +919,7 @@
     "first_seen": "2026-09-25T10:14:41.473556-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T23:13:26.945426-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "9ac28c3d639f08c98b4a70bf904870ff": {
@@ -15294,7 +15294,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "e2e1b86f82f06b8e945340d647e76491": {
@@ -15316,7 +15316,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "b075ce50e882f5c8443d4973b3a3257f": {
@@ -15359,7 +15359,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "6b574aabaccd9f3c38eb77afd59f2a00": {
@@ -15381,7 +15381,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "c26cbe06b3871811fa0a0d6ebba87b2b": {
@@ -15403,7 +15403,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "fdd0cf2bf51d68e68b98a57034af523c": {
@@ -15425,7 +15425,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00"
+    "checked_at": "2026-12-29T16:55:20.243871-08:00"
   },
   "73bdba7b61aa0db13b4a15eedd39b0ef": {
     "id": "73bdba7b61aa0db13b4a15eedd39b0ef",
@@ -15466,7 +15466,7 @@
     "first_seen": "2026-12-08T21:17:27.551683-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "5e61772b7d825f3627e46df366e05234": {
@@ -15488,7 +15488,7 @@
     "status": "active",
     "applied_at": null,
     "jd_failed": 3,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "62879e750a3b18a132e722e444648653": {
@@ -15509,7 +15509,7 @@
     "first_seen": "2026-12-08T21:17:31.052873-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "995dc02a56bf3fc781a3912368b63e8b": {
@@ -15531,7 +15531,7 @@
     "first_seen": "2026-12-08T21:18:02.746968-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "da79dc62b2b0a9fa1cdad77acdfa55f8": {
@@ -17249,7 +17249,7 @@
     "first_seen": "2026-12-18T11:25:14.288745-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "ce304c6000717d3d29f46542a2192255": {
@@ -17270,7 +17270,7 @@
     "first_seen": "2026-12-18T11:25:15.942605-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "dbe15f90ece7b569096c03bccd6a602a": {
@@ -17291,7 +17291,7 @@
     "first_seen": "2026-12-18T11:25:17.724918-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "aa678b291ee6f375486110d23e078359": {
@@ -17312,7 +17312,7 @@
     "first_seen": "2026-12-18T11:25:19.457464-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "9aeb9688750f93a97df618b4d994b818": {
@@ -17333,7 +17333,7 @@
     "first_seen": "2026-12-18T11:25:21.323154-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "f660e876745609cb0674c135b9e063c3": {
@@ -17354,7 +17354,7 @@
     "first_seen": "2026-12-18T11:25:23.061931-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "865b7c003f12b5860915e596d6a1b0e8": {
@@ -17375,7 +17375,7 @@
     "first_seen": "2026-12-18T11:25:24.812756-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "f0e15bc0edcb44b223ef3287169df8c8": {
@@ -17396,7 +17396,7 @@
     "first_seen": "2026-12-18T11:25:26.555768-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "85a38a091c597876584af5bb99d79e68": {
@@ -17417,7 +17417,7 @@
     "first_seen": "2026-12-18T11:25:28.444711-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "6d4ce1c4c3f12be99da0259e4db30590": {
@@ -17438,7 +17438,7 @@
     "first_seen": "2026-12-18T14:58:23.348861-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-21T16:55:22.810123-08:00",
+    "checked_at": "2026-12-29T16:55:20.243871-08:00",
     "dead_strikes": 0
   },
   "5fbe94171d618f2bebe4b50d7922b27b": {
@@ -19321,6 +19321,25 @@
     "posted_at": "3h",
     "priority": 1,
     "first_seen": "2026-12-29T03:54:13.885412-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "613c2ec9a55400d2cfe20ac8aad67f20": {
+    "id": "613c2ec9a55400d2cfe20ac8aad67f20",
+    "title": "Product Designer at WRS Health",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://remotefirstjobs.com/companies/wrs-health/jobs/product-designer-910934",
+    "source": "JobsCollider",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Company Overview Voted #1 EHR by PC Mag, WRS Health delivers fully integrated cloud-based EMR and practice management solutions to its clients. We continuously enhance our products and services, including EHR, practice management, marketing, patient coordination, and billing. Job Overview We are\u2026",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-29T16:56:15.107276-08:00",
     "status": "active",
     "applied_at": null
   }
