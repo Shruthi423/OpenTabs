@@ -1,5 +1,20 @@
 [
   {
+    "id": "a9f9efe343aec07ee88a4c1597566c52",
+    "company": "Amodei",
+    "amount": "Undisclosed",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+    "priority": 3,
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-30T13:46:01.814550-08:00",
+    "status": "active"
+  },
+  {
     "id": "d0d5472b42d2b6616555806103fb7af0",
     "company": "Ant Group-Founded AI Startup",
     "amount": "$840.0M",
@@ -5059,36 +5074,6 @@
     "location": null,
     "roles": [],
     "first_seen": "2026-11-29T15:16:47.498160-08:00",
-    "status": "active"
-  },
-  {
-    "id": "441a117f692170a9ace73825077b53e3",
-    "company": "Crypto",
-    "amount": "$405.2M",
-    "stage": "?",
-    "investors": "Undisclosed",
-    "source": "Funding Sweep (news)",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFpaQkh3Zi1uSDA1OVFkMFVDZWlHT0VzemRsZFhiN3pCWnNWcl9BczQ3bGROazhyVjJ5aV9NRWlQNGU3WllkSFNDSWFjOVJGTUZGbW1ocFlQTlBNSElfRFl4ZTh5a0ltYXFiZHVnMEhYWkpNMFFaUzhrZkVkQ1JhamVWOEdXSGY2VVp2b2U1QQ?oc=5",
-    "priority": 3,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-29T09:05:11.932827-08:00",
-    "status": "active"
-  },
-  {
-    "id": "807f3a134a056d7710848839626bc363",
-    "company": "Embo Funding",
-    "amount": "$110.0M",
-    "stage": "Seed",
-    "investors": "Andreessen Horowitz&nbsp",
-    "source": "a16z (news)",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mbmVVN1M5LWNSYUgxemNMRXRycmNoVzUtTkdwajBxTkg0MHB2aXZ4OElaX01KVURmdGpWWEZEdzhfcF9WdWcxejFUSWZyeWp0MWdKeg?oc=5",
-    "priority": 12,
-    "founders": [],
-    "location": null,
-    "roles": [],
-    "first_seen": "2026-11-29T09:04:54.029620-08:00",
     "status": "active"
   }
 ]
