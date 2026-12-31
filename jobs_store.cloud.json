@@ -416,7 +416,7 @@
     "first_seen": "2026-09-22T08:06:23.035073-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T06:33:41.271763-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "59befdba3968c7ac0efae46fa3fc4e74": {
@@ -3038,10 +3038,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-10-05T15:22:51.643992-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-30T18:04:40.493592-08:00",
-    "dead_strikes": 1
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
+    "dead_strikes": 2
   },
   "d217562dd8d0634122d931e0192fdce9": {
     "id": "d217562dd8d0634122d931e0192fdce9",
@@ -3900,7 +3900,7 @@
     "first_seen": "2026-10-12T09:08:04.457421-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "591a4e353b2d00257c0410deca87d94d": {
@@ -3921,7 +3921,7 @@
     "first_seen": "2026-10-12T09:08:06.006188-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "268dfb37b047f41982882e35a7b37f9c": {
@@ -3942,7 +3942,7 @@
     "first_seen": "2026-10-12T09:08:07.709664-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "1402ec01f80c06c4d30796de37a84ede": {
@@ -3963,7 +3963,7 @@
     "first_seen": "2026-10-12T09:08:09.403082-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "e2b2121e7ca4ae4cff1fcdb8122330d1": {
@@ -3984,7 +3984,7 @@
     "first_seen": "2026-10-12T09:08:11.109303-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T06:33:41.271763-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "e7a32b1786110a501e36a6015dfd361d": {
@@ -4005,7 +4005,7 @@
     "first_seen": "2026-10-12T09:08:12.854628-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T06:33:41.271763-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "8ed137ebc2df0259cb409c9c7040790f": {
@@ -4026,7 +4026,7 @@
     "first_seen": "2026-10-12T09:08:14.787651-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T06:33:41.271763-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "eea596a3b1dc91cdadc4b585b2c97f37": {
@@ -4047,7 +4047,7 @@
     "first_seen": "2026-10-12T09:08:16.476444-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T06:33:41.271763-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "88393be835cfd64e0aaadb41173a4394": {
@@ -4068,7 +4068,7 @@
     "first_seen": "2026-10-12T09:08:18.672561-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T06:33:41.271763-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "bdb02bc2e94297c38251a74c299dd3f6": {
@@ -4089,7 +4089,7 @@
     "first_seen": "2026-10-12T09:08:20.296477-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T06:33:41.271763-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "773340c1f3d4724bb713cf1405110102": {
@@ -4110,7 +4110,7 @@
     "first_seen": "2026-10-12T09:08:22.327753-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T06:33:41.271763-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "01c4af6e05711d71cbe0d4a69288eeed": {
@@ -6019,7 +6019,7 @@
     "first_seen": "2026-10-26T08:11:01.944653-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "9d469bf44888a8f75a1f86a524cc1f81": {
@@ -6040,7 +6040,7 @@
     "first_seen": "2026-10-26T08:11:03.486540-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "a91dfbed2a7f8c4fb5534a5513f65605": {
@@ -6061,7 +6061,7 @@
     "first_seen": "2026-10-26T08:11:05.392597-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "b89a47675759a5c6c7e5f89ce5df8536": {
@@ -6082,7 +6082,7 @@
     "first_seen": "2026-10-26T08:11:07.176518-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "6449dd06fcbe2e16b9deb4cf8eadd4b2": {
@@ -6103,7 +6103,7 @@
     "first_seen": "2026-10-26T08:11:08.718432-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "cf9f8fbaa064ea6339d1dea2c3163171": {
@@ -6124,7 +6124,7 @@
     "first_seen": "2026-10-26T08:11:10.390080-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "bd4eadcae8ad6d3dc9c4d82b79cee8a8": {
@@ -6145,7 +6145,7 @@
     "first_seen": "2026-10-26T08:11:12.082381-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "e28692794362e636dc836d17deb7d933": {
@@ -10022,7 +10022,7 @@
     "first_seen": "2026-11-12T09:41:30.566352-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "974ed99544915a22c0c33c9b94bf6a02": {
@@ -10043,7 +10043,7 @@
     "first_seen": "2026-11-12T09:41:32.265643-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "179c54f155f966af7e027c4c25762aa2": {
@@ -10064,7 +10064,7 @@
     "first_seen": "2026-11-12T09:41:34.028330-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "6f62c9bfbeb99baa574e019182eefe4d": {
@@ -13422,7 +13422,7 @@
     "first_seen": "2026-11-27T03:07:57.392441-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "23d5ef9e2035db230e4235ee99db01ef": {
@@ -15804,7 +15804,7 @@
     "first_seen": "2026-12-12T16:48:26.913165-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-22T22:52:53.706712-08:00",
+    "checked_at": "2026-12-31T01:41:24.772347-08:00",
     "dead_strikes": 0
   },
   "f243e0766f65a3704e264d6b8b2a676a": {
@@ -19458,6 +19458,63 @@
     "posted_at": "10h",
     "priority": 4,
     "first_seen": "2026-12-30T07:42:41.156385-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "cae033072fe19d8e110519f21b10d132": {
+    "id": "cae033072fe19d8e110519f21b10d132",
+    "title": "Product Designer at MaintainX",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://remotefirstjobs.com/companies/maintainx/jobs/product-designer-912024",
+    "source": "JobsCollider",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers, including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-31T01:42:15.169374-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "08b44b5dc9546c7abca4008e3bd85988": {
+    "id": "08b44b5dc9546c7abca4008e3bd85988",
+    "title": "UX Product Design Intern at Skydio",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://remotefirstjobs.com/companies/skydio/jobs/ux-product-design-intern-911998",
+    "source": "JobsCollider",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and\u2026",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-31T01:42:16.764116-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "9f12a2a99b03f7b0472d64bebb10f7c6": {
+    "id": "9f12a2a99b03f7b0472d64bebb10f7c6",
+    "title": "Product Design Engineer (Early Career) at Skydio",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://remotefirstjobs.com/companies/skydio/jobs/product-design-engineer-early-career-911803",
+    "source": "JobsCollider",
+    "is_new_grad": true,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and\u2026",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2026-12-31T01:42:18.470026-08:00",
     "status": "active",
     "applied_at": null
   }
