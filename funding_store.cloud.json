@@ -22187,5 +22187,37 @@
     "roles": [],
     "first_seen": "2026-12-31T09:40:32.369117-08:00",
     "status": "active"
+  },
+  "abb3915b6e2d5f5726cec8337ebc3387": {
+    "id": "abb3915b6e2d5f5726cec8337ebc3387",
+    "company": "Virginia",
+    "amount": "$12.0M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "Axios",
+    "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+    "priority": 3,
+    "blurb": "Virginia is the 5th state this month to declare a cyber emergency. Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke emergency powers as AI supercharges hacking around the world.Why it matters: State and federal agencies have found themselves on the front lines of a December surge in cyberattacks that experts warn could foreshadow an even more disruptive 2027.Spanberger's order cites a more than",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-31T15:01:09.912653-08:00",
+    "status": "active"
+  },
+  "cc4074db06221edeab569c9c82ba62d7": {
+    "id": "cc4074db06221edeab569c9c82ba62d7",
+    "company": "Vocals",
+    "amount": "$1.4M",
+    "stage": "?",
+    "investors": "Undisclosed",
+    "source": "Funding Sweep (news)",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNnlYdmx2ZjFESEZkeXhpWDc0UkRZOU5HVkJvY0RSbS1BeWctVGFzNWJpdlFieXo1Z3ZWN2tWZWo1eDB3SE0zMHo3XzBrZFZCMjNHMjRyOG1BSm1wamR4dEdKeS1wSFV1aUY0MmJlaE5yMWRMWG9zQk11ZncyT3dEYlpVWGsyX1hRaG1lVlFVQlk?oc=5",
+    "priority": 3,
+    "blurb": "Vocals raises $1.4 million to expand its voice AI copilot for technicians - SaasRise. Vocals raises $1.4 million to expand its voice AI copilot for technicians&nbsp;&nbsp;SaasRise",
+    "founders": [],
+    "location": null,
+    "roles": [],
+    "first_seen": "2026-12-31T15:01:13.350155-08:00",
+    "status": "active"
   }
 }
