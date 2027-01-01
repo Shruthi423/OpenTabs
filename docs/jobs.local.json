@@ -1,5 +1,22 @@
 [
   {
+    "id": "23893249b5f43d17bd671ef6594c1ffb",
+    "title": "Product Designer",
+    "company": "nan",
+    "location": "Irvine, CA, US",
+    "salary": "$170,000 \u2013 $220,000 / yearly",
+    "url": "https://www.indeed.com/viewjob?jk=bc4dbbb95e4eb505",
+    "source": "Indeed",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "founders": [],
+    "posted_at": "2027-01-01",
+    "priority": 4,
+    "first_seen": "2027-01-01T10:06:31.485889-08:00",
+    "status": "active",
+    "jd": "yes"
+  },
+  {
     "id": "ce50b3bdcdcc16b3c6df44fdbc37c6ad",
     "title": "UX Researcher [AQ-33207]",
     "company": "Aquent",
@@ -2631,23 +2648,6 @@
     "posted_at": "2026-12-21",
     "priority": 3,
     "first_seen": "2026-12-22T10:18:50.317210-08:00",
-    "status": "active",
-    "jd": "yes"
-  },
-  {
-    "id": "dda356ebd5b13a2f0609344b2be03fd4",
-    "title": "Business UI/UX Intern",
-    "company": "PROJXON",
-    "location": "San Jose, CA",
-    "salary": "Not listed",
-    "url": "https://www.linkedin.com/jobs/view/4503519779",
-    "source": "Linkedin",
-    "is_new_grad": false,
-    "is_big_tech": false,
-    "founders": [],
-    "posted_at": "nan",
-    "priority": 2,
-    "first_seen": "2026-12-22T10:18:48.559527-08:00",
     "status": "active",
     "jd": "yes"
   },
