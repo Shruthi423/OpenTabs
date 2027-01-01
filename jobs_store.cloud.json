@@ -1043,10 +1043,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-09-26T17:34:54.255684-07:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2026-12-31T19:38:34.241887-08:00",
-    "dead_strikes": 1
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
+    "dead_strikes": 2
   },
   "32725013c67fe8cb2d1a5efa16103d13": {
     "id": "32725013c67fe8cb2d1a5efa16103d13",
@@ -5054,7 +5054,7 @@
     "first_seen": "2026-10-19T08:48:11.928972-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "caae30b460a0e79b35fa96f576c16cd3": {
@@ -5075,7 +5075,7 @@
     "first_seen": "2026-10-19T08:48:13.493764-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "e4aa412cf5a829cac66d5df4028c9f3e": {
@@ -5096,7 +5096,7 @@
     "first_seen": "2026-10-19T13:50:42.727591-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "bbdff515791a635cfcbf67988a22d3fa": {
@@ -5117,7 +5117,7 @@
     "first_seen": "2026-10-19T13:50:44.311471-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "da8ae35935844ddef6b752a6f8dbd181": {
@@ -5138,7 +5138,7 @@
     "first_seen": "2026-10-19T13:50:46.104109-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "59561dbcdbcf0fbc16ae421477cf9f51": {
@@ -5306,7 +5306,7 @@
     "first_seen": "2026-10-20T17:20:14.255649-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "29b6cb31a810bcbd89ea1f8fb5c9adc8": {
@@ -5516,7 +5516,7 @@
     "first_seen": "2026-10-22T03:39:26.285108-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "96c7088298584a1044f5dc161ae79ff1": {
@@ -5685,7 +5685,7 @@
     "first_seen": "2026-10-24T06:37:43.362094-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "e0fd907f03a4f38581a2e1609d31090e": {
@@ -5706,7 +5706,7 @@
     "first_seen": "2026-10-24T06:37:45.107242-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "cb248a7fd9058a1d2e18aae32dc09322": {
@@ -6334,7 +6334,7 @@
     "first_seen": "2026-10-26T08:11:56.584224-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "08311c6523c97fa434964d9e17ea7beb": {
@@ -6356,7 +6356,7 @@
     "first_seen": "2026-10-26T13:29:18.936424-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "ce48ba73f825a28cca5f8284362c0bc0": {
@@ -6588,7 +6588,7 @@
     "first_seen": "2026-10-29T07:15:46.719604-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "58e168e6375f7920383ee14bb2071fd5": {
@@ -6609,7 +6609,7 @@
     "first_seen": "2026-10-29T07:15:48.164285-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "d42823994e6b1fecaf88b69fdd955c22": {
@@ -6630,7 +6630,7 @@
     "first_seen": "2026-10-29T07:15:49.708009-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "c68192488f5ffad93acd4d12205fb5c4": {
@@ -6651,7 +6651,7 @@
     "first_seen": "2026-10-29T07:15:51.383281-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "ea6f9284f50bfc77e775f631c7c2a350": {
@@ -6672,7 +6672,7 @@
     "first_seen": "2026-10-29T07:15:53.045738-07:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "22fc4e0ef1c908eac9ba7ec8f6a0a044": {
@@ -6943,7 +6943,7 @@
     "first_seen": "2026-11-01T08:25:40.795683-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "e8a39edc66ad0cdf23056f71dc62a601": {
@@ -8614,7 +8614,7 @@
     "first_seen": "2026-11-04T02:52:11.292696-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "50f665b76bc1d952465b49ecdb855553": {
@@ -8826,7 +8826,7 @@
     "first_seen": "2026-11-08T10:37:35.998992-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "1c417689bfc91bd51b53e02baf81cdd3": {
@@ -10148,7 +10148,7 @@
     "first_seen": "2026-11-13T03:27:46.287315-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-23T22:56:09.850282-08:00",
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
     "dead_strikes": 0
   },
   "3006c32e80e1ac622bea08c843ee8c41": {
@@ -19283,7 +19283,8 @@
     "priority": 5,
     "first_seen": "2026-12-28T19:51:15.673391-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2027-01-01T04:00:35.760874-08:00"
   },
   "6d58b744e3e281c4f74acb786abb8512": {
     "id": "6d58b744e3e281c4f74acb786abb8512",
@@ -19302,7 +19303,9 @@
     "priority": 5,
     "first_seen": "2026-12-28T19:51:17.285756-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
+    "dead_strikes": 0
   },
   "faee4fbf95f7b146b8b24410505917dc": {
     "id": "faee4fbf95f7b146b8b24410505917dc",
@@ -19321,7 +19324,9 @@
     "priority": 3,
     "first_seen": "2026-12-29T03:54:12.301529-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
+    "dead_strikes": 0
   },
   "51caa7404a89930a6fce20ead0104f5c": {
     "id": "51caa7404a89930a6fce20ead0104f5c",
@@ -19340,7 +19345,9 @@
     "priority": 1,
     "first_seen": "2026-12-29T03:54:13.885412-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2027-01-01T04:00:35.760874-08:00",
+    "dead_strikes": 0
   },
   "613c2ec9a55400d2cfe20ac8aad67f20": {
     "id": "613c2ec9a55400d2cfe20ac8aad67f20",
@@ -19719,6 +19726,158 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-12-31T19:39:19.278329-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "35429559e036550f1ff79afc4e577686": {
+    "id": "35429559e036550f1ff79afc4e577686",
+    "title": "Design Engineer - Studio Team at Restream",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://remotefirstjobs.com/companies/restream/jobs/design-engineer-studio-team-915595",
+    "source": "JobsCollider",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Restream is looking for a Design Engineer to develop the user interface of our product and build new marvelous features that not only function seamlessly but are also visually appealing and have an intuitive user experience. As a Design Engineer, your primary responsibility would be to ensure that\u2026",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2027-01-01T04:01:25.428014-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "85016e7ee89bbdf5b096579306d87a1e": {
+    "id": "85016e7ee89bbdf5b096579306d87a1e",
+    "title": "Design Engineer - AI Clips Team at Restream",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://remotefirstjobs.com/companies/restream/jobs/design-engineer-ai-clips-team-915593",
+    "source": "JobsCollider",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Restream is looking for a Design Engineer to develop the user interface of our product and build new marvelous features that not only function seamlessly but are also visually appealing and have an intuitive user experience. As a Design Engineer, your primary responsibility would be to ensure that\u2026",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2027-01-01T04:01:27.070650-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "ee522e350244ead2ecef8563075b6de3": {
+    "id": "ee522e350244ead2ecef8563075b6de3",
+    "title": "UX Researcher at Clair",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://remotefirstjobs.com/companies/clair/jobs/ux-researcher-915576",
+    "source": "JobsCollider",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Clair If you can send your friends money in seconds, why does it still take your employer two weeks to send your paycheck? At Clair, we are on a mission to create financial freedom for America\u2019s workers by giving them a digital banking platform that allows them to get paid as soon as they\u2026",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2027-01-01T04:01:28.875263-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "57f292f89d6c54db52c2074d70763d64": {
+    "id": "57f292f89d6c54db52c2074d70763d64",
+    "title": "Brand Designer at Ambrook",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://remotefirstjobs.com/companies/ambrook/jobs/brand-designer-915533",
+    "source": "JobsCollider",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "Ambrook helps American family-run businesses become more profitable and resilient. From volatile markets to climate shifts, independent operators face mounting pressure. While sustainable investments often yield the best long-term returns, they require financial clarity and capital that fragmented\u2026",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2027-01-01T04:01:30.795340-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "132d2750461ce7a14dff2c9be3008847": {
+    "id": "132d2750461ce7a14dff2c9be3008847",
+    "title": "Brand & Product Designer at Tavus",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://remotefirstjobs.com/companies/tavus/jobs/brand-product-designer-915486",
+    "source": "JobsCollider",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Us Tavus is an AI research lab pioneering human computing. We\u2019re building PALs: a new kind of application that closes the gap between people and machines, free from the friction of today\u2019s systems. Our real-time human simulation models let machines see, hear, respond, and even look\u2026",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2027-01-01T04:01:32.613421-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "099e6c48a944a9ccc06d35d3ffde345e": {
+    "id": "099e6c48a944a9ccc06d35d3ffde345e",
+    "title": "Product Designer at Tavus",
+    "company": "Unknown",
+    "location": "Remote",
+    "salary": "See posting",
+    "url": "https://remotefirstjobs.com/companies/tavus/jobs/product-designer-915458",
+    "source": "JobsCollider",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Us Tavus is an AI research lab pioneering human computing. We\u2019re building PALs: a new kind of application that closes the gap between people and machines, free from the friction of today\u2019s systems. Our real-time human simulation models let machines see, hear, respond, and even look\u2026",
+    "posted_at": "Recently",
+    "priority": 5,
+    "first_seen": "2027-01-01T04:01:34.508899-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "895b58bfbe0304ddb0fa4d50145377d4": {
+    "id": "895b58bfbe0304ddb0fa4d50145377d4",
+    "title": "Brand Designer",
+    "company": "Baseten",
+    "location": "San Francisco, CA",
+    "salary": "$190,000 - $240,000",
+    "url": "https://uiuxjobsboard.com/job/1788126-brand-designer-san-francisco-ca-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "ABOUT BASETEN\nBaseten brings inference, training, and execution together on one platform. Thousands of companies rely on Baseten to build and scale AI in production with the performance, reliability, and control they need to own their intelligence. With 99.99% uptime and safety built in \u2013 from controls designed to protect data and secure workloads to setting boundaries for agents \u2013 Baseten powers the fastest growing companies in the world including Canva, Cognition, Coinbase, Datadog, and HubSpot. Founded in 2019 and based in San Francisco, Baseten is valued at $30 billion and has raised more than $5 billion from leading investors.\nTHE ROLE\nLead large-scale brand campaigns across digital, events, and out-of-home.\n\nPartner with engineering and product marketing on major product launches.\n\nTurn complex technical ideas into clear, compelling visual communication.\n\nEvolve the Baseten visual identity into a brand system that scales.\n\nOwn projects end-to-end, from concept through launch, collaborating directly with marketing, product, engineering, and leadership.\n\nShape our employer brand and help define how new hires experience Baseten.\n\nRaise the bar for craft across every customer touchpoint.\n\nREQUIREMENTS\nYou have a portfolio of exceptional work with outstanding visual craft and attention to detail.\n\nYou care deeply about quality and sweat the details.\n\nYou communicate ideas clearly and thrive in collaborative environments.\n\nYou know when to build systems, not just execute on assets.\n\nYou default to ownership and are comfortable leading highly cross-functional projects from concept through launch.\n\nYou're excited by technical products and know how to make complex ideas feel consumable without oversimplifying them.\n\nYou thrive in a fast-moving environment with a high bar for quality.\n\nYou have strong opinions about design and can articulate why something works - and why it doesn't.\n\nNICE TO HAVE\nMotion design and animation experience\n\nExperience designing for developers or highly technical audiences.\n\nBENEFITS\nHealthcare coverage for you and your dependents, including no-cost options and mental health support\n\nFully paid parental leave and family planning benefits\n\nLife and disability insurance\n\nRetirement savings plan\n\nPaid time off to rest and recharge\n\nTeam offsites twice a year\n\nLunch and snacks in the office\n\nCompetitive salary and meaningful equity\n\nBenefits are tailored to your location. Your recruiter can share the details for where you\u2019ll be based.\nApply now to embark on a rewarding journey in shaping the future of AI! If you are a motivated individual with a passion for machine learning and a desire to be part of a collaborative and forward-thinking team, we would love to hear from you.\nAt Baseten, we are committed to fostering a diverse and inclusive workplace. We welcome applications from everyone and do not discriminate on the basis of age, disability, gender reassignment, marriage or civil partnership, pregnancy or maternity, race, religion or belief, sex, or sexual orientation. If you need any adjustments during the application or interview process, please let us know.",
+    "posted_at": "4h",
+    "priority": 1,
+    "first_seen": "2027-01-01T04:01:36.356696-08:00",
+    "status": "active",
+    "applied_at": null
+  },
+  "9352cac97ec7217e622f11eb32bd3e9f": {
+    "id": "9352cac97ec7217e622f11eb32bd3e9f",
+    "title": "Brand Designer",
+    "company": "Browserbase",
+    "location": "San Francisco, CA",
+    "salary": "$120,000 - $170,000",
+    "url": "https://uiuxjobsboard.com/job/1788026-brand-designer-san-francisco-ca-united-states",
+    "source": "UIUXJobsBoard",
+    "is_new_grad": false,
+    "is_big_tech": false,
+    "visa": null,
+    "founders": [],
+    "description": "About Browserbase\n\nBrowserbase is the complete platform for building and deploying AI agents that browse and interact with the web like humans. With a single API key, developers can enable agents to search and retrieve information, fill out forms, and take action across websites. Today, Browserbase powers more than 50 million browser sessions each month for over 10,000 customers, including Ramp, DeepMind, Clay, Vercel, and Notion.\n\nWe're a Series B startup that's tripled our headcount in 2 years, and we're continuing to grow, fast. Backed by Kleiner Perkins, CRV, and Notable Capital, our team is building on our CEO's founding vision to power the world's best AI tools and help everyone automate the web.\n\nAbout the Role\n\nWe're looking for a Brand Designer to define how Browserbase's brand comes to life across every surface. Our product is invisible by nature: headless browsers in the cloud, agents working through webpages. Brand gives it form, so our audience grasp in a moment what a wall of text never could.\n\nWe\u2019re refreshing our positioning right now, so you'll help write the brand, not inherit it. You'll be part of our growing design team, working closely with designers across brand, product, and growth, and owning work from first concept to production-ready files.\n\nWhat You'll Do\n\nEvolve the identity: Shape and document Browserbase\u2019s visual identity as our positioning evolves: typography, color, composition, iconography, imagery, motion, and how the brand continues to evolve.\n\nLead campaigns and launches: Concept and ship campaigns and product launches across web, social, paid, out-of-home, and print. Own campaigns end to end, from concepts, narrative, and storyboards to final export and production.\n\nBring events to life: Design booth graphics, signage, and swag for our flagship and field events, and manage production with vendors.\n\nMake the invisible visible: Turn browser sessions, agent runs, and infrastructure concepts into clear, memorable sequences. Screen-based storytelling and UI choreography are core to this role, not an afterthought.\n\nBring motion to the web: Partner with design engineers to ship effective animation across our site, microsites, docs, and landing pages in code.\n\nBuild systems, not one-offs: Create brand guidelines, templates, and AI-assisted tools so partners and teammates can make on-brand work on their own, freeing you for the ambitious projects.\n\nPush the toolkit: Bring brand ideas to life in code or with AI-assisted tools when that tells the story better than a static file.\n\nRaise the bar together: Present work in critique, give sharp feedback, and art-direct agencies and freelancers when we bring them in.\n\nWhat you\u2019ll bring\n\n4+ years of brand design experience, in-house, at an agency, or both, with a portfolio that shows brand systems and shipped campaigns.\n\nGround your work in design fundamentals: typography, layout, color, composition, and hierarchy.\n\nContribute to concepts and not just execution, you can take a loose brief, find the idea, and drive it to production-ready files.\n\nBring a strong point of view and the taste to back it: you know when something feels right, and can explain why.\n\nIntention and restraint, know when to hold back. Sometimes a simpler execution says more than motion, 3D, or code, and the work should clarify, not decorate.\n\nSet and uphold the creative bar, you\u2019ll art-direct, give sharp critique, and connect visual choices to brand, audience, and business goals.\n\nHave built or evolved a brand identity for a technical product, developer tool, or brand with a strong point of view.\n\nAre fluent in Figma and Adobe Creative Cloud, and use AI tools to work faster and explore further.\n\nAre excited to work 4 days a week in our San Francisco HQ (or are open to relocating here).\n\nNice to Haves\n\nIndustry experience: Work on developer tools, infrastructure, or AI products.\n\nMotion: Hands-on skills in After Effects, Cavalry, Rive, or Lottie, or enough motion sensibility to design with",
+    "posted_at": "6h",
+    "priority": 1,
+    "first_seen": "2027-01-01T04:01:38.252188-08:00",
     "status": "active",
     "applied_at": null
   }
