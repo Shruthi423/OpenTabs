@@ -8677,10 +8677,10 @@
     "posted_at": "Recently",
     "priority": 5,
     "first_seen": "2026-11-04T20:42:07.008412-08:00",
-    "status": "active",
+    "status": "closed",
     "applied_at": null,
-    "checked_at": "2027-01-01T12:13:19.851505-08:00",
-    "dead_strikes": 1
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
+    "dead_strikes": 2
   },
   "1ebbcac0f22878b2a58f33af383248d2": {
     "id": "1ebbcac0f22878b2a58f33af383248d2",
@@ -10212,7 +10212,7 @@
     "first_seen": "2026-11-13T16:05:53.314735-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "77cab1ab65bf1c34a9840eda228d8ef3": {
@@ -12052,7 +12052,7 @@
     "first_seen": "2026-11-19T21:05:18.825514-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "044d9f1bee7c7a821d26d2a5f5037011": {
@@ -13631,7 +13631,7 @@
     "first_seen": "2026-11-30T07:57:01.899423-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T06:35:54.899040-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "e09cad7489f03704aa6872a510be087b": {
@@ -13652,7 +13652,7 @@
     "first_seen": "2026-11-30T07:57:03.715427-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T06:35:54.899040-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "b85a280accb069924f418f44280b3ebb": {
@@ -13673,7 +13673,7 @@
     "first_seen": "2026-11-30T07:57:05.318012-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T06:35:54.899040-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "da59802192434d19e5c21259fe095c23": {
@@ -13694,7 +13694,7 @@
     "first_seen": "2026-11-30T07:57:07.063982-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T06:35:54.899040-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "85983883c2ad00213feab0a688ac0433": {
@@ -13716,7 +13716,7 @@
     "first_seen": "2026-11-30T07:58:37.800640-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T06:35:54.899040-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "80067b0bc2d93eec9180a7849a61de15": {
@@ -13737,7 +13737,7 @@
     "first_seen": "2026-11-30T22:24:04.597060-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "f396954a19a9a811253935735055e7ae": {
@@ -13758,7 +13758,7 @@
     "first_seen": "2026-11-30T22:24:06.094192-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "a4244b57b4f0e0a728e1deab358d0a98": {
@@ -13779,7 +13779,7 @@
     "first_seen": "2026-11-30T22:24:07.633882-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "851d95526852f688be349db0d1232f22": {
@@ -17584,7 +17584,7 @@
     "first_seen": "2026-12-21T10:04:06.298010-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "7e7aae5c53567a180cc8a586b3647f46": {
@@ -17605,7 +17605,7 @@
     "first_seen": "2026-12-21T10:04:07.835088-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "ae6a7be1d1997ec6bd437131875c4392": {
@@ -17626,7 +17626,7 @@
     "first_seen": "2026-12-21T10:04:09.420015-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "f5a3a6a702e04a177a4193369ed1cfe5": {
@@ -17647,7 +17647,7 @@
     "first_seen": "2026-12-21T10:04:11.021591-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "78aab4fe8ff2db7d32ecd9fbf1cce8a5": {
@@ -17668,7 +17668,7 @@
     "first_seen": "2026-12-21T10:04:12.742292-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "2a549179c7166490736ca94b2bc67f8b": {
@@ -17689,7 +17689,7 @@
     "first_seen": "2026-12-21T10:04:14.474656-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "2fdfb5df3258e9ad6b321fa72067b619": {
@@ -17710,7 +17710,7 @@
     "first_seen": "2026-12-21T10:04:16.090969-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "7d4b0691943636db1af82316611e4eb3": {
@@ -17731,7 +17731,7 @@
     "first_seen": "2026-12-21T10:04:17.822767-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00"
+    "checked_at": "2027-01-01T17:24:28.319208-08:00"
   },
   "863615d137c0ea065ea1269b056ec532": {
     "id": "863615d137c0ea065ea1269b056ec532",
@@ -17751,7 +17751,7 @@
     "first_seen": "2026-12-21T10:04:19.591829-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "3e78d0029408f44034cddacdb5f18e41": {
@@ -17772,7 +17772,7 @@
     "first_seen": "2026-12-21T10:04:21.199435-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "9dcfc715d4679ee7a6a3e126d2519f79": {
@@ -17793,7 +17793,7 @@
     "first_seen": "2026-12-21T10:04:22.924442-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "46af659b9549b28542deba16c85c3186": {
@@ -17814,7 +17814,7 @@
     "first_seen": "2026-12-21T10:04:24.649098-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "5bffec73d05d3bee956c6c002568ac47": {
@@ -17835,7 +17835,7 @@
     "first_seen": "2026-12-21T10:04:26.245897-08:00",
     "status": "active",
     "applied_at": null,
-    "checked_at": "2026-12-24T12:24:50.003813-08:00",
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
     "dead_strikes": 0
   },
   "d02a5cb3f1039dc53044032705e45b40": {
@@ -19366,7 +19366,9 @@
     "priority": 5,
     "first_seen": "2026-12-29T16:56:15.107276-08:00",
     "status": "active",
-    "applied_at": null
+    "applied_at": null,
+    "checked_at": "2027-01-01T17:24:28.319208-08:00",
+    "dead_strikes": 0
   },
   "e14debe23387b1180d4e331281d08a09": {
     "id": "e14debe23387b1180d4e331281d08a09",
@@ -19843,22 +19845,22 @@
     "status": "active",
     "applied_at": null
   },
-  "a7917216c301a58334258af6e659c005": {
-    "id": "a7917216c301a58334258af6e659c005",
-    "title": "Web Designer at Pavago",
+  "5057ff56e2c6eb2be0b7bb8398122693": {
+    "id": "5057ff56e2c6eb2be0b7bb8398122693",
+    "title": "Product Designer (UX/UI) at Scale Army Careers",
     "company": "Unknown",
     "location": "Remote",
     "salary": "See posting",
-    "url": "https://remotefirstjobs.com/companies/pavago/jobs/web-designer-916011",
+    "url": "https://remotefirstjobs.com/companies/project-growth/jobs/product-designer-uxui-916799",
     "source": "JobsCollider",
     "is_new_grad": false,
     "is_big_tech": false,
     "visa": null,
     "founders": [],
-    "description": "Web Designer (Figma, Responsive Web Design, Prototyping, Design Systems, UX, Developer Handoff) \u2013 Remote Job Type: Full-time Location: 100% Remote Working Hours: US business hours Language: Strong written and spoken English About the Role Pavago is hiring a skilled Web Designer on behalf of one of\u2026",
+    "description": "This role is open to candidates based in LATAM, Africa, and Eastern Europe. Please note that as this role supports U.S.-based clients, candidates must be available to work during U.S. business hours aligned with the client\u2019s time zone. Our client is a highly technical nonprofit organization that\u2026",
     "posted_at": "Recently",
     "priority": 5,
-    "first_seen": "2027-01-01T12:14:30.717428-08:00",
+    "first_seen": "2027-01-01T17:25:18.210714-08:00",
     "status": "active",
     "applied_at": null
   }
